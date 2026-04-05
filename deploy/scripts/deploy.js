@@ -18,7 +18,14 @@ const fs = require("fs");
 const path = require("path");
 
 async function main() {
-  const [deployer] = await ethers.getSigners();
+  const signers = await ethers.getSigners();
+  const deployer = signers[0];
+  if (!deployer) {
+    console.error(
+      "  Error: no deployer account. Set PRIVATE_KEY in deploy/user-setup/private.local.env (64 hex chars, no 0x prefix). See deploy/user-setup/README.md."
+    );
+    process.exit(1);
+  }
   const network = await ethers.provider.getNetwork();
 
   console.log("\n  Object Digital Passport — Deploy");
@@ -169,6 +176,7 @@ async function main() {
     passportLibAddress:       passportLibAddress,
     contractAddress:          address,
     walletDocumentAnchorAddress,
+    counterfeitConcernAddress,
     contractVersion:  Number(deployedVersion),
     deployedBy:       deployer.address,
     deployedAt:       new Date().toISOString(),
