@@ -6,6 +6,10 @@ Give an artwork, collectible, product or archive item a digital passport. Keep t
 
 [**Verify a passport**](https://object-digital-passport.github.io/verify-07.html) · [Read the standard](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md) · [Join the discussion](https://github.com/object-digital-passport/specifications/discussions)
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/object-digital-passport/specifications/main/docs/readme/odp_cover_en.png" alt="Object Digital Passport" width="360">
+</p>
+
 ## What ODP does
 
 Anyone can check when a record was registered, which public profile registered it, and whether its files match the registered fingerprints.
@@ -13,6 +17,15 @@ Anyone can check when a record was registered, which public profile registered i
 The full record travels as a portable `.odpass` file. The public blockchain stores its commitments. No mandatory NFT, subscription or ODP account for verification. Registration requires a wallet and network fees; ODP charges no protocol fee.
 
 A passport is evidence of a registered description, not a guarantee of authenticity, identity or ownership.
+
+```mermaid
+flowchart TB
+    OBJ["Physical or digital object"] --> DOC["Document and register"]
+    DOC --> FILE[".odpass<br/>Description and files"]
+    DOC --> REG["Public registry<br/>Card and hashes"]
+    FILE --> CHECK["Independent verification"]
+    REG --> CHECK
+```
 
 ## Help build ODP
 
