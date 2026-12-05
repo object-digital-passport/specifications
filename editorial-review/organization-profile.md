@@ -11,10 +11,8 @@
 <p align="center">
   <a href="organization-profile.md">🇬🇧 English</a> &nbsp;·&nbsp;
   <a href="organization-profile.ru.md">🇷🇺 Русский</a> &nbsp;·&nbsp;
-  <a href="https://github.com/object-digital-passport/specifications/discussions"><strong>＋ Want to add a language?</strong></a>
+  <a href="add-language.md"><strong>＋ Want to add a language?</strong></a>
 </p>
-
-<br>
 
 ## Why we are building ODP
 
@@ -22,21 +20,17 @@
 
 I was struck by a problem I came across concerning the examination of works by none other than Leonardo da Vinci: what happens when the experts whose opinions carry legal weight pass away, and new experts are not there to take their place?
 
-<br>
-
 This is a system we need to rethink. I make artworks myself. How, a hundred years from now, will someone be able to establish that I made them, rather than someone passing off a counterfeit as the original?
 
-<br>
-
 Even outside art, think of everyday objects where we want to know whether we are looking at an original: limited collections, sneakers, blind boxes, whatever the product may be. I have lost count of the times when there was a security sticker, but when I actually tried to check authenticity, the website was down, the domain was for sale, or the link went nowhere. And this was official merchandise!
-
-<br>
 
 Object Digital Passport (ODP) is a decentralized, MIT-licensed standard designed to make it possible to register a record about an object on a blockchain for a matter of cents, with no protocol fee for checking it. It sounds simple, but underneath are many details intended to address the needs of artists, brands, services, cultural institutions, consumers and others.
 
 ---
 
 ## What problems are we addressing?
+
+<div align="center">
 
 | Problem | ODP's approach |
 | --- | --- |
@@ -47,7 +41,8 @@ Object Digital Passport (ODP) is a decentralized, MIT-licensed standard designed
 | Registration and checking can be expensive | No protocol fee; reading requires no transaction |
 | Supplied claims are difficult to assess | Independent data checks and separate supporting statements |
 
-<sub>Network fees vary; third-party services may charge. Record availability depends on the original registry. Object authenticity requires separate evidence.</sub>
+</div>
+
 
 ---
 
@@ -60,22 +55,40 @@ Explore four ways ODP could be used, from creating an object to checking it year
 <details open>
 <summary><strong>1. You are an artist. From the studio to a future archive.</strong></summary>
 
+```mermaid
+flowchart TD
+    A["Create"]
+    B["Register"]
+    C["Archive and label"]
+    D["Handover"]
+    E["Check years later"]
+    A --> B --> C --> D --> E
+```
+
 You have finished a painting and want its documentation to survive a sale or handover.
 
 1. **Create.** Register a creator profile (C) once. Describe the work: title, creation date, materials, dimensions, photographs and distinguishing features. For a digital work, preserve the original file.
 2. **Register.** Issue a passport. The public registry records the card, registration date, your profile and digital fingerprints of the materials. You pay the network fee, not an ODP fee.
-3. **Prepare the handover.** Keep the `.odpass` archive and a backup. Optionally publish the description and permitted materials on independent hosting. If a label is needed, add a QR and readable ID after confirmed print finalization. Finalization is irreversible.
-4. **Sell or hand over.** Give the archive to the buyer, gallery or museum with the work. The recipient can open the card by ID, compare documents and examine the work against the description. Reading requires no wallet.
+3. **Prepare the handover.** Keep the complete `.odpass` archive and a backup. Optionally publish the description and permitted materials online. If a label is needed, first check the registered record and confirm readiness for printing. Confirmed print finalization permanently closes revocation; the final QR label with a readable ID can then be exported.
+4. **Sell or hand over.** Give the archive to the buyer, gallery or museum with the work. The recipient opens the card by ID or QR, compares available materials and examines the work against the description. Reading requires no wallet. Additional physical marking can use the protection layers described below.
 5. **Years later.** A new holder or researcher can find the same record even if your website closes, provided the original registry is accessible. Preserved materials can be checked against registered hashes; later expert statements can be added separately.
 
 **What ODP adds:** a verifiable starting point for the documentation of the work. The record establishes which profile registered the information and when, not authorship or physical authenticity by itself.
 
 </details>
 
-<br>
-
 <details>
 <summary><strong>2. You are a brand. From a limited production run to the buyer.</strong></summary>
+
+```mermaid
+flowchart TD
+    A["Prepare edition"]
+    B["Register one passport"]
+    C["Label units"]
+    D["Purchase and activate"]
+    E["Resale"]
+    A --> B --> C --> D --> E
+```
 
 You are releasing 500 pairs of collectible sneakers and want the information about the edition to survive your website.
 
@@ -85,20 +98,28 @@ You are releasing 500 pairs of collectible sneakers and want the information abo
 4. **Purchase.** A buyer checks edition information and unit index before purchase. After purchase, they may reveal the code and initiate a one-time activation in a compatible client; recording activation requires a transaction.
 5. **After sale.** A subsequent buyer can read the registered information and, where available, activation time. If the brand changes websites, published material locations can be updated without changing hashes. A further production run needs a new passport and key set.
 
-**What ODP adds:** one verifiable edition record and separate evidence of first access to a unit key. Labels can be copied and codes can leak; activation proves neither authenticity nor ownership.
+**What ODP adds:** one verifiable edition record and separate evidence of first access to a unit key.
 
 </details>
 
-<br>
-
 <details>
 <summary><strong>3. You are a museum. From accession to collection research.</strong></summary>
+
+```mermaid
+flowchart TD
+    A["Accession"]
+    B["Check and archive"]
+    C["Statement or concern"]
+    D["Manage collection"]
+    E["Handover"]
+    A --> B --> C --> D --> E
+```
 
 A museum receives a work with an artist's passport or without one.
 
 1. **Accession.** If a passport exists, find it by ID, compare the archive and photographs against the registry, examine the object against the description and independently establish issuer identity. If none exists, the museum may register its own description under a museum profile (M).
 2. **Document.** Preserve incoming originals and the archive, and record condition and examination results in the museum's collection system.
-3. **Add independent evidence.** Where justified, the museum can register a separate statement about an existing passport. It has its own source, date and, when a document is supplied, hash. The artist's original card remains unchanged.
+3. **Add independent evidence.** Where justified, the museum can register a separate statement about an existing passport. If examination identifies signs of counterfeiting or mismatch, the museum can publish an evidence-backed Concern with a document hash and optional link. The original card remains unchanged; a concern is shown separately and is not an automatic counterfeit verdict.
 4. **Manage the collection.** Preserve materials on chosen hosting and in the museum's own archive; use the ID alongside the accession number. Publish separate statements for new research; earlier statements can be withdrawn while their history remains.
 5. **Handover or migration.** When transferring an object or changing catalogue software, preserve the original ID and hand over verifiable materials. Another museum can read the same record without access to the first museum's internal database.
 
@@ -106,10 +127,18 @@ A museum receives a work with an artist's passport or without one.
 
 </details>
 
-<br>
-
 <details>
 <summary><strong>4. You are a consumer. From choosing an object to resale.</strong></summary>
+
+```mermaid
+flowchart TD
+    A["Find passport"]
+    B["Check details"]
+    C["Compare object"]
+    D["Purchase decision"]
+    E["Keep records"]
+    A --> B --> C --> D --> E
+```
 
 You have found a rare collectible and want to understand what you can establish before paying.
 
@@ -122,8 +151,6 @@ You have found a rare collectible and want to understand what you can establish 
 **What ODP adds:** a way to independently inspect registered information without relying on a shop or one application. A passport does not replace examination, proof of ownership or checking the seller.
 
 </details>
-
-These scenarios illustrate standard capabilities, not confirmed integrations or complete readiness of existing clients. Hardware NFC checks and full edition user flows require separate implementation assessment.
 
 [**Open an existing passport**](https://object-digital-passport.github.io/verify-07.html) — no account or wallet required.
 
@@ -152,6 +179,27 @@ A passport helps establish what was registered and when. Object authenticity, ow
 
 ---
 
+## Layers of object protection
+
+A digital passport alone does not prevent an object from being copied. ODP makes it possible to combine identification methods: the more independent characteristics a counterfeit has to reproduce, the harder it becomes to make a convincing copy.
+
+<div align="center">
+
+| Layer | What it adds |
+| :---: | :--- |
+| **1. Description and digital fingerprints** | Photographs, materials, dimensions and distinguishing features; for a digital object, the original file hash. |
+| **2. Physical marking** | QR, readable ID and an optional numbered seal. They connect the object to a record and can help reveal signs of label transfer. |
+| **3. Individual concealed edition code** | A separate unit key, one-time activation and its recorded time. |
+| **4. Cryptographic NFC tag — research** | Additional tag checks using a cryptographic response and, where supported, evidence of tampering. |
+
+</div>
+
+These are explanatory layers, not official ODP certification classes. They can be combined; a QR can be copied, a concealed code can leak or be copied, and an NFC tag requires secure physical binding. Secure NFC authentication (including research into NTAG 424 DNA TagTamper) is not a shipped v0.7 feature. [NFC research](https://github.com/object-digital-passport/specifications/issues/119).
+
+Hash checks establish correspondence with registered data; activation records first confirmed access to a unit key, not object authenticity or ownership. Professional and museum profiles can publish independent statements and evidence-backed concerns, supplementing verification rather than issuing an automatic verdict.
+
+---
+
 ## ODP principles
 
 - **Independence and openness.** Anyone can build their own application. Reading a record requires no NFT, ODP account or permission from the project team.
@@ -166,16 +214,22 @@ ODP is intended to complement existing catalogues and standards, not replace the
 
 ## The project today
 
-The v0.7 registry is live on Polygon mainnet. It remains alpha, pending an independent contract security audit. The browser verifier reads records and revocation status and checks supplied files with an archive. Full verification coverage, including hosted retrieval, requires separate assessment.
+ODP is in alpha development: the public registry is already live. Our goal is a stable release in 2027.
 
-| Version | Status |
-| --- | --- |
-| v0.7 | Deployed alpha registry |
-| v0.7.1 | Documentation and tooling pre-release for the same registry |
-| v0.8 | Proposals and experiments; not deployed |
-| v1.0 | Stable release criteria remain open |
+<div align="center">
 
-[Roadmap](https://github.com/object-digital-passport/specifications/issues/181) · [v1.0 criteria](https://github.com/object-digital-passport/specifications/issues/202) · [Deployment manifest](https://github.com/object-digital-passport/specifications/blob/main/chain/generations.json)
+```mermaid
+flowchart LR
+    A["v0.7 · now<br/>Live alpha registry"] --> B["v0.8<br/>Research and testing"]
+    B --> C["v1.0 · 2027 goal<br/>Stable release"]
+    style A stroke-width:3px
+```
+
+[Roadmap](https://github.com/object-digital-passport/specifications/issues/181) · [Stable release criteria](https://github.com/object-digital-passport/specifications/issues/202)
+
+</div>
+
+2027 is a target, not a promised release date. See [Specifications](https://github.com/object-digital-passport/specifications) for client readiness, audit status and research.
 
 ---
 
@@ -183,11 +237,15 @@ The v0.7 registry is live on Polygon mainnet. It remains alpha, pending an indep
 
 We welcome independent developers, researchers, artists, designers and organizations, especially projects working on digital passports, object identification and preservation of object information.
 
+<div align="center">
+
 | Area | First step |
 | --- | --- |
 | Development and interoperability | [Try the conformance vectors](https://github.com/object-digital-passport/specifications/tree/main/schema/vectors) |
 | Security and physical labels | [Explore research questions](https://github.com/object-digital-passport/research) |
 | Art, archives and design | [Explore pilot scenarios](https://github.com/object-digital-passport/playground) |
+
+</div>
 
 [Discuss a proposal](https://github.com/object-digital-passport/specifications/discussions) · [Report a vulnerability privately](https://github.com/object-digital-passport/specifications/security/advisories/new)
 
@@ -197,6 +255,8 @@ Organization membership is not required.
 
 ## Repositories
 
+<div align="center">
+
 | Repository | Purpose |
 | --- | --- |
 | [Specifications](https://github.com/object-digital-passport/specifications) | Standard, contracts and conformance vectors |
@@ -204,9 +264,9 @@ Organization membership is not required.
 | [Playground](https://github.com/object-digital-passport/playground) | Experiments and pilots |
 | [Research](https://github.com/object-digital-passport/research) | Research and interoperability |
 | [Design Kit](https://github.com/object-digital-passport/design-kit) | Visual identity |
-| [Swift Core](https://github.com/object-digital-passport/swift-core) | Early v0.6 Swift utilities |
+| [Swift Core](https://github.com/object-digital-passport/swift-core) | Swift library for working with the protocol |
 | [Profile Directory](https://github.com/object-digital-passport/odp-profile-directory) | Independent directory format |
 
-Earlier generations: [verifier](https://object-digital-passport.github.io/verify.html) · [v0.6 directory](https://github.com/object-digital-passport/odp-directory-v0.6).
+</div>
 
 [The standard and contracts are MIT-licensed](https://github.com/object-digital-passport/specifications/blob/main/LICENSE).
