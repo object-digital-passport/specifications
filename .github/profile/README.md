@@ -1,6 +1,6 @@
 # Object Digital Passport
 
-**An open standard for documenting and independently verifying physical and digital objects.**
+**An open standard for verifiable records about physical and digital objects.**
 
 Give an artwork, collectible, product or archive item a digital passport. Keep the record portable and verifiable without depending on a single platform.
 
@@ -10,21 +10,22 @@ Give an artwork, collectible, product or archive item a digital passport. Keep t
   <img src="https://raw.githubusercontent.com/object-digital-passport/design-kit/a72e506b0c89c1cbc6474db59439c172b122c91d/brand/odp-mark-black.png" alt="ODP — original white mark on black" width="320">
 </p>
 
+The reference verifier checks registration/status and supplied files; full result reporting remains under review.
+
 ## What ODP does
 
-Anyone can check when a record was registered, which public profile registered it, and whether its files match the registered fingerprints.
+With the original registry and files, anyone can check when a record was registered, which public profile registered it, and whether its files match the registered fingerprints.
 
-The full record travels as a portable `.odpass` file. The public blockchain stores its commitments. No mandatory NFT, subscription or ODP account for verification. Registration requires a wallet and network fees; ODP charges no protocol fee.
+The issued description, files and receipt travel in `.odpass`. The original registry provides registration and current status; compare the issuer and object separately. Offline archive checks establish internal consistency only. No mandatory NFT, subscription or ODP account for verification. Registration requires a wallet and network fees; ODP charges no protocol fee. RPC and storage providers may charge.
 
 A passport is evidence of a registered description, not a guarantee of authenticity, identity or ownership.
 
 ```mermaid
 flowchart TB
-    OBJ["Physical or digital object"] --> DOC["Document and register"]
-    DOC --> FILE[".odpass<br/>Description and files"]
-    DOC --> REG["Public registry<br/>Card and hashes"]
-    FILE --> CHECK["Independent verification"]
-    REG --> CHECK
+    ID["Original registry"] --> STATUS["Registration and status"]
+    FILE[".odpass"] --> HASH["Document and files"]
+    ID --> HASH
+    EVID["Independent evidence"] --> HUMAN["Issuer and object"]
 ```
 
 ## Help build ODP
@@ -34,7 +35,7 @@ We welcome contributors and independent projects interested in an open standard.
 | Area | Where to start |
 | --- | --- |
 | Protocol & engineering | [Open tasks](https://github.com/object-digital-passport/specifications/issues) |
-| Security & hardware | [NFC research](https://github.com/object-digital-passport/specifications/issues/119) · [Security model](https://github.com/object-digital-passport/specifications/blob/main/docs/SECURITY.md) |
+| Security & hardware | [NFC research](https://github.com/object-digital-passport/specifications/issues/119) · [Security model](https://github.com/object-digital-passport/specifications/blob/main/docs/SECURITY.md) · [Private report](https://github.com/object-digital-passport/specifications/security/advisories/new) |
 | Design & accessibility | [Design Kit](https://github.com/object-digital-passport/design-kit) |
 | Research & pilot testing | [Playground](https://github.com/object-digital-passport/playground) · [Research](https://github.com/object-digital-passport/research) |
 | Documentation & languages | [Contributing guide](https://github.com/object-digital-passport/specifications/blob/main/docs/CONTRIBUTING.md) |
@@ -48,7 +49,7 @@ Start with a [discussion](https://github.com/object-digital-passport/specificati
 | [v0.7](https://github.com/object-digital-passport/specifications/releases/tag/v0.7) | Live on Polygon mainnet; alpha, pending independent security audit |
 | [v0.7.1](https://github.com/object-digital-passport/specifications/releases/tag/v0.7.1) | Pre-release documentation and tooling for the same registry |
 | [v0.8](https://github.com/object-digital-passport/specifications/releases/tag/v0.8) | Proposals and experiments, not deployed |
-| v1.0 | Stable specification in planning |
+| v1.0 | Stable release criteria remain open |
 
 [Roadmap](https://github.com/object-digital-passport/specifications/issues/181) · [Task board](https://github.com/orgs/object-digital-passport/projects/3) · [v1.0 readiness](https://github.com/object-digital-passport/specifications/issues/202)
 
@@ -57,10 +58,10 @@ Start with a [discussion](https://github.com/object-digital-passport/specificati
 | Repository | Purpose |
 | --- | --- |
 | [Specifications](https://github.com/object-digital-passport/specifications) | Standard, contracts, schemas and test vectors |
-| [Web App](https://github.com/object-digital-passport/object-digital-passport.github.io) | [Register a profile](https://object-digital-passport.github.io/profile-07.html), [issue](https://object-digital-passport.github.io/issue-07.html) and [verify](https://object-digital-passport.github.io/verify-07.html) passports |
+| [Web App](https://github.com/object-digital-passport/object-digital-passport.github.io) | [Register a profile](https://object-digital-passport.github.io/profile-07.html), [issue](https://object-digital-passport.github.io/issue-07.html) and [verify](https://object-digital-passport.github.io/verify-07.html) passports; full verification-result reporting remains under review |
 | [Playground](https://github.com/object-digital-passport/playground) | Experimental integrations and pilot scenarios |
 | [Research](https://github.com/object-digital-passport/research) | Technology and use cases |
-| [Swift Core](https://github.com/object-digital-passport/swift-core) | Early-stage Swift library |
+| [Swift Core](https://github.com/object-digital-passport/swift-core) | Early-stage Swift library targeting v0.6; v0.7 conformance and live NFC checks remain open |
 | [Design Kit](https://github.com/object-digital-passport/design-kit) | Labels and visual design |
 | [Profile Directory](https://github.com/object-digital-passport/odp-profile-directory) | Independent profile discovery; domain claims are not identity verification |
 

@@ -17,10 +17,10 @@ const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "..")
 const dir = path.join(root, "docs", "releases");
 
 const INTRO =
-  "ODP is a free, open digital passport for real objects — art, limited runs, archives — that anyone can verify. Forever.";
+  "ODP is an open standard for verifiable records about objects. With the original files and access to the original registry, anyone can check what was registered. ODP charges no protocol fee.";
 const NEW_HERE =
   "**New here?** [What this is](https://github.com/object-digital-passport/specifications#readme) · " +
-  "[Verify something — free, no wallet](https://object-digital-passport.github.io/verify.html)";
+  "[Check v0.7 — no wallet](https://object-digital-passport.github.io/verify-07.html) · [Earlier generations](https://object-digital-passport.github.io/verify.html)";
 
 const SECTIONS = ["## What changed", "## Do I need to do anything?", "## Where it lives", "## Full detail", "## Status"];
 
