@@ -1,6 +1,6 @@
 # Object Digital Passport
 
-**An open standard for documenting and independently verifying physical and digital objects.**
+**An open standard for verifiable records about physical and digital objects.**
 
 [**Verify a passport**](https://object-digital-passport.github.io/verify-07.html) · [Read the specification](SPEC.md) · [Contribute](docs/CONTRIBUTING.md) · [Русский](README.ru.md)
 
@@ -12,7 +12,7 @@
 
 ## What is ODP?
 
-Give an artwork, collectible, product or archival item a portable digital passport. Anyone can check:
+Give an object a portable digital passport. With the original registry and files, anyone can check:
 
 - When the description was registered.
 - Which public profile registered it.
@@ -20,15 +20,15 @@ Give an artwork, collectible, product or archival item a portable digital passpo
 
 A passport records evidence. It does not automatically prove authenticity, real-world identity, possession or legal ownership.
 
-No mandatory NFT. No ODP account or protocol fee for verification. Issuance requires a wallet and network fees.
+No mandatory NFT. No ODP account or protocol fee for verification; RPC and storage providers may charge. Issuance requires a wallet and network fees.
 
 ## Try it
 
-1. [Verify a passport](https://object-digital-passport.github.io/verify-07.html) — no wallet required.
-2. [Register a profile](https://object-digital-passport.github.io/profile-07.html) — choose a profile type and use your own wallet.
-3. [Issue a passport](https://object-digital-passport.github.io/issue-07.html) — describe an object, register it and save your `.odpass` file.
+**[Check an existing passport](https://object-digital-passport.github.io/verify-07.html)** — no wallet required. The reference web verifier checks registration/status and supplied files; full SPEC §11 result reporting remains under review.
 
-Use a dedicated test wallet and non-sensitive test data while the protocol is in alpha. For earlier generations, use the [legacy verifier](https://object-digital-passport.github.io/verify.html).
+**Issue on Polygon:** unaudited alpha. Use a dedicated test wallet and non-sensitive data; transactions incur network fees. A wallet can register one permanent profile in this registry. Types are self-declared; C/P/M issue unique passports only, and only B can issue editions.
+
+[Register a profile](https://object-digital-passport.github.io/profile-07.html) · [Issue a passport](https://object-digital-passport.github.io/issue-07.html) · [Earlier generations](https://object-digital-passport.github.io/verify.html)
 
 ## How it works
 
@@ -41,34 +41,26 @@ Use a dedicated test wallet and non-sensitive test data while the protocol is in
 
 ```mermaid
 flowchart TB
-    ID["Passport ID and original registry"] --> REG["Read registration and status"]
-    FILE[".odpass"] --> HASH["Recompute hashes"]
-    REG --> MATCH["Compare commitments"]
-    HASH --> MATCH
-    MATCH --> OUT["Separate verification results"]
-    OUT --> HUMAN["Evaluate issuer and object separately"]
+    ID["Original registry"] --> STATUS["Registration and status"]
+    FILE[".odpass"] --> HASH["Document and files"]
+    ID --> HASH
+    EVID["Independent evidence"] --> HUMAN["Issuer and object"]
 ```
 
-If the file is unavailable, the registry can still be read, but file integrity is not verified.
+These are separate results. Without the files, the registry can still be read, but file integrity is unconfirmed. With the archive alone, check internal consistency; registration and current status require authenticated chain evidence.
 
-ODP follows [ICOM Object ID](https://icom.museum/en/resources/standards-guidelines/objectid/) principles for describing physical objects. The core record is immutable; a limited issuer withdrawal window and separate signed statements allow corrections and additional evidence. Brands can also register editions.
+ODP follows [ICOM Object ID](https://icom.museum/en/resources/standards-guidelines/objectid/) principles for describing physical objects. The card and hashes stay fixed. Only the original issuer can revoke once before print finalization, within 72 hours for C or 24 hours for B/P/M. After the window or finalization, corrections use a new passport and a separate explanation.
 
-The deployed v0.7 core has no administrator, proxy or global pause. Nine satellite contracts add separate functions without writing to the core. Independent implementations can read the public registry directly. Long-term verification depends on preserving the original files and access to the original chain; no specific lifetime is guaranteed.
+The deployed v0.7 core has no administrator, proxy or global pause. Nine satellites have separate state and operation-specific permissions; they cannot write to the core. Independent implementations can read the public registry directly. Long-term verification depends on preserving the original files and access to the original chain; no specific lifetime is guaranteed.
 
 ```mermaid
 flowchart TB
-    APP["Applications and SDKs"]
-    CORE["ODP Core<br/>Card, hashes, withdrawal window"]
-    subgraph SAT["Nine independent satellite contracts"]
-        direction TB
-        S1["Editions · Statements · Proofs"]
-        S2["Concerns · Author attestation · Relations"]
-        S3["Hosting · Directory · Document anchoring"]
-    end
-    APP --> CORE
-    APP --> SAT
-    SAT -. "Read only" .-> CORE
+    APP["Client"] --> CORE["ODP Core"]
+    APP --> SAT["9 satellites"]
+    SAT -. "Read pinned core" .-> CORE
 ```
+
+Satellites: editions, statement journal, institutional statements, concerns, author attestation, relations, hosting, directory and document anchoring.
 
 ## Project status
 
@@ -77,11 +69,11 @@ flowchart TB
 | [v0.7](docs/releases/v0.7.md) | Live on Polygon mainnet since 25 September 2026; alpha, pending independent audit |
 | [v0.7.1](https://github.com/object-digital-passport/specifications/releases/tag/v0.7.1) | Pre-release documentation and tooling for the same registry |
 | [v0.8](https://github.com/object-digital-passport/specifications/releases/tag/v0.8) | Proposal preview, not deployed |
-| v1.0 | Stable specification in planning |
+| v1.0 | Stable release criteria remain open |
 
 [Deployment manifest](chain/generations.json) · [Verified v0.7 core](https://polygonscan.com/address/0x3281492981DCD492cc2F7c17398134e1D3B5CA1F#code) · [Roadmap](https://github.com/object-digital-passport/specifications/issues/181) · [v1.0 readiness](https://github.com/object-digital-passport/specifications/issues/202)
 
-NFC hardware verification is research, not a shipped v0.7 feature. The proposed private `.odpseal` companion is being explored in [Playground](https://github.com/object-digital-passport/playground/tree/main/scenarios/private-nfc).
+NFC hardware verification is research, not a shipped v0.7 feature. The private `.odpseal` is an experimental proposal without validated hardware results; a symmetric key holder can emulate a tag response. Research is ongoing in [Playground](https://github.com/object-digital-passport/playground/tree/main/scenarios/private-nfc).
 
 ## Build and read the standard
 
@@ -94,7 +86,7 @@ cd chain && npm ci && npx hardhat clean && npm run check
 | [SPEC.md](SPEC.md) | Normative protocol, verification, roles and security boundaries |
 | [chain/](chain/) | Solidity contracts, ABIs and tests |
 | [schema/](schema/) | JSON schemas, examples and conformance vectors |
-| [Security model](docs/SECURITY.md) | Threats and responsible disclosure |
+| [Security model](docs/SECURITY.md) | Threats and limitations; [report a vulnerability privately](https://github.com/object-digital-passport/specifications/security/advisories/new) |
 | [Documentation](docs/README.md) | Guides, release history and repository layout |
 
 The [reference web app](https://github.com/object-digital-passport/object-digital-passport.github.io) is separate. See the [organization profile](https://github.com/object-digital-passport) for other implementations and research.

@@ -56,7 +56,7 @@ title, five `##` for the sections, and no other heading anywhere in the note.
 ```markdown
 # ODP vX.Y — <plain-language subtitle, six words at most>
 
-ODP is a free, open digital passport for real objects — art, limited runs, archives — that anyone can verify. Forever.
+ODP is an open standard for verifiable records about objects. With the original files and access to the original registry, anyone can check what was registered. ODP charges no protocol fee.
 
 **New here?** [What this is](https://…) · [Verify something — free, no wallet](https://…)
 
