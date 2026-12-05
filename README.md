@@ -6,6 +6,10 @@
 
 [![MIT license](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE) [![v0.7 alpha](https://img.shields.io/badge/spec-v0.7%20alpha-orange.svg)](SPEC.md) [![CI](https://github.com/object-digital-passport/specifications/actions/workflows/ci.yml/badge.svg)](https://github.com/object-digital-passport/specifications/actions/workflows/ci.yml)
 
+<p align="center">
+  <img src="docs/readme/odp_cover_en.png" alt="Object Digital Passport" width="360">
+</p>
+
 ## What is ODP?
 
 Give an artwork, collectible, product or archival item a portable digital passport. Anyone can check:
@@ -35,9 +39,36 @@ Use a dedicated test wallet and non-sensitive test data while the protocol is in
 | Keep | The portable `.odpass` bundle holds the description, files and registration receipt. |
 | Verify | A reader checks the original registry, compares hashes, and evaluates issuer identity and physical evidence separately. |
 
+```mermaid
+flowchart TB
+    ID["Passport ID and original registry"] --> REG["Read registration and status"]
+    FILE[".odpass"] --> HASH["Recompute hashes"]
+    REG --> MATCH["Compare commitments"]
+    HASH --> MATCH
+    MATCH --> OUT["Separate verification results"]
+    OUT --> HUMAN["Evaluate issuer and object separately"]
+```
+
+If the file is unavailable, the registry can still be read, but file integrity is not verified.
+
 ODP follows [ICOM Object ID](https://icom.museum/en/resources/standards-guidelines/objectid/) principles for describing physical objects. The core record is immutable; a limited issuer withdrawal window and separate signed statements allow corrections and additional evidence. Brands can also register editions.
 
 The deployed v0.7 core has no administrator, proxy or global pause. Nine satellite contracts add separate functions without writing to the core. Independent implementations can read the public registry directly. Long-term verification depends on preserving the original files and access to the original chain; no specific lifetime is guaranteed.
+
+```mermaid
+flowchart TB
+    APP["Applications and SDKs"]
+    CORE["ODP Core<br/>Card, hashes, withdrawal window"]
+    subgraph SAT["Nine independent satellite contracts"]
+        direction TB
+        S1["Editions · Statements · Proofs"]
+        S2["Concerns · Author attestation · Relations"]
+        S3["Hosting · Directory · Document anchoring"]
+    end
+    APP --> CORE
+    APP --> SAT
+    SAT -. "Read only" .-> CORE
+```
 
 ## Project status
 
