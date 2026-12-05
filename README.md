@@ -7,7 +7,7 @@
 [![MIT license](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE) [![v0.7 alpha](https://img.shields.io/badge/spec-v0.7%20alpha-orange.svg)](SPEC.md) [![CI](https://github.com/object-digital-passport/specifications/actions/workflows/ci.yml/badge.svg)](https://github.com/object-digital-passport/specifications/actions/workflows/ci.yml)
 
 <p align="center">
-  <img src="docs/readme/odp_cover_en.png" alt="Object Digital Passport" width="360">
+  <img src="https://raw.githubusercontent.com/object-digital-passport/design-kit/a72e506b0c89c1cbc6474db59439c172b122c91d/brand/odp-mark-black.png" alt="ODP — original white mark on black" width="320">
 </p>
 
 ## What is ODP?

@@ -7,7 +7,7 @@ Give an artwork, collectible, product or archive item a digital passport. Keep t
 [**Verify a passport**](https://object-digital-passport.github.io/verify-07.html) · [Read the standard](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md) · [Join the discussion](https://github.com/object-digital-passport/specifications/discussions)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/object-digital-passport/specifications/main/docs/readme/odp_cover_en.png" alt="Object Digital Passport" width="360">
+  <img src="https://raw.githubusercontent.com/object-digital-passport/design-kit/a72e506b0c89c1cbc6474db59439c172b122c91d/brand/odp-mark-black.png" alt="ODP — original white mark on black" width="320">
 </p>
 
 ## What ODP does
