@@ -25,10 +25,10 @@
 <tbody>
 <tr>
 <td width="900" valign="top">
-<p>I was struck by a problem I came across concerning the examination of works by none other than Leonardo da Vinci: what happens when the experts whose opinions carry legal weight pass away, and new experts are not there to take their place?</p>
-<p>This is a system we need to rethink. I make artworks myself. How, a hundred years from now, will someone be able to establish that I made them, rather than someone passing off a counterfeit as the original?</p>
-<p>Even outside art, think of everyday objects where we want to know whether we are looking at an original: limited collections, sneakers, blind boxes, whatever the product may be. I have lost count of the times when there was a security sticker, but when I actually tried to check authenticity, the website was down, the domain was for sale, or the link went nowhere. And this was official merchandise!</p>
-<p>Object Digital Passport (ODP) is a decentralized, MIT-licensed standard designed to make it possible to register a record about an object on a blockchain for a matter of cents, with no protocol fee for checking it. It sounds simple, but underneath are many details intended to address the needs of artists, brands, services, cultural institutions, consumers and others.</p>
+<p>I was struck by the fact that there is apparently a problem with authenticating the works of… Leonardo da Vinci! The experts whose assessments carry legal weight are passing away, and no new experts are taking their place…</p>
+<p>This is a system we need to rethink. For example, as an artist, I create paintings: how can someone prove in 100 years that I was the one who created them, rather than someone else passing off a counterfeit as the original?</p>
+<p>Even outside art, think of more everyday things where we need to know whether we are looking at the genuine article — limited-edition collections, sneakers, blind boxes — whatever it may be. I've had countless experiences where there was even a security sticker, but as soon as you try (the key word) to verify authenticity, you find that the website is down, the domain is for sale, or the link simply leads nowhere. And this is official merchandise!</p>
+<p>Object Digital Passport (ODP) is a decentralized standard under the MIT license that allows you to create a blockchain record about any object for just a few cents, with free verification. It sounds simple, but under the hood there are many nuances designed to address the needs of everyone involved: artists, brands, services, institutions, consumers, and so on.</p>
 <p align="right"><strong>— Andrei Chernikov, founder of ODP</strong></p>
 </td>
 </tr>
