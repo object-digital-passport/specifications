@@ -2,7 +2,7 @@
 
 [Русский](Issue-a-Passport-ru.md) · [Home](Home.md)
 
-**Type:** how-to · **Version:** v0.7 · **Status:** informative, editorial draft
+If you want information about your work or product to survive and be checkable independently of your website, register your profile once, then issue a passport for the object. You will need a wallet, an application that lets you authorize writes to the network.
 
 > [!WARNING]
 > v0.7 runs on a real network. Independent contract auditing is pending. Use a dedicated test wallet and non-sensitive data. A profile is permanent and a registered card cannot be edited. Published data may remain available after a website copy is deleted.
@@ -17,6 +17,8 @@ In v0.7 the original issuer can revoke once before finalization: 72 hours for C,
 
 [What verification means](How-Verification-Works.md) · [SPEC §8 and §22](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#8-immutable-on-chain-record)
 
+Unfamiliar terms? [Plain-language glossary](Glossary.md).
+
 ## Related pages
 
 - [Profiles and Object ID](Object-ID-Profile.md)
@@ -27,3 +29,5 @@ In v0.7 the original issuer can revoke once before finalization: 72 hours for C,
 [SPEC v0.7, pinned revision](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#8-immutable-on-chain-record) · [Current SPEC](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
 
 This guide explains the rules; it does not replace the English SPEC. A standard capability is not evidence of client readiness.
+
+**Type:** how-to · **Version:** v0.7 · **Status:** informative, editorial draft

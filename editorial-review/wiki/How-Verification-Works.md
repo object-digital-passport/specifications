@@ -2,9 +2,9 @@
 
 [Русский](How-Verification-Works-ru.md) · [Home](Home.md)
 
-**Type:** explanation · **Version:** v0.7 · **Status:** informative, editorial draft
+Suppose someone sends you a photograph of a painting and its passport. You need to answer two different questions: does this photo match the registered materials, and is the object in front of you the same painting? Digital checks can help with the first; the second requires examining the object.
 
-ODP verification is not a single yes/no verdict. It has separate results.
+A hash is a digital fingerprint of a file: if the file changes, its fingerprint normally changes. ODP verification is not a single yes/no verdict. It has separate results.
 
 | Check | Meaning |
 | --- | --- |
@@ -22,6 +22,8 @@ Clients must use independently trusted original-generation information, not subs
 
 [Normative §11](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#11-verification-algorithm) · [Trust boundaries §15.3](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#153-trust-model-and-limitations)
 
+Unfamiliar terms? [Plain-language glossary](Glossary.md).
+
 ## Related pages
 
 - [Storage and Hosting](Storage-and-Hosting.md)
@@ -32,3 +34,5 @@ Clients must use independently trusted original-generation information, not subs
 [SPEC v0.7, pinned revision](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#11-verification-algorithm) · [Current SPEC](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
 
 This guide explains the rules; it does not replace the English SPEC. A standard capability is not evidence of client readiness.
+
+**Type:** explanation · **Version:** v0.7 · **Status:** informative, editorial draft

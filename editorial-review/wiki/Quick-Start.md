@@ -2,9 +2,9 @@
 
 [Русский](Quick-Start-ru.md) · [Home](Home.md)
 
-**Type:** tutorial · **Version:** v0.7 · **Status:** informative, editorial draft
+Someone gave you a digital passport number, for example with a purchase or an artwork. Reading it is rather like opening a public product information card. You do not need to create a profile or understand cryptocurrency.
 
-Goal: learn to read an existing passport without a wallet or paid transaction. You need a valid ID and original generation supplied by an issuer; request them if missing.
+To follow the example, you need a valid passport number (ID) and the original registry version. If you do not have them, ask the person who gave you the passport.
 
 ## If someone gives you a passport
 
@@ -19,6 +19,8 @@ Reading needs no wallet, signature or paid transaction. Never disclose a recover
 
 Want to register an object? [Prepare and issue a passport](Issue-a-Passport.md)
 
+Unfamiliar terms? [Plain-language glossary](Glossary.md).
+
 ## Related pages
 
 - [How Verification Works](How-Verification-Works.md)
@@ -29,3 +31,5 @@ Want to register an object? [Prepare and issue a passport](Issue-a-Passport.md)
 [SPEC v0.7, pinned revision](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#11-verification-algorithm) · [Current SPEC](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
 
 This guide explains the rules; it does not replace the English SPEC. A standard capability is not evidence of client readiness.
+
+**Type:** tutorial · **Version:** v0.7 · **Status:** informative, editorial draft
