@@ -17,22 +17,18 @@
 ## Why we are building ODP
 
 <table width="100%">
-  <tbody>
-    <tr>
-      <td width="900" valign="top">
-        <p><strong>From the founder</strong></p>
-        <p>I was struck by a problem I came across concerning the examination of works by none other than Leonardo da Vinci: what happens when the experts whose opinions carry legal weight pass away, and new experts are not there to take their place?</p>
-
-        <p>This is a system we need to rethink. I make artworks myself. How, a hundred years from now, will someone be able to establish that I made them, rather than someone passing off a counterfeit as the original?</p>
-
-        <p>Even outside art, think of everyday objects where we want to know whether we are looking at an original: limited collections, sneakers, blind boxes, whatever the product may be. I have lost count of the times when there was a security sticker, but when I actually tried to check authenticity, the website was down, the domain was for sale, or the link went nowhere. And this was official merchandise!</p>
-
-        <p>Object Digital Passport (ODP) is a decentralized, MIT-licensed standard designed to make it possible to register a record about an object on a blockchain for a matter of cents, with no protocol fee for checking it. It sounds simple, but underneath are many details intended to address the needs of artists, brands, services, cultural institutions, consumers and others.</p>
-
-        <p align="right"><strong>— Andrei Chernikov, founder of ODP</strong></p>
-      </td>
-    </tr>
-  </tbody>
+<tbody>
+<tr>
+<td width="900" valign="top">
+<p><strong>From the founder</strong></p>
+<p>I was struck by a problem I came across concerning the examination of works by none other than Leonardo da Vinci: what happens when the experts whose opinions carry legal weight pass away, and new experts are not there to take their place?</p>
+<p>This is a system we need to rethink. I make artworks myself. How, a hundred years from now, will someone be able to establish that I made them, rather than someone passing off a counterfeit as the original?</p>
+<p>Even outside art, think of everyday objects where we want to know whether we are looking at an original: limited collections, sneakers, blind boxes, whatever the product may be. I have lost count of the times when there was a security sticker, but when I actually tried to check authenticity, the website was down, the domain was for sale, or the link went nowhere. And this was official merchandise!</p>
+<p>Object Digital Passport (ODP) is a decentralized, MIT-licensed standard designed to make it possible to register a record about an object on a blockchain for a matter of cents, with no protocol fee for checking it. It sounds simple, but underneath are many details intended to address the needs of artists, brands, services, cultural institutions, consumers and others.</p>
+<p align="right"><strong>— Andrei Chernikov, founder of ODP</strong></p>
+</td>
+</tr>
+</tbody>
 </table>
 
 <!-- Translation of the founder's Russian introduction. Before publication: fact-check the Leonardo example and substantiate the cost example with a dated transaction. -->
@@ -67,7 +63,7 @@ It is a record about an object with its own identifier, through which a reader c
 Explore four ways ODP could be used, from creating an object to checking it years later. Expand the scenario that interests you.
 
 <details>
-<summary><img src="https://img.shields.io/badge/01-8250DF?style=flat-square" alt="1" align="middle"> &nbsp; <strong>You are an artist. From the studio to a future archive.</strong></summary>
+<summary>🟪 <strong>01 · You are an artist. From the studio to a future archive.</strong></summary>
 
 ```mermaid
 flowchart LR
@@ -100,7 +96,7 @@ You have finished a painting and want its documentation to survive a sale or han
 ---
 
 <details>
-<summary><img src="https://img.shields.io/badge/02-0969DA?style=flat-square" alt="2" align="middle"> &nbsp; <strong>You are a brand. From a limited production run to the buyer.</strong></summary>
+<summary>🟦 <strong>02 · You are a brand. From a limited production run to the buyer.</strong></summary>
 
 ```mermaid
 flowchart LR
@@ -133,7 +129,7 @@ You are releasing 500 pairs of collectible sneakers and want the information abo
 ---
 
 <details>
-<summary><img src="https://img.shields.io/badge/03-9A6700?style=flat-square" alt="3" align="middle"> &nbsp; <strong>You are a museum. From accession to collection research.</strong></summary>
+<summary>🟨 <strong>03 · You are a museum. From accession to collection research.</strong></summary>
 
 ```mermaid
 flowchart LR
@@ -166,7 +162,7 @@ A museum receives a work with an artist's passport or without one.
 ---
 
 <details>
-<summary><img src="https://img.shields.io/badge/04-1A7F37?style=flat-square" alt="4" align="middle"> &nbsp; <strong>You are a consumer. From choosing an object to resale.</strong></summary>
+<summary>🟩 <strong>04 · You are a consumer. From choosing an object to resale.</strong></summary>
 
 ```mermaid
 flowchart LR
@@ -196,7 +192,7 @@ You have found a rare collectible and want to understand what you can establish 
 
 </details>
 
-[**Open an existing passport**](https://object-digital-passport.github.io/verify-07.html) — no account or wallet required.
+<p align="center"><a href="https://object-digital-passport.github.io/verify-07.html"><strong>Open an existing passport</strong></a> — no account or wallet required.</p>
 
 ---
 
@@ -336,14 +332,15 @@ We welcome independent developers, researchers, artists, designers and organizat
 
 ---
 
-<div align="center">
-
-### Open under the MIT license
-
-<a href="https://github.com/object-digital-passport/specifications/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-24292f" alt="MIT License"></a>
-
-The standard and contracts may be freely used, copied, modified and distributed, including in commercial projects. Copies or substantial portions must retain the copyright and permission notices. The license provides no warranty; the authors are not liable for damages under its terms.
-
-[Full license text](https://github.com/object-digital-passport/specifications/blob/main/LICENSE)
-
-</div>
+<table width="100%">
+<tbody>
+<tr>
+<td width="900" align="center">
+<h3>Open under the MIT license</h3>
+<p><a href="https://github.com/object-digital-passport/specifications/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-24292f" alt="MIT License"></a></p>
+<p>The standard and contracts may be freely used, copied, modified and distributed, including in commercial projects. Copies or substantial portions must retain the copyright and permission notices. The license provides no warranty; the authors are not liable for damages under its terms.</p>
+<p><a href="https://github.com/object-digital-passport/specifications/blob/main/LICENSE">Full license text</a></p>
+</td>
+</tr>
+</tbody>
+</table>
