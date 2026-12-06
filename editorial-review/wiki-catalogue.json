@@ -15,10 +15,14 @@
         "ru": "wiki/Home-ru.md"
       },
       "titles": {
-        "en": "Home",
-        "ru": "Главная"
+        "en": "Welcome to ODP",
+        "ru": "Добро пожаловать в ODP"
       },
-      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#1-overview"
+      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#1-overview",
+      "audience": [
+        "general",
+        "agent"
+      ]
     },
     {
       "id": "Quick-Start",
@@ -32,7 +36,11 @@
         "en": "Quick Start",
         "ru": "Быстрый старт"
       },
-      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#11-verification-algorithm"
+      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#11-verification-algorithm",
+      "audience": [
+        "general",
+        "agent"
+      ]
     },
     {
       "id": "Issue-a-Passport",
@@ -46,7 +54,11 @@
         "en": "Prepare and issue a passport",
         "ru": "Подготовить и выпустить паспорт"
       },
-      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#8-immutable-on-chain-record"
+      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#8-immutable-on-chain-record",
+      "audience": [
+        "general",
+        "agent"
+      ]
     },
     {
       "id": "How-Verification-Works",
@@ -60,7 +72,11 @@
         "en": "How Verification Works",
         "ru": "Как работает проверка"
       },
-      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#11-verification-algorithm"
+      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#11-verification-algorithm",
+      "audience": [
+        "general",
+        "agent"
+      ]
     },
     {
       "id": "Storage-and-Hosting",
@@ -74,7 +90,11 @@
         "en": "Storage and Hosting",
         "ru": "Хранение и публикация"
       },
-      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#2219-photo-copy-storage-and-publication"
+      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#2219-photo-copy-storage-and-publication",
+      "audience": [
+        "general",
+        "agent"
+      ]
     },
     {
       "id": "NFC-Seals",
@@ -88,7 +108,11 @@
         "en": "Physical protection and NFC",
         "ru": "Физическая защита и NFC"
       },
-      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#6-physical-seal"
+      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#6-physical-seal",
+      "audience": [
+        "general",
+        "agent"
+      ]
     },
     {
       "id": "Object-ID-Profile",
@@ -102,7 +126,11 @@
         "en": "Profiles and Object ID",
         "ru": "Профили и описание объекта"
       },
-      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#3-profile-id"
+      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#3-profile-id",
+      "audience": [
+        "general",
+        "agent"
+      ]
     },
     {
       "id": "Editions",
@@ -116,7 +144,11 @@
         "en": "Editions and activation",
         "ru": "Тиражи и активация"
       },
-      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#20-edition-keys-and-activation"
+      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#20-edition-keys-and-activation",
+      "audience": [
+        "general",
+        "agent"
+      ]
     },
     {
       "id": "Statements-and-Concerns",
@@ -130,7 +162,11 @@
         "en": "Statements and concerns",
         "ru": "Заключения и возражения"
       },
-      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#4-institutional-statements-and-affiliation"
+      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#4-institutional-statements-and-affiliation",
+      "audience": [
+        "general",
+        "agent"
+      ]
     },
     {
       "id": "Versions-and-Releases",
@@ -144,7 +180,11 @@
         "en": "Versions and Releases",
         "ru": "Версии и релизы"
       },
-      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#14-versioning"
+      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#14-versioning",
+      "audience": [
+        "general",
+        "agent"
+      ]
     },
     {
       "id": "FAQ",
@@ -158,7 +198,11 @@
         "en": "FAQ",
         "ru": "Вопросы и ответы"
       },
-      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#1-overview"
+      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#1-overview",
+      "audience": [
+        "general",
+        "agent"
+      ]
     },
     {
       "id": "Developer-Quick-Start",
@@ -172,7 +216,11 @@
         "en": "Developer quick start",
         "ru": "Первый тест разработчика"
       },
-      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#10-hashing-normative"
+      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#10-hashing-normative",
+      "audience": [
+        "developer",
+        "agent"
+      ]
     },
     {
       "id": "Agent-Guide",
@@ -186,7 +234,101 @@
         "en": "AI agent source map",
         "ru": "Карта источников для AI-агентов"
       },
-      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#7-networks-and-generations"
+      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#7-networks-and-generations",
+      "audience": [
+        "developer",
+        "agent"
+      ]
+    },
+    {
+      "id": "For-Artists",
+      "type": "explanation",
+      "description": "Artist's journey from studio documentation to handover and future research.",
+      "files": {
+        "en": "wiki/For-Artists.md",
+        "ru": "wiki/For-Artists-ru.md"
+      },
+      "titles": {
+        "en": "I am an artist: why use ODP?",
+        "ru": "Я художник: зачем мне ODP?"
+      },
+      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#9-passport-json",
+      "audience": [
+        "general",
+        "agent"
+      ]
+    },
+    {
+      "id": "For-Buyers",
+      "type": "explanation",
+      "description": "Consumer journey before purchase, during handover and resale.",
+      "files": {
+        "en": "wiki/For-Buyers.md",
+        "ru": "wiki/For-Buyers-ru.md"
+      },
+      "titles": {
+        "en": "I am a buyer: how do I check an object?",
+        "ru": "Я покупатель: как проверить вещь?"
+      },
+      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#11-verification-algorithm",
+      "audience": [
+        "general",
+        "agent"
+      ]
+    },
+    {
+      "id": "For-Brands",
+      "type": "explanation",
+      "description": "Brand's choices for individual items and editions; costs, labels and activation.",
+      "files": {
+        "en": "wiki/For-Brands.md",
+        "ru": "wiki/For-Brands-ru.md"
+      },
+      "titles": {
+        "en": "I make products or editions",
+        "ru": "Я выпускаю товары или тиражи"
+      },
+      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#20-edition-keys-and-activation",
+      "audience": [
+        "general",
+        "agent"
+      ]
+    },
+    {
+      "id": "For-Museums",
+      "type": "explanation",
+      "description": "Accession, independent statements, concerns and preservation.",
+      "files": {
+        "en": "wiki/For-Museums.md",
+        "ru": "wiki/For-Museums-ru.md"
+      },
+      "titles": {
+        "en": "I work with collections or expertise",
+        "ru": "Я работаю с коллекцией или экспертизой"
+      },
+      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#4-institutional-statements-and-affiliation",
+      "audience": [
+        "general",
+        "agent"
+      ]
+    },
+    {
+      "id": "Glossary",
+      "type": "reference",
+      "description": "Definitions of registry, wallet, hash, generation, archive and other terms for newcomers.",
+      "files": {
+        "en": "wiki/Glossary.md",
+        "ru": "wiki/Glossary-ru.md"
+      },
+      "titles": {
+        "en": "Plain-language glossary",
+        "ru": "Словарь простыми словами"
+      },
+      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#1-overview",
+      "audience": [
+        "general",
+        "agent"
+      ]
     }
   ]
 }

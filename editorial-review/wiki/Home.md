@@ -1,42 +1,64 @@
-# Home
+# Welcome to ODP
 
-[Русский](Home-ru.md) · [Home](Home.md)
+[Русский](Home-ru.md)
 
-**Type:** explanation · **Version:** v0.7 · **Status:** informative, editorial draft
+Imagine buying a painting from an artist. Twenty years later it goes to a museum. The artist's website has closed, photographs are scattered among different people, and the paper certificate is missing. How can anyone find out what was originally recorded and which documents belong to that record?
 
-ODP helps preserve information about an object and check whether supplied materials match what was registered. Imagine a museum receiving a painting and documents: it can find the card and compare files without relying on the original platform. A passport alone establishes neither authenticity nor ownership.
+**Object Digital Passport (ODP) is an open standard for digital passports of objects.** It helps preserve information about things and independently check supplied materials, even as owners, websites and applications change.
 
-## What do you want to do?
+## What is a digital passport?
 
-| Goal | Start here |
+It is not a person's passport or a bank card. It is a record about a particular item, work or digital file with its own number, called an identifier.
+
+For example, an artist describes a painting, photographs it and registers a passport. A public registry retains a short card: title, declared authorship, description, who registered the information and when, and digital fingerprints of the materials.
+
+Detailed photographs and documents can be kept locally, handed to another person or published online. The passport number helps locate the record; fingerprints help check whether received materials match those registered.
+
+**A passport is a verifiable starting point for an object's history.** It does not automatically establish authenticity and is not proof of legal ownership.
+
+## Why is this useful?
+
+| Everyday situation | How ODP helps |
 | --- | --- |
-| Read a passport | [Quick Start](Quick-Start.md) |
-| Issue a passport | [Prepare and issue a passport](Issue-a-Passport.md) |
-| Understand verification | [How Verification Works](How-Verification-Works.md) |
-| Develop an application | [Developer quick start](Developer-Quick-Start.md) |
-| Give context to an AI agent | [AI agent source map](Agent-Guide.md) |
+| An artist sells a work and loses contact with the buyer | The registered card remains accessible in its original registry while that registry is available. |
+| A manufacturer's website closes | Reading the card does not need that site. Preserved document copies can be checked separately. |
+| Supplied photos might have been replaced | File fingerprints can be compared. |
+| A museum discovers new information | A separate statement can be added without rewriting the original record. |
 
-## Explore by topic
+## Find your situation
 
-**Tutorials:** [Quick Start](Quick-Start.md) · [Developer quick start](Developer-Quick-Start.md)
+| Who you are or what you need | Start here |
+| --- | --- |
+| Artist, photographer or maker | [From making a work to handing it over](For-Artists.md) |
+| Buying something or already have a passport | [What to check before and after purchase](For-Buyers.md) |
+| Producing goods, merchandise or editions | [How to document products](For-Brands.md) |
+| Museum, collection or expertise | [How to preserve and supplement records](For-Museums.md) |
 
-**How-to guides:** [Prepare and issue a passport](Issue-a-Passport.md) · [Statements and concerns](Statements-and-Concerns.md)
+Just curious? Read [how a passport is checked](How-Verification-Works.md) or the [Plain-language glossary](Glossary.md).
 
-**Explanations:** [How Verification Works](How-Verification-Works.md) · [Storage and Hosting](Storage-and-Hosting.md) · [Physical protection and NFC](NFC-Seals.md) · [Editions and activation](Editions.md) · [Versions and Releases](Versions-and-Releases.md)
+## Try it without registering
 
-**Reference:** [Profiles and Object ID](Object-ID-Profile.md) · [FAQ](FAQ.md) · [AI agent source map](Agent-Guide.md)
+Reading an existing passport needs no account, cryptocurrency wallet or purchase of cryptocurrency. You need the passport number and information about the registry version in which it was created.
 
-## Where authority lies
+[Open the v0.7 web verifier](https://object-digital-passport.github.io/verify-07.html) · [Step-by-step guide](Quick-Start.md)
 
-The Wiki explains. [SPEC.md](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md) defines the exact v0.7 rules. Application implementation and network state need separate evidence. v0.8 proposals are not current rules.
+## How much does it cost?
 
-## Related pages
+ODP charges no protocol fee. Reading requires no paid transaction. Creating a passport incurs a variable network fee. Paid hosting and other third-party services may cost extra.
 
-- [Quick Start](Quick-Start.md)
-- [AI agent source map](Agent-Guide.md)
+## Explore further
 
-## Normative source
+- [Where are photos and documents stored?](Storage-and-Hosting.md)
+- [Can an item be protected against counterfeiting?](NFC-Seals.md)
+- [Frequently asked questions](FAQ.md)
+- [Why are project versions still changing?](Versions-and-Releases.md)
 
-[SPEC v0.7, pinned revision](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#1-overview) · [Current SPEC](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
+## For developers and AI agents
 
-This guide explains the rules; it does not replace the English SPEC. A standard capability is not evidence of client readiness.
+[First local test](Developer-Quick-Start.md) · [Technical source map](Agent-Guide.md) · [Normative specification](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md)
+
+Human explanations and technical rules are different layers of the same documentation.
+
+---
+
+Guide to ODP v0.7. The project is in development; not every described capability is available in every application. [Exact protocol rules](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#1-overview). Editorial draft.
