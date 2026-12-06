@@ -1,0 +1,35 @@
+# ODP documentation rules
+
+Status: editorial proposal, 2026-12-06. English SPEC at 664455e981ccbbb62859ea5f78495fee316e32b5 is the current review baseline. This guide governs explanatory documentation, not protocol rules.
+
+## Reader-oriented structure
+
+Use Diátaxis to choose one primary purpose per page: tutorial (guided learning with a checkable result), how-to (one practical task), explanation (why/how a concept works), reference (lookup). Put the reader's goal first. Use short paragraphs, active voice, descriptive links and familiar terminology. Define terms before using them. Preserve exact protocol identifiers. Use diagrams only if they convey information; include equivalent text and left-to-right flows where appropriate. Keep language pairs aligned by stable file names and shared meanings.
+
+## Agent-oriented structure
+
+Keep AGENTS.md short; route tasks to specific sources instead of inlining the whole spec. llms.txt is a discovery index, not instructions to transact or an assurance that crawlers will read it. Link to raw Markdown, the exact normative revision and machine-readable schemas. The JSON catalogue identifies each page, type, translation and normative anchor. Avoid a manually maintained llms-full duplicate; generate a combined snapshot on demand from the catalogue and current files.
+
+## Evidence and versioning
+
+Every page states version, status and primary normative section; link additional relevant sections at the claims they support. Keep four evidence classes separate: normative rule, implemented behavior, authenticated deployed behavior, proposal. For code claims cite the actual file and revision after reading it. For live claims cite chain and observation block/time. A sourceCommit alone does not reproduce the approved ABI8 build. Unknowns stay unknown. Never use promotional prose, legacy docs or proposed H/NFC behavior as authority for v0.7.
+
+## Review gate
+
+1. Select page type, reader, goal and scope.
+2. Check authoritative source and update both languages.
+3. Run the link/catalogue check. For executable instructions verify commands against package scripts and actually run them in an isolated environment before claiming success.
+4. Check GitHub rendering and accessibility in light/dark and mobile view. A diagram cannot be the only source of an instruction.
+5. Ask a fresh human reader and fresh agent to answer the questions in [reader-tests.md](reader-tests.md) without prior ODP context. Record failures; correct and retest.
+6. Compare live Wiki pages before migration, preserve relevant material, review diff and obtain publication approval. Update the index and its public URL with the publication.
+
+## Sources consulted
+
+- [Diátaxis](https://diataxis.fr/), [Google technical writing](https://developers.google.com/tech-writing/one/audience), [GitHub Wiki docs](https://docs.github.com/en/communities/documenting-your-project-with-wikis): audience, structure, navigation.
+- [GitHub documentation-writer, pinned](https://github.com/github/awesome-copilot/blob/43a11657b19afaa96568f4736a14f80583b8f583/skills/documentation-writer/SKILL.md): classify documentation and maintain consistent language.
+- [Matt Pocock writing-for-agents, pinned](https://github.com/mattpocock/skills/blob/c31e1691f9d22911b0819d8bf8e4624fdf190a9f/skills/productivity/writing-for-agents/SKILL.md): concise context routing, source ownership and checkable completion.
+- [Microsoft wiki-page-writer](https://github.com/microsoft/skills/blob/47eb3888eb42aef074fcb617931bf6e5934e45d9/.github/plugins/deep-wiki/skills/wiki-page-writer/SKILL.md), [wiki-llms-txt](https://github.com/microsoft/skills/blob/47eb3888eb42aef074fcb617931bf6e5934e45d9/.github/plugins/deep-wiki/skills/wiki-llms-txt/SKILL.md): evidence, cross-links, index. Adapted for GitHub Wiki rather than VitePress; no mandatory diagram count or full-text duplication.
+- [AGENTS.md](https://agents.md/), [llms.txt proposal](https://llmstxt.org/): predictable discovery and format.
+- [Anthropic doc-coauthoring](https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring): fresh-reader evaluation idea; not a completed evaluation.
+
+Third-party skills were consulted as editorial references; no external skill package or executable was installed.

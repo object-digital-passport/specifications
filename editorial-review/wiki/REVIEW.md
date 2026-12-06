@@ -5,3 +5,9 @@ These are new bilingual drafts grounded in SPEC at `664455e981ccbbb62859ea5f7849
 [Русская главная](Home-ru.md) · [English home](Home.md)
 
 Before publication: clone the wiki locally, review every existing page and reconcile useful material with these drafts; review the diff and verify all links, diagrams and client claims. Do not copy REVIEW.md itself. Replace draft relative .md links in the Specifications README with published wiki URLs only after approval and publication. In wiki pages convert relative Markdown page links to wiki page URLs or extensionless page names, then test navigation. Preserve historical explanations where useful and clearly identify their generation. No changes to SPEC, releases, main or the live wiki are authorized here.
+
+## Updated review structure
+
+26 pages, 13 bilingual pairs, grouped by Diátaxis. [Editorial rules](../documentation-rules.md) · [Reader evaluation](../reader-tests.md) · [Agent index](../../llms.txt) · [Catalogue](../wiki-catalogue.json).
+
+Run `node editorial-review/check-wiki.mjs` from the repository root before publication. Optional `--full` generates an English aggregate on demand. The root AGENTS.md and llms.txt in this branch are drafts; update paths and publish llms.txt at the website root only after approval. No automatic Wiki sync or public discovery endpoint was installed.

@@ -29,7 +29,7 @@ We separate the standard from any particular service: developers can build their
 <tbody>
 <tr><td><strong>Understand ODP without technical knowledge</strong></td><td><a href="wiki/Home.md">Plain-language guide (Wiki draft)</a></td></tr>
 <tr><td><strong>Read an existing passport</strong></td><td><a href="https://object-digital-passport.github.io/verify-07.html">Web verifier — no wallet</a></td></tr>
-<tr><td><strong>Issue a passport</strong></td><td><a href="wiki/Quick-Start.md">Step-by-step guide and precautions</a></td></tr>
+<tr><td><strong>Issue a passport</strong></td><td><a href="wiki/Issue-a-Passport.md">Step-by-step guide and precautions</a></td></tr>
 <tr><td><strong>Build an application</strong></td><td><a href="https://github.com/object-digital-passport/specifications/blob/main/SPEC.md">SPEC.md</a> · <a href="https://github.com/object-digital-passport/specifications/tree/main/schema/vectors">Conformance vectors</a></td></tr>
 <tr><td><strong>Research or propose an improvement</strong></td><td><a href="https://github.com/object-digital-passport/research">Research</a> · <a href="https://github.com/object-digital-passport/playground">Playground</a> · <a href="https://github.com/object-digital-passport/specifications/discussions">Discussions</a></td></tr>
 </tbody>
@@ -107,6 +107,8 @@ v0.7 (ABI 0.7-redesign-8) is deployed on Polygon mainnet. A new generation intro
 ---
 
 ## For developers
+
+[AI agent source map](wiki/Agent-Guide.md) · [llms.txt](../llms.txt) · [First local test](wiki/Developer-Quick-Start.md)
 
 1. Read the English [SPEC.md](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md), which defines the normative rules.
 2. Select the generation using the [deployment manifest](https://github.com/object-digital-passport/specifications/blob/main/chain/generations.json), not a version number alone.

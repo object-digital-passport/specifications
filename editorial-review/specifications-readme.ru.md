@@ -29,7 +29,7 @@
 <tbody>
 <tr><td><strong>Понять ODP без технических знаний</strong></td><td><a href="wiki/Home-ru.md">Понятное руководство (черновик Wiki)</a></td></tr>
 <tr><td><strong>Посмотреть существующий паспорт</strong></td><td><a href="https://object-digital-passport.github.io/verify-07.html">Веб-верификатор — без кошелька</a></td></tr>
-<tr><td><strong>Создать паспорт</strong></td><td><a href="wiki/Quick-Start-ru.md">Пошаговое руководство и предупреждения</a></td></tr>
+<tr><td><strong>Создать паспорт</strong></td><td><a href="wiki/Issue-a-Passport-ru.md">Пошаговое руководство и предупреждения</a></td></tr>
 <tr><td><strong>Разработать приложение</strong></td><td><a href="https://github.com/object-digital-passport/specifications/blob/main/SPEC.md">SPEC.md</a> · <a href="https://github.com/object-digital-passport/specifications/tree/main/schema/vectors">Тестовые векторы</a></td></tr>
 <tr><td><strong>Исследовать технологию или предложить улучшение</strong></td><td><a href="https://github.com/object-digital-passport/research">Research</a> · <a href="https://github.com/object-digital-passport/playground">Playground</a> · <a href="https://github.com/object-digital-passport/specifications/discussions">Discussions</a></td></tr>
 </tbody>
@@ -107,6 +107,8 @@ v0.7 (ABI 0.7-redesign-8) развёрнута в Polygon mainnet. При сме
 ---
 
 ## Разработчикам
+
+[Карта источников для AI-агентов](wiki/Agent-Guide-ru.md) · [llms.txt](../llms.txt) · [Первый локальный тест](wiki/Developer-Quick-Start-ru.md)
 
 1. Прочитайте английский [SPEC.md](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md) — он определяет нормативные правила.
 2. Выберите поколение по [манифесту развёртывания](https://github.com/object-digital-passport/specifications/blob/main/chain/generations.json), а не по одному номеру версии.

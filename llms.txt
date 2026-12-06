@@ -1,0 +1,42 @@
+# Object Digital Passport
+
+> ODP is an open MIT-licensed standard for verifiable records about physical and digital objects. The deployed v0.7 generation separates an immutable public registry card and hash commitments from optional online storage and local .odpass archives.
+
+Editorial review snapshot; not published Wiki content. Normative revision: 664455e981ccbbb62859ea5f78495fee316e32b5; protocol 0.7; ABI 0.7-redesign-8. Read the English SPEC for rules. Read implementation and tests for client behavior; authenticate deployment state for live claims. Future proposals are not current features. No central administrator or protocol fee. Reads require no transaction. A record establishes registration and data commitments, not authenticity, ownership or real-world identity. Offline archives establish internal consistency only. Select generation by trusted chain/address/runtime/ABI, never the ID or version byte alone.
+
+## Start here
+
+- [Agent source map](editorial-review/wiki/Agent-Guide.md): Route questions to authoritative evidence.
+- [Wiki home](editorial-review/wiki/Home.md): Human-friendly navigation.
+- [Documentation catalogue](editorial-review/wiki-catalogue.json): Page types, languages and normative anchors.
+- [Repository instructions](AGENTS.md): Review-branch guardrails and local checks.
+
+## Normative and technical references
+
+- [SPEC v0.7](https://raw.githubusercontent.com/object-digital-passport/specifications/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md): English normative rules.
+- [Deployment manifest](https://raw.githubusercontent.com/object-digital-passport/specifications/664455e981ccbbb62859ea5f78495fee316e32b5/chain/generations.json): Approved generation identities and runtime pins.
+- [ABI8 build evidence](https://raw.githubusercontent.com/object-digital-passport/specifications/664455e981ccbbb62859ea5f78495fee316e32b5/review/v07-abi8-release/README.md): Approved compiler input and deployment provenance.
+- [Passport schema](https://raw.githubusercontent.com/object-digital-passport/specifications/664455e981ccbbb62859ea5f78495fee316e32b5/schema/passport-0.7.schema.json): Document fields and types.
+- [Statement schema](https://raw.githubusercontent.com/object-digital-passport/specifications/664455e981ccbbb62859ea5f78495fee316e32b5/schema/statement-0.7.schema.json): Statement payload fields.
+- [Bundle format](https://raw.githubusercontent.com/object-digital-passport/specifications/664455e981ccbbb62859ea5f78495fee316e32b5/schema/bundle-0.7/README.md): Archive service files and validation.
+- [Conformance vectors](https://raw.githubusercontent.com/object-digital-passport/specifications/664455e981ccbbb62859ea5f78495fee316e32b5/schema/vectors/README.md): Canonical bytes, hashes and operation/edition fixtures.
+
+## Guides and explanations
+
+- [Quick Start](editorial-review/wiki/Quick-Start.md): Read an existing passport without a wallet; distinguish missing and unavailable.
+- [Prepare and issue a passport](editorial-review/wiki/Issue-a-Passport.md): Preparation, privacy, permanent registration, revocation and print finalization.
+- [How Verification Works](editorial-review/wiki/How-Verification-Works.md): Separate chain, file, issuer and physical-object checks.
+- [Storage and Hosting](editorial-review/wiki/Storage-and-Hosting.md): Registry card, local archive, replaceable hosting and hash checks.
+- [Physical protection and NFC](editorial-review/wiki/NFC-Seals.md): Physical identification, limits and NFC research status.
+- [Profiles and Object ID](editorial-review/wiki/Object-ID-Profile.md): C/B/P/M, self-declared identity and Object ID descriptions.
+- [Editions and activation](editorial-review/wiki/Editions.md): One passport per run, separate keys, activation and limits.
+- [Statements and concerns](editorial-review/wiki/Statements-and-Concerns.md): P/M statements, concerns and withdrawal.
+- [Versions and Releases](editorial-review/wiki/Versions-and-Releases.md): Generation identity, immutable deployments, roadmap and release policy.
+- [Developer quick start](editorial-review/wiki/Developer-Quick-Start.md): Pinned offline vector tutorial with prerequisites and exit criterion.
+
+## Optional
+
+- [FAQ](editorial-review/wiki/FAQ.md): Common questions.
+- [Russian Wiki home](editorial-review/wiki/Home-ru.md): Russian translations.
+- [Roadmap](https://github.com/object-digital-passport/specifications/issues/181): Planned work, not normative.
+- [Release history](https://github.com/object-digital-passport/specifications/releases): Historical snapshots.
