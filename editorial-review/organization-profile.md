@@ -294,8 +294,11 @@ Testing begins in an isolated environment. Deploying a prepared generation to ma
 
 ---
 
-<p align="center"><strong>Open under the MIT license</strong></p>
-<p align="center"><a href="https://github.com/object-digital-passport/specifications/blob/main/LICENSE"><img src="https://img.shields.io/badge/LICENSE-MIT-24292f?style=for-the-badge&amp;labelColor=555555" alt="MIT License"></a></p>
+<table width="100%">
+<thead>
+<tr><th width="650" align="left" valign="middle">Open under the MIT license</th><th width="250" align="right" valign="middle"><a href="https://github.com/object-digital-passport/specifications/blob/main/LICENSE"><img src="https://img.shields.io/badge/LICENSE-MIT-24292f?style=for-the-badge&amp;labelColor=555555" alt="MIT License"></a></th></tr>
+</thead>
+</table>
 
 <div align="center">
 <table width="100%">
