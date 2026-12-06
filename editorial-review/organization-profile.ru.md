@@ -2,11 +2,9 @@
   <img src="https://raw.githubusercontent.com/object-digital-passport/design-kit/a72e506b0c89c1cbc6474db59439c172b122c91d/brand/odp-mark-black.png" alt="Логотип Object Digital Passport" width="160">
 </p>
 
-<h1 align="center">Object Digital Passport</h1>
+<h2 align="center">Object Digital Passport</h2>
 
-<p align="center">
-  <strong>Открытый стандарт проверяемых записей о физических и цифровых объектах.</strong>
-</p>
+<p align="center">Открытый стандарт проверяемых записей о физических и цифровых объектах.</p>
 
 <p align="center">
   <a href="https://github.com/object-digital-passport/specifications/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-24292f?style=flat-square" alt="License: MIT"></a>

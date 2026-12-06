@@ -2,11 +2,9 @@
   <img src="https://raw.githubusercontent.com/object-digital-passport/design-kit/a72e506b0c89c1cbc6474db59439c172b122c91d/brand/odp-mark-black.png" alt="Object Digital Passport logo" width="160">
 </p>
 
-<h1 align="center">Object Digital Passport</h1>
+<h2 align="center">Object Digital Passport</h2>
 
-<p align="center">
-  <strong>An open standard for verifiable records about physical and digital objects.</strong>
-</p>
+<p align="center">An open standard for verifiable records about physical and digital objects.</p>
 
 <p align="center">
   <a href="https://github.com/object-digital-passport/specifications/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-24292f?style=flat-square" alt="License: MIT"></a>
