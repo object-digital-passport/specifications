@@ -20,7 +20,6 @@
 <tbody>
 <tr>
 <td width="900" valign="top">
-<p><strong>From the founder</strong></p>
 <p>I was struck by a problem I came across concerning the examination of works by none other than Leonardo da Vinci: what happens when the experts whose opinions carry legal weight pass away, and new experts are not there to take their place?</p>
 <p>This is a system we need to rethink. I make artworks myself. How, a hundred years from now, will someone be able to establish that I made them, rather than someone passing off a counterfeit as the original?</p>
 <p>Even outside art, think of everyday objects where we want to know whether we are looking at an original: limited collections, sneakers, blind boxes, whatever the product may be. I have lost count of the times when there was a security sticker, but when I actually tried to check authenticity, the website was down, the domain was for sale, or the link went nowhere. And this was official merchandise!</p>
@@ -43,12 +42,12 @@
     <tr><th width="300" align="left">Problem</th><th width="600" align="left">ODP's approach</th></tr>
   </thead>
   <tbody>
-    <tr><td>A service shuts down</td><td>The public record does not require the ODP team to remain operational</td></tr>
-    <tr><td>Data can be changed unnoticed</td><td>Registered descriptions are bound to immutable cryptographic fingerprints</td></tr>
-    <tr><td>Information is locked to a platform</td><td>An open specification, independent applications and portable data</td></tr>
-    <tr><td>Materials are lost during handover</td><td>Self-managed storage and replaceable online locations</td></tr>
-    <tr><td>Registration and checking can be expensive</td><td>No protocol fee; reading requires no transaction</td></tr>
-    <tr><td>Supplied claims are difficult to assess</td><td>Independent data checks and separate supporting statements</td></tr>
+    <tr><td><strong>A service shuts down</strong></td><td>The public record does not require the ODP team to remain operational</td></tr>
+    <tr><td><strong>Data can be changed unnoticed</strong></td><td>Registered descriptions are bound to immutable cryptographic fingerprints</td></tr>
+    <tr><td><strong>Information is locked to a platform</strong></td><td>An open specification, independent applications and portable data</td></tr>
+    <tr><td><strong>Materials are lost during handover</strong></td><td>Self-managed storage and replaceable online locations</td></tr>
+    <tr><td><strong>Registration and checking can be expensive</strong></td><td>No protocol fee; reading requires no transaction</td></tr>
+    <tr><td><strong>Supplied claims are difficult to assess</strong></td><td>Independent data checks and separate supporting statements</td></tr>
   </tbody>
 </table>
 </div>
@@ -65,17 +64,7 @@ Explore four ways ODP could be used, from creating an object to checking it year
 <details>
 <summary>🟪 <strong>01 · You are an artist. From the studio to a future archive.</strong></summary>
 
-```mermaid
-flowchart LR
-    A["Create"]
-    B["Register"]
-    C["Archive and label"]
-    D["Handover"]
-    E["Check years later"]
-    A --> B --> C --> D --> E
-    classDef journey fill:#F3E8FF,stroke:#8250DF,color:#482080,stroke-width:1.5px;
-    class A,B,C,D,E journey;
-```
+<p align="center"><img src="assets/journey-1-en.svg" width="874" alt="Create → Register → Archive and label → Handover → Check years later"></p>
 
 You have finished a painting and want its documentation to survive a sale or handover.
 
@@ -98,17 +87,7 @@ You have finished a painting and want its documentation to survive a sale or han
 <details>
 <summary>🟦 <strong>02 · You are a brand. From a limited production run to the buyer.</strong></summary>
 
-```mermaid
-flowchart LR
-    A["Prepare edition"]
-    B["Register one passport"]
-    C["Label units"]
-    D["Purchase and activate"]
-    E["Resale"]
-    A --> B --> C --> D --> E
-    classDef journey fill:#E7F1FF,stroke:#0969DA,color:#164B87,stroke-width:1.5px;
-    class A,B,C,D,E journey;
-```
+<p align="center"><img src="assets/journey-2-en.svg" width="874" alt="Prepare edition → Register one passport → Label units → Purchase and activate → Resale"></p>
 
 You are releasing 500 pairs of collectible sneakers and want the information about the edition to survive your website.
 
@@ -131,17 +110,7 @@ You are releasing 500 pairs of collectible sneakers and want the information abo
 <details>
 <summary>🟨 <strong>03 · You are a museum. From accession to collection research.</strong></summary>
 
-```mermaid
-flowchart LR
-    A["Accession"]
-    B["Check and archive"]
-    C["Statement or concern"]
-    D["Manage collection"]
-    E["Handover"]
-    A --> B --> C --> D --> E
-    classDef journey fill:#FFF3D6,stroke:#9A6700,color:#6D4800,stroke-width:1.5px;
-    class A,B,C,D,E journey;
-```
+<p align="center"><img src="assets/journey-3-en.svg" width="874" alt="Accession → Check and archive → Statement or concern → Manage collection → Handover"></p>
 
 A museum receives a work with an artist's passport or without one.
 
@@ -164,17 +133,7 @@ A museum receives a work with an artist's passport or without one.
 <details>
 <summary>🟩 <strong>04 · You are a consumer. From choosing an object to resale.</strong></summary>
 
-```mermaid
-flowchart LR
-    A["Find passport"]
-    B["Check details"]
-    C["Compare object"]
-    D["Purchase decision"]
-    E["Keep records"]
-    A --> B --> C --> D --> E
-    classDef journey fill:#E7F6EB,stroke:#1A7F37,color:#15572B,stroke-width:1.5px;
-    class A,B,C,D,E journey;
-```
+<p align="center"><img src="assets/journey-4-en.svg" width="874" alt="Find passport → Check details → Compare object → Purchase decision → Keep records"></p>
 
 You have found a rare collectible and want to understand what you can establish before paying.
 
@@ -191,6 +150,8 @@ You have found a rare collectible and want to understand what you can establish 
 **What ODP adds:** a way to independently inspect registered information without relying on a shop or one application. A passport does not replace examination, proof of ownership or checking the seller.
 
 </details>
+
+<br>
 
 <p align="center"><a href="https://object-digital-passport.github.io/verify-07.html"><strong>Open an existing passport</strong></a> — no account or wallet required.</p>
 
@@ -287,7 +248,8 @@ Testing begins in an isolated environment. Deploying a prepared generation to ma
 
 ## Help shape the standard
 
-We welcome independent developers, researchers, artists, designers and organizations, especially projects working on digital passports, object identification and preservation of object information.
+> [!IMPORTANT]
+> We welcome independent developers, researchers, artists, designers and organizations, especially projects working on digital passports, object identification and preservation of object information.
 
 <div align="center">
 <table width="100%">
@@ -332,15 +294,18 @@ We welcome independent developers, researchers, artists, designers and organizat
 
 ---
 
+<p align="center"><strong>Open under the MIT license</strong></p>
+<p align="center"><a href="https://github.com/object-digital-passport/specifications/blob/main/LICENSE"><img src="https://img.shields.io/badge/LICENSE-MIT-24292f?style=for-the-badge&amp;labelColor=555555" alt="MIT License"></a></p>
+
+<div align="center">
 <table width="100%">
+<thead>
+<tr><th width="300" align="center">Permissions</th><th width="300" align="center">Conditions</th><th width="300" align="center">Limitations</th></tr>
+</thead>
 <tbody>
-<tr>
-<td width="900" align="center">
-<h3>Open under the MIT license</h3>
-<p><a href="https://github.com/object-digital-passport/specifications/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-24292f" alt="MIT License"></a></p>
-<p>The standard and contracts may be freely used, copied, modified and distributed, including in commercial projects. Copies or substantial portions must retain the copyright and permission notices. The license provides no warranty; the authors are not liable for damages under its terms.</p>
-<p><a href="https://github.com/object-digital-passport/specifications/blob/main/LICENSE">Full license text</a></p>
-</td>
-</tr>
+<tr><td valign="top">Use, copy, modify and distribute the standard and contracts, including commercially.</td><td valign="top">Retain copyright and permission notices in copies and substantial portions.</td><td valign="top">No warranty; authors' liability is limited under the license terms.</td></tr>
 </tbody>
 </table>
+</div>
+
+<p align="center"><a href="https://github.com/object-digital-passport/specifications/blob/main/LICENSE">Full license text</a></p>
