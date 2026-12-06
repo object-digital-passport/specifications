@@ -25,7 +25,7 @@ At registration, the public registry assigns an ID and stores a short card, issu
 ODP separates the immutable record from the ways in which materials can be retrieved.
 
 ```mermaid
-flowchart TD
+flowchart LR
     I["Issuer describes an object"] --> R["Registry: card and hashes"]
     I --> H["Online: description and materials"]
     I --> A[".odpass: complete local copy"]
@@ -69,7 +69,7 @@ Results are shown separately. Registration confirmation requires authenticated s
 - **Interoperability.** Physical object descriptions follow [ICOM Object ID](https://icom.museum/en/resources/standards-guidelines/objectid/) principles. ODP is designed to sit beside GS1, IIIF, C2PA and institutional catalogues; full integrations need separate work. ODP is not a regulatory EU DPP.
 
 ```mermaid
-flowchart TD
+flowchart LR
     A["Independent applications"] --> C["ODP Core"]
     A --> S["9 satellite contracts"]
     S -->|read pinned core| C

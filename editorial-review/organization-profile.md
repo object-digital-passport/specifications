@@ -16,31 +16,36 @@
 
 ## Why we are building ODP
 
+> I was struck by a problem I came across concerning the examination of works by none other than Leonardo da Vinci: what happens when the experts whose opinions carry legal weight pass away, and new experts are not there to take their place?
+>
+> This is a system we need to rethink. I make artworks myself. How, a hundred years from now, will someone be able to establish that I made them, rather than someone passing off a counterfeit as the original?
+>
+> Even outside art, think of everyday objects where we want to know whether we are looking at an original: limited collections, sneakers, blind boxes, whatever the product may be. I have lost count of the times when there was a security sticker, but when I actually tried to check authenticity, the website was down, the domain was for sale, or the link went nowhere. And this was official merchandise!
+>
+> Object Digital Passport (ODP) is a decentralized, MIT-licensed standard designed to make it possible to register a record about an object on a blockchain for a matter of cents, with no protocol fee for checking it. It sounds simple, but underneath are many details intended to address the needs of artists, brands, services, cultural institutions, consumers and others.
+>
+> — **Andrei Chernikov, founder of ODP**
+
 <!-- Translation of the founder's Russian introduction. Before publication: fact-check the Leonardo example and substantiate the cost example with a dated transaction. -->
-
-I was struck by a problem I came across concerning the examination of works by none other than Leonardo da Vinci: what happens when the experts whose opinions carry legal weight pass away, and new experts are not there to take their place?
-
-This is a system we need to rethink. I make artworks myself. How, a hundred years from now, will someone be able to establish that I made them, rather than someone passing off a counterfeit as the original?
-
-Even outside art, think of everyday objects where we want to know whether we are looking at an original: limited collections, sneakers, blind boxes, whatever the product may be. I have lost count of the times when there was a security sticker, but when I actually tried to check authenticity, the website was down, the domain was for sale, or the link went nowhere. And this was official merchandise!
-
-Object Digital Passport (ODP) is a decentralized, MIT-licensed standard designed to make it possible to register a record about an object on a blockchain for a matter of cents, with no protocol fee for checking it. It sounds simple, but underneath are many details intended to address the needs of artists, brands, services, cultural institutions, consumers and others.
 
 ---
 
 ## What problems are we addressing?
 
 <div align="center">
-
-| Problem | ODP's approach |
-| --- | --- |
-| A service shuts down | The public record does not require the ODP team to remain operational |
-| Data can be changed unnoticed | Registered descriptions are bound to immutable cryptographic fingerprints |
-| Information is locked to a platform | An open specification, independent applications and portable data |
-| Materials are lost during handover | Self-managed storage and replaceable online locations |
-| Registration and checking can be expensive | No protocol fee; reading requires no transaction |
-| Supplied claims are difficult to assess | Independent data checks and separate supporting statements |
-
+<table width="100%">
+  <thead>
+    <tr><th width="300" align="left">Problem</th><th width="600" align="left">ODP's approach</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>A service shuts down</td><td>The public record does not require the ODP team to remain operational</td></tr>
+    <tr><td>Data can be changed unnoticed</td><td>Registered descriptions are bound to immutable cryptographic fingerprints</td></tr>
+    <tr><td>Information is locked to a platform</td><td>An open specification, independent applications and portable data</td></tr>
+    <tr><td>Materials are lost during handover</td><td>Self-managed storage and replaceable online locations</td></tr>
+    <tr><td>Registration and checking can be expensive</td><td>No protocol fee; reading requires no transaction</td></tr>
+    <tr><td>Supplied claims are difficult to assess</td><td>Independent data checks and separate supporting statements</td></tr>
+  </tbody>
+</table>
 </div>
 
 
@@ -56,7 +61,7 @@ Explore four ways ODP could be used, from creating an object to checking it year
 <summary><strong>1. You are an artist. From the studio to a future archive.</strong></summary>
 
 ```mermaid
-flowchart TD
+flowchart LR
     A["Create"]
     B["Register"]
     C["Archive and label"]
@@ -81,7 +86,7 @@ You have finished a painting and want its documentation to survive a sale or han
 <summary><strong>2. You are a brand. From a limited production run to the buyer.</strong></summary>
 
 ```mermaid
-flowchart TD
+flowchart LR
     A["Prepare edition"]
     B["Register one passport"]
     C["Label units"]
@@ -106,7 +111,7 @@ You are releasing 500 pairs of collectible sneakers and want the information abo
 <summary><strong>3. You are a museum. From accession to collection research.</strong></summary>
 
 ```mermaid
-flowchart TD
+flowchart LR
     A["Accession"]
     B["Check and archive"]
     C["Statement or concern"]
@@ -131,7 +136,7 @@ A museum receives a work with an artist's passport or without one.
 <summary><strong>4. You are a consumer. From choosing an object to resale.</strong></summary>
 
 ```mermaid
-flowchart TD
+flowchart LR
     A["Find passport"]
     B["Check details"]
     C["Compare object"]
@@ -163,7 +168,7 @@ The public registry holds a short object card, registration date, issuer identif
 Detailed descriptions, photographs and other materials can be kept separately, on independent hosting or in a portable `.odpass` archive. The archive provides a way to preserve and hand over the full description and original materials yourself. It is not required to read the public card.
 
 ```mermaid
-flowchart TD
+flowchart LR
     O["Object description"] --> R["Public registry"]
     O --> H["Online storage"]
     O --> A["Local .odpass archive"]
@@ -184,14 +189,17 @@ A passport helps establish what was registered and when. Object authenticity, ow
 A digital passport alone does not prevent an object from being copied. ODP makes it possible to combine identification methods: the more independent characteristics a counterfeit has to reproduce, the harder it becomes to make a convincing copy.
 
 <div align="center">
-
-| Layer | What it adds |
-| :---: | :--- |
-| **1. Description and digital fingerprints** | Photographs, materials, dimensions and distinguishing features; for a digital object, the original file hash. |
-| **2. Physical marking** | QR, readable ID and an optional numbered seal. They connect the object to a record and can help reveal signs of label transfer. |
-| **3. Individual concealed edition code** | A separate unit key, one-time activation and its recorded time. |
-| **4. Cryptographic NFC tag — research** | Additional tag checks using a cryptographic response and, where supported, evidence of tampering. |
-
+<table width="100%">
+  <thead>
+    <tr><th width="300" align="left">Layer</th><th width="600" align="left">What it adds</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>1. Description and digital fingerprints</strong></td><td>Photographs, materials, dimensions and distinguishing features; for a digital object, the original file hash.</td></tr>
+    <tr><td><strong>2. Physical marking</strong></td><td>QR, readable ID and an optional numbered seal. They connect the object to a record and can help reveal signs of label transfer.</td></tr>
+    <tr><td><strong>3. Individual concealed edition code</strong></td><td>A separate unit key, one-time activation and its recorded time.</td></tr>
+    <tr><td><strong>4. Cryptographic NFC tag — research</strong></td><td>Additional tag checks using a cryptographic response and, where supported, evidence of tampering.</td></tr>
+  </tbody>
+</table>
 </div>
 
 These are explanatory layers, not official ODP certification classes. They can be combined; a QR can be copied, a concealed code can leak or be copied, and an NFC tag requires secure physical binding. Secure NFC authentication (including research into NTAG 424 DNA TagTamper) is not a shipped v0.7 feature. [NFC research](https://github.com/object-digital-passport/specifications/issues/119).
@@ -214,22 +222,31 @@ ODP is intended to complement existing catalogues and standards, not replace the
 
 ## The project today
 
-ODP is in alpha development: the public registry is already live. Our goal is a stable release in 2027.
+ODP is developed in the open. Records are already registered on Polygon mainnet, where the protocol operates with real transactions and network fees.
 
 <div align="center">
 
 ```mermaid
 flowchart LR
-    A["v0.7 · now<br/>Live alpha registry"] --> B["v0.8<br/>Research and testing"]
-    B --> C["v1.0 · 2027 goal<br/>Stable release"]
+    A["v0.7 · now"] --> B["v0.8"] --> C["v1.0<br/>2027 goal"]
     style A stroke-width:3px
 ```
 
-[Roadmap](https://github.com/object-digital-passport/specifications/issues/181) · [Stable release criteria](https://github.com/object-digital-passport/specifications/issues/202)
-
 </div>
 
-2027 is a target, not a promised release date. See [Specifications](https://github.com/object-digital-passport/specifications) for client readiness, audit status and research.
+### How releases work
+
+Before the stable release, we develop the protocol through generations: v0.7, v0.8 and onward. Changes to core rules require a new contract; profiles and passports of the new generation are registered anew, while historical records remain in their original registry. Documentation and application updates, such as v0.7.1, do not require a new core contract.
+
+Testing begins in an isolated environment. Deploying a prepared generation to mainnet allows us to evaluate real-world operation, but does not replace testing or independent security review.
+
+**Our goal is a stable release in 2027.** The v1.0 core is intended as a long-term foundation that does not require routine replacement as applications and extensions evolve. Deployed cores are already immutable; stability means ending routine generation changes, not modifying previously deployed contracts.
+
+<p align="center">
+  <a href="https://github.com/object-digital-passport/specifications/releases">Release history</a> ·
+  <a href="https://github.com/object-digital-passport/specifications/issues/181">Roadmap</a> ·
+  <a href="https://github.com/object-digital-passport/specifications/issues/202">Stable release criteria</a>
+</p>
 
 ---
 
@@ -238,35 +255,56 @@ flowchart LR
 We welcome independent developers, researchers, artists, designers and organizations, especially projects working on digital passports, object identification and preservation of object information.
 
 <div align="center">
-
-| Area | First step |
-| --- | --- |
-| Development and interoperability | [Try the conformance vectors](https://github.com/object-digital-passport/specifications/tree/main/schema/vectors) |
-| Security and physical labels | [Explore research questions](https://github.com/object-digital-passport/research) |
-| Art, archives and design | [Explore pilot scenarios](https://github.com/object-digital-passport/playground) |
-
+<table width="100%">
+  <thead>
+    <tr><th width="300" align="left">Area</th><th width="600" align="left">First step</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Development and interoperability</td><td><a href="https://github.com/object-digital-passport/specifications/tree/main/schema/vectors">Try the conformance vectors</a></td></tr>
+    <tr><td>Security and physical labels</td><td><a href="https://github.com/object-digital-passport/research">Explore research questions</a></td></tr>
+    <tr><td>Art, archives and design</td><td><a href="https://github.com/object-digital-passport/playground">Explore pilot scenarios</a></td></tr>
+  </tbody>
+</table>
 </div>
 
-[Discuss a proposal](https://github.com/object-digital-passport/specifications/discussions) · [Report a vulnerability privately](https://github.com/object-digital-passport/specifications/security/advisories/new)
+<p align="center">
+  <a href="https://github.com/object-digital-passport/specifications/discussions">Discuss a proposal</a> ·
+  <a href="https://github.com/object-digital-passport/specifications/security/advisories/new">Report a vulnerability privately</a>
+</p>
 
-Organization membership is not required.
+<p align="center">Organization membership is not required.</p>
 
 ---
 
 ## Repositories
 
 <div align="center">
-
-| Repository | Purpose |
-| --- | --- |
-| [Specifications](https://github.com/object-digital-passport/specifications) | Standard, contracts and conformance vectors |
-| [Web App](https://github.com/object-digital-passport/object-digital-passport.github.io) | Browser client |
-| [Playground](https://github.com/object-digital-passport/playground) | Experiments and pilots |
-| [Research](https://github.com/object-digital-passport/research) | Research and interoperability |
-| [Design Kit](https://github.com/object-digital-passport/design-kit) | Visual identity |
-| [Swift Core](https://github.com/object-digital-passport/swift-core) | Swift library for working with the protocol |
-| [Profile Directory](https://github.com/object-digital-passport/odp-profile-directory) | Independent directory format |
-
+<table width="100%">
+  <thead>
+    <tr><th width="300" align="left">Repository</th><th width="600" align="left">Purpose</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><a href="https://github.com/object-digital-passport/specifications">Specifications</a></td><td>Standard, contracts and conformance vectors</td></tr>
+    <tr><td><a href="https://github.com/object-digital-passport/object-digital-passport.github.io">Web App</a></td><td>Browser client</td></tr>
+    <tr><td><a href="https://github.com/object-digital-passport/playground">Playground</a></td><td>Experiments and pilots</td></tr>
+    <tr><td><a href="https://github.com/object-digital-passport/research">Research</a></td><td>Research and interoperability</td></tr>
+    <tr><td><a href="https://github.com/object-digital-passport/design-kit">Design Kit</a></td><td>Visual identity</td></tr>
+    <tr><td><a href="https://github.com/object-digital-passport/swift-core">Swift Core</a></td><td>Swift library for working with the protocol</td></tr>
+    <tr><td><a href="https://github.com/object-digital-passport/odp-profile-directory">Profile Directory</a></td><td>Independent directory format</td></tr>
+  </tbody>
+</table>
 </div>
 
-[The standard and contracts are MIT-licensed](https://github.com/object-digital-passport/specifications/blob/main/LICENSE).
+---
+
+<div align="center">
+
+### Open under the MIT license
+
+<a href="https://github.com/object-digital-passport/specifications/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-24292f" alt="MIT License"></a>
+
+The standard and contracts may be freely used, copied, modified and distributed, including in commercial projects. Copies or substantial portions must retain the copyright and permission notices. The license provides no warranty; the authors are not liable for damages under its terms.
+
+[Full license text](https://github.com/object-digital-passport/specifications/blob/main/LICENSE)
+
+</div>
