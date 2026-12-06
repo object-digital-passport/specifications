@@ -2,6 +2,8 @@
 
 [Русский](Object-ID-Profile-ru.md) · [Home](Home.md)
 
+**Type:** reference · **Version:** v0.7 · **Status:** informative, editorial draft
+
 A profile answers “who registered the information?” A passport answers “which object was described?”
 
 | v0.7 profile | Intended for |
@@ -17,8 +19,15 @@ Physical descriptions use the [ICOM Object ID](https://icom.museum/en/resources/
 
 P/M expert statements are added separately without altering the issuer's record. Independent directories help associate profiles with organizations but are not central identity authorities. A client may display an organization name only for an active listing with the directory operator identified.
 
-[SPEC §3](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#3-profile-id) · [Passport §9](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#9-passport-json) · [Directories](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#2210-institution-identity-and-independent-directories-a6)
+[SPEC §3](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#3-profile-id) · [Passport §9](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#9-passport-json) · [Directories](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#2210-institution-identity-and-independent-directories-a6)
 
----
+## Related pages
 
-Plain-language guide to v0.7, not normative specification. Standard capabilities do not establish complete client readiness. [SPEC.md](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
+- [Prepare and issue a passport](Issue-a-Passport.md)
+- [Statements and concerns](Statements-and-Concerns.md)
+
+## Normative source
+
+[SPEC v0.7, pinned revision](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#3-profile-id) · [Current SPEC](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
+
+This guide explains the rules; it does not replace the English SPEC. A standard capability is not evidence of client readiness.

@@ -2,6 +2,8 @@
 
 [Русский](NFC-Seals-ru.md) · [Home](Home.md)
 
+**Type:** explanation · **Version:** v0.7 · **Status:** informative, editorial draft
+
 A passport alone does not protect an object against counterfeiting. Several independent identification methods can be combined.
 
 | Method | What it does and does not establish |
@@ -16,8 +18,15 @@ These are explanatory methods, not official protection grades. Hardware NFC auth
 
 Professional and museum profiles can publish separate statements and evidence-backed concerns. These supplement checks, not automatic verdicts.
 
-[SPEC §6](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#6-physical-seal) · [Editions §20](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#20-edition-keys-and-activation) · [NFC research](https://github.com/object-digital-passport/specifications/issues/119)
+[SPEC §6](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#6-physical-seal) · [Editions §20](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#20-edition-keys-and-activation) · [NFC research](https://github.com/object-digital-passport/specifications/issues/119)
 
----
+## Related pages
 
-Plain-language guide to v0.7, not normative specification. Standard capabilities do not establish complete client readiness. [SPEC.md](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
+- [Editions and activation](Editions.md)
+- [How Verification Works](How-Verification-Works.md)
+
+## Normative source
+
+[SPEC v0.7, pinned revision](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#6-physical-seal) · [Current SPEC](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
+
+This guide explains the rules; it does not replace the English SPEC. A standard capability is not evidence of client readiness.

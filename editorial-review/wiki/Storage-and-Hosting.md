@@ -2,6 +2,8 @@
 
 [Русский](Storage-and-Hosting-ru.md) · [Home](Home.md)
 
+**Type:** explanation · **Version:** v0.7 · **Status:** informative, editorial draft
+
 Think of a passport as a public registry card with supporting materials that can be stored separately.
 
 ```mermaid
@@ -20,8 +22,15 @@ A conforming client checks hashes before using fetched materials, treats hosting
 
 Keep independent backups. A hash is not a backup and cannot reconstruct a file.
 
-[SPEC §15](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#15-odpass-bundle) · [Publication §22.19](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#2219-photo-copy-storage-and-publication)
+[SPEC §15](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#15-odpass-bundle) · [Publication §22.19](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#2219-photo-copy-storage-and-publication)
 
----
+## Related pages
 
-Plain-language guide to v0.7, not normative specification. Standard capabilities do not establish complete client readiness. [SPEC.md](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
+- [How Verification Works](How-Verification-Works.md)
+- [Prepare and issue a passport](Issue-a-Passport.md)
+
+## Normative source
+
+[SPEC v0.7, pinned revision](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#2219-photo-copy-storage-and-publication) · [Current SPEC](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
+
+This guide explains the rules; it does not replace the English SPEC. A standard capability is not evidence of client readiness.

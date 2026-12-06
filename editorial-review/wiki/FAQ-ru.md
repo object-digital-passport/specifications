@@ -2,6 +2,8 @@
 
 [English](FAQ.md) · [Главная](Home-ru.md)
 
+**Тип:** Справочник · **Версия:** v0.7 · **Статус:** пояснение стандарта, редакторский черновик
+
 **Нужен ли мне кошелёк?** Для чтения и проверки — нет. Для регистрации профиля и выпуска нужна транзакция от кошелька.
 
 **Сколько стоит паспорт?** У ODP нет комиссии протокола. Сетевая комиссия Polygon меняется; RPC и хостинг могут стоить денег.
@@ -18,6 +20,13 @@
 
 **Как предложить улучшение?** [Discussions](https://github.com/object-digital-passport/specifications/discussions), [Research](https://github.com/object-digital-passport/research), [Playground](https://github.com/object-digital-passport/playground).
 
----
+## Связанные страницы
 
-Понятное руководство для v0.7, не нормативная спецификация. Возможности стандарта не означают полную готовность приложений. [SPEC.md](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
+- [Быстрый старт](Quick-Start-ru.md)
+- [Хранение и публикация](Storage-and-Hosting-ru.md)
+
+## Нормативный источник
+
+[SPEC v0.7, закреплённая редакция](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#1-overview) · [Актуальная SPEC](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
+
+Этот текст объясняет правила, но не заменяет английскую SPEC. Возможность в стандарте не означает готовность конкретного приложения.

@@ -2,6 +2,8 @@
 
 [English](Versions-and-Releases.md) · [Главная](Home-ru.md)
 
+**Тип:** Объяснение · **Версия:** v0.7 · **Статус:** пояснение стандарта, редакторский черновик
+
 ODP до стабильного релиза развивается по поколениям. Каждое новое поколение ядра получает отдельный контракт. Профили и паспорта относятся к исходному поколению; при переходе на новое они регистрируются заново, но старые записи остаются читаемыми через исходный реестр.
 
 ```mermaid
@@ -17,6 +19,13 @@ v0.7 развёрнута в Polygon mainnet 25 сентября 2026 года, 
 
 [Релизы](https://github.com/object-digital-passport/specifications/releases) · [Манифест](https://github.com/object-digital-passport/specifications/blob/main/chain/generations.json) · [Дорожная карта](https://github.com/object-digital-passport/specifications/issues/181) · [Критерии v1.0](https://github.com/object-digital-passport/specifications/issues/202)
 
----
+## Связанные страницы
 
-Понятное руководство для v0.7, не нормативная спецификация. Возможности стандарта не означают полную готовность приложений. [SPEC.md](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
+- [Карта источников для AI-агентов](Agent-Guide-ru.md)
+- [Первый тест разработчика](Developer-Quick-Start-ru.md)
+
+## Нормативный источник
+
+[SPEC v0.7, закреплённая редакция](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#14-versioning) · [Актуальная SPEC](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
+
+Этот текст объясняет правила, но не заменяет английскую SPEC. Возможность в стандарте не означает готовность конкретного приложения.

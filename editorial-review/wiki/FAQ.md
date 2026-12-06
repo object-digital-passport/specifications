@@ -2,6 +2,8 @@
 
 [Русский](FAQ-ru.md) · [Home](Home.md)
 
+**Type:** reference · **Version:** v0.7 · **Status:** informative, editorial draft
+
 **Do I need a wallet?** Not to read or check. Profile registration and issuance require a wallet transaction.
 
 **How much does a passport cost?** ODP charges no protocol fee. Polygon gas varies; RPC and hosting may cost money.
@@ -18,6 +20,13 @@
 
 **How can I propose an improvement?** [Discussions](https://github.com/object-digital-passport/specifications/discussions), [Research](https://github.com/object-digital-passport/research), [Playground](https://github.com/object-digital-passport/playground).
 
----
+## Related pages
 
-Plain-language guide to v0.7, not normative specification. Standard capabilities do not establish complete client readiness. [SPEC.md](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
+- [Quick Start](Quick-Start.md)
+- [Storage and Hosting](Storage-and-Hosting.md)
+
+## Normative source
+
+[SPEC v0.7, pinned revision](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#1-overview) · [Current SPEC](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
+
+This guide explains the rules; it does not replace the English SPEC. A standard capability is not evidence of client readiness.

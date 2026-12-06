@@ -2,6 +2,8 @@
 
 [Русский](How-Verification-Works-ru.md) · [Home](Home.md)
 
+**Type:** explanation · **Version:** v0.7 · **Status:** informative, editorial draft
+
 ODP verification is not a single yes/no verdict. It has separate results.
 
 | Check | Meaning |
@@ -18,8 +20,15 @@ A QR can be copied. It locates the record but cannot prove a physical object is 
 
 Clients must use independently trusted original-generation information, not substitute the latest registry. Sources, observation time and separate results must be understandable.
 
-[Normative §11](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#11-verification-algorithm) · [Trust boundaries §15.3](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#153-trust-model-and-limitations)
+[Normative §11](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#11-verification-algorithm) · [Trust boundaries §15.3](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#153-trust-model-and-limitations)
 
----
+## Related pages
 
-Plain-language guide to v0.7, not normative specification. Standard capabilities do not establish complete client readiness. [SPEC.md](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
+- [Storage and Hosting](Storage-and-Hosting.md)
+- [Statements and concerns](Statements-and-Concerns.md)
+
+## Normative source
+
+[SPEC v0.7, pinned revision](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#11-verification-algorithm) · [Current SPEC](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
+
+This guide explains the rules; it does not replace the English SPEC. A standard capability is not evidence of client readiness.

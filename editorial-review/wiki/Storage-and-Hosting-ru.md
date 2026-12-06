@@ -2,6 +2,8 @@
 
 [English](Storage-and-Hosting.md) · [Главная](Home-ru.md)
 
+**Тип:** Объяснение · **Версия:** v0.7 · **Статус:** пояснение стандарта, редакторский черновик
+
 Представьте, что паспорт — это карточка в публичном реестре и связанные с ней материалы, которые можно хранить отдельно.
 
 ```mermaid
@@ -20,8 +22,15 @@ flowchart LR
 
 Сохраняйте резервные копии самостоятельно. Хеш — не резервная копия и не средство восстановления файла.
 
-[SPEC §15](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#15-odpass-bundle) · [Публикация §22.19](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#2219-photo-copy-storage-and-publication)
+[SPEC §15](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#15-odpass-bundle) · [Публикация §22.19](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#2219-photo-copy-storage-and-publication)
 
----
+## Связанные страницы
 
-Понятное руководство для v0.7, не нормативная спецификация. Возможности стандарта не означают полную готовность приложений. [SPEC.md](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
+- [Как работает проверка](How-Verification-Works-ru.md)
+- [Подготовить и выпустить паспорт](Issue-a-Passport-ru.md)
+
+## Нормативный источник
+
+[SPEC v0.7, закреплённая редакция](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#2219-photo-copy-storage-and-publication) · [Актуальная SPEC](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
+
+Этот текст объясняет правила, но не заменяет английскую SPEC. Возможность в стандарте не означает готовность конкретного приложения.
