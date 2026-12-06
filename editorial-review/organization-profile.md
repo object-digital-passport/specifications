@@ -16,15 +16,24 @@
 
 ## Why we are building ODP
 
-> I was struck by a problem I came across concerning the examination of works by none other than Leonardo da Vinci: what happens when the experts whose opinions carry legal weight pass away, and new experts are not there to take their place?
->
-> This is a system we need to rethink. I make artworks myself. How, a hundred years from now, will someone be able to establish that I made them, rather than someone passing off a counterfeit as the original?
->
-> Even outside art, think of everyday objects where we want to know whether we are looking at an original: limited collections, sneakers, blind boxes, whatever the product may be. I have lost count of the times when there was a security sticker, but when I actually tried to check authenticity, the website was down, the domain was for sale, or the link went nowhere. And this was official merchandise!
->
-> Object Digital Passport (ODP) is a decentralized, MIT-licensed standard designed to make it possible to register a record about an object on a blockchain for a matter of cents, with no protocol fee for checking it. It sounds simple, but underneath are many details intended to address the needs of artists, brands, services, cultural institutions, consumers and others.
->
-> — **Andrei Chernikov, founder of ODP**
+<table width="100%">
+  <tbody>
+    <tr>
+      <td width="900" valign="top">
+        <p><strong>From the founder</strong></p>
+        <p>I was struck by a problem I came across concerning the examination of works by none other than Leonardo da Vinci: what happens when the experts whose opinions carry legal weight pass away, and new experts are not there to take their place?</p>
+
+        <p>This is a system we need to rethink. I make artworks myself. How, a hundred years from now, will someone be able to establish that I made them, rather than someone passing off a counterfeit as the original?</p>
+
+        <p>Even outside art, think of everyday objects where we want to know whether we are looking at an original: limited collections, sneakers, blind boxes, whatever the product may be. I have lost count of the times when there was a security sticker, but when I actually tried to check authenticity, the website was down, the domain was for sale, or the link went nowhere. And this was official merchandise!</p>
+
+        <p>Object Digital Passport (ODP) is a decentralized, MIT-licensed standard designed to make it possible to register a record about an object on a blockchain for a matter of cents, with no protocol fee for checking it. It sounds simple, but underneath are many details intended to address the needs of artists, brands, services, cultural institutions, consumers and others.</p>
+
+        <p align="right"><strong>— Andrei Chernikov, founder of ODP</strong></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 <!-- Translation of the founder's Russian introduction. Before publication: fact-check the Leonardo example and substantiate the cost example with a dated transaction. -->
 
@@ -57,8 +66,8 @@ It is a record about an object with its own identifier, through which a reader c
 
 Explore four ways ODP could be used, from creating an object to checking it years later. Expand the scenario that interests you.
 
-<details open>
-<summary><strong>1. You are an artist. From the studio to a future archive.</strong></summary>
+<details>
+<summary><img src="https://img.shields.io/badge/01-8250DF?style=flat-square" alt="1" align="middle"> &nbsp; <strong>You are an artist. From the studio to a future archive.</strong></summary>
 
 ```mermaid
 flowchart LR
@@ -68,22 +77,30 @@ flowchart LR
     D["Handover"]
     E["Check years later"]
     A --> B --> C --> D --> E
+    classDef journey fill:#F3E8FF,stroke:#8250DF,color:#482080,stroke-width:1.5px;
+    class A,B,C,D,E journey;
 ```
 
 You have finished a painting and want its documentation to survive a sale or handover.
 
 1. **Create.** Register a creator profile (C) once. Describe the work: title, creation date, materials, dimensions, photographs and distinguishing features. For a digital work, preserve the original file.
+
 2. **Register.** Issue a passport. The public registry records the card, registration date, your profile and digital fingerprints of the materials. You pay the network fee, not an ODP fee.
+
 3. **Prepare the handover.** Keep the complete `.odpass` archive and a backup. Optionally publish the description and permitted materials online. If a label is needed, first check the registered record and confirm readiness for printing. Confirmed print finalization permanently closes revocation; the final QR label with a readable ID can then be exported.
+
 4. **Sell or hand over.** Give the archive to the buyer, gallery or museum with the work. The recipient opens the card by ID or QR, compares available materials and examines the work against the description. Reading requires no wallet. Additional physical marking can use the protection layers described below.
+
 5. **Years later.** A new holder or researcher can find the same record even if your website closes, provided the original registry is accessible. Preserved materials can be checked against registered hashes; later expert statements can be added separately.
 
 **What ODP adds:** a verifiable starting point for the documentation of the work. The record establishes which profile registered the information and when, not authorship or physical authenticity by itself.
 
 </details>
 
+---
+
 <details>
-<summary><strong>2. You are a brand. From a limited production run to the buyer.</strong></summary>
+<summary><img src="https://img.shields.io/badge/02-0969DA?style=flat-square" alt="2" align="middle"> &nbsp; <strong>You are a brand. From a limited production run to the buyer.</strong></summary>
 
 ```mermaid
 flowchart LR
@@ -93,22 +110,30 @@ flowchart LR
     D["Purchase and activate"]
     E["Resale"]
     A --> B --> C --> D --> E
+    classDef journey fill:#E7F1FF,stroke:#0969DA,color:#164B87,stroke-width:1.5px;
+    class A,B,C,D,E journey;
 ```
 
 You are releasing 500 pairs of collectible sneakers and want the information about the edition to survive your website.
 
 1. **Prepare.** Register a brand profile (B), document the run, materials and distinguishing features. Before issuance, prepare individual unit keys and preserve secrets separately from the public archive.
+
 2. **Register the edition.** Issue one edition passport and open the edition with a fixed unit count. The v0.7 mechanism supports up to 1,048,576 units per run, without minting a passport for every unit.
+
 3. **Label.** After confirmed minting, edition opening, commitment checks and print finalization, label the packaging. The outer label carries the ID and unit index, with a separate code under a tamper-evident covering. Publish permitted materials and arrange archive handover.
+
 4. **Purchase.** A buyer checks edition information and unit index before purchase. After purchase, they may reveal the code and initiate a one-time activation in a compatible client; recording activation requires a transaction.
+
 5. **After sale.** A subsequent buyer can read the registered information and, where available, activation time. If the brand changes websites, published material locations can be updated without changing hashes. A further production run needs a new passport and key set.
 
 **What ODP adds:** one verifiable edition record and separate evidence of first access to a unit key.
 
 </details>
 
+---
+
 <details>
-<summary><strong>3. You are a museum. From accession to collection research.</strong></summary>
+<summary><img src="https://img.shields.io/badge/03-9A6700?style=flat-square" alt="3" align="middle"> &nbsp; <strong>You are a museum. From accession to collection research.</strong></summary>
 
 ```mermaid
 flowchart LR
@@ -118,22 +143,30 @@ flowchart LR
     D["Manage collection"]
     E["Handover"]
     A --> B --> C --> D --> E
+    classDef journey fill:#FFF3D6,stroke:#9A6700,color:#6D4800,stroke-width:1.5px;
+    class A,B,C,D,E journey;
 ```
 
 A museum receives a work with an artist's passport or without one.
 
 1. **Accession.** If a passport exists, find it by ID, compare the archive and photographs against the registry, examine the object against the description and independently establish issuer identity. If none exists, the museum may register its own description under a museum profile (M).
+
 2. **Document.** Preserve incoming originals and the archive, and record condition and examination results in the museum's collection system.
+
 3. **Add independent evidence.** Where justified, the museum can register a separate statement about an existing passport. If examination identifies signs of counterfeiting or mismatch, the museum can publish an evidence-backed Concern with a document hash and optional link. The original card remains unchanged; a concern is shown separately and is not an automatic counterfeit verdict.
+
 4. **Manage the collection.** Preserve materials on chosen hosting and in the museum's own archive; use the ID alongside the accession number. Publish separate statements for new research; earlier statements can be withdrawn while their history remains.
+
 5. **Handover or migration.** When transferring an object or changing catalogue software, preserve the original ID and hand over verifiable materials. Another museum can read the same record without access to the first museum's internal database.
 
 **What ODP adds:** a way to bring independent statements from different participants together around one record, without replacing collection catalogues, expertise or legal documents.
 
 </details>
 
+---
+
 <details>
-<summary><strong>4. You are a consumer. From choosing an object to resale.</strong></summary>
+<summary><img src="https://img.shields.io/badge/04-1A7F37?style=flat-square" alt="4" align="middle"> &nbsp; <strong>You are a consumer. From choosing an object to resale.</strong></summary>
 
 ```mermaid
 flowchart LR
@@ -143,14 +176,20 @@ flowchart LR
     D["Purchase decision"]
     E["Keep records"]
     A --> B --> C --> D --> E
+    classDef journey fill:#E7F6EB,stroke:#1A7F37,color:#15572B,stroke-width:1.5px;
+    class A,B,C,D,E journey;
 ```
 
 You have found a rare collectible and want to understand what you can establish before paying.
 
 1. **Find the record.** Scan the QR in a compatible ODP client or enter the readable ID. Reading requires no registration, wallet or signature.
+
 2. **Read the details.** Review the card, registration date, issuer profile and status. Compare the full profile ID with the ID the brand or creator publishes through independently trusted channels.
+
 3. **Compare materials.** If photographs and descriptions are published, a compatible client checks their hashes before use. Compare the pictures, dimensions, materials and features with the object; review separate expert statements when available.
+
 4. **Decide.** For an edition, also check the unit index and activation state in a supporting client. After purchase, you can obtain the archive and, if there is a concealed code, initiate activation. A mismatch or missing evidence calls for investigation, not an automatic counterfeit verdict.
+
 5. **Keep it for the future.** Retain the ID and archive. On resale, give them to the next buyer, who can check the record independently. If the seller's website closes, the card remains accessible as long as the original registry is available.
 
 **What ODP adds:** a way to independently inspect registered information without relying on a shop or one application. A passport does not replace examination, proof of ownership or checking the seller.
