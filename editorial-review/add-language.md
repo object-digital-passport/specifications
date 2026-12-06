@@ -1,4 +1,4 @@
-# Add a language / Добавить язык
+# 🌐 Add a language
 
 1. Fork the repository or create your own branch.
 2. Translate the approved English profile or README, preserving its meaning, links, diagrams, and status of implementation. Use a language suffix such as `README.fr.md`. While the editorial review is open, coordinate the target file with the maintainer; do not overwrite another contributor's draft.
