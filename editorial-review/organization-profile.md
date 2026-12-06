@@ -69,6 +69,8 @@ Explore four ways ODP could be used, from creating an object to checking it year
 <details>
 <summary>🟪 <strong>01 · You are an artist. From the studio to a future archive.</strong></summary>
 
+<br>
+
 <p align="center"><img src="assets/journey-1-en.svg" width="874" alt="Create → Register → Archive and label → Handover → Check years later"></p>
 
 You have finished a painting and want its documentation to survive a sale or handover.
@@ -91,6 +93,8 @@ You have finished a painting and want its documentation to survive a sale or han
 
 <details>
 <summary>🟦 <strong>02 · You are a brand. From a limited production run to the buyer.</strong></summary>
+
+<br>
 
 <p align="center"><img src="assets/journey-2-en.svg" width="874" alt="Prepare edition → Register one passport → Label units → Purchase and activate → Resale"></p>
 
@@ -115,6 +119,8 @@ You are releasing 500 pairs of collectible sneakers and want the information abo
 <details>
 <summary>🟨 <strong>03 · You are a museum. From accession to collection research.</strong></summary>
 
+<br>
+
 <p align="center"><img src="assets/journey-3-en.svg" width="874" alt="Accession → Check and archive → Statement or concern → Manage collection → Handover"></p>
 
 A museum receives a work with an artist's passport or without one.
@@ -137,6 +143,8 @@ A museum receives a work with an artist's passport or without one.
 
 <details>
 <summary>🟩 <strong>04 · You are a consumer. From choosing an object to resale.</strong></summary>
+
+<br>
 
 <p align="center"><img src="assets/journey-4-en.svg" width="874" alt="Find passport → Check details → Compare object → Purchase decision → Keep records"></p>
 
