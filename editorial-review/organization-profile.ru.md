@@ -9,6 +9,13 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/object-digital-passport/specifications/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-24292f?style=flat-square" alt="License: MIT"></a>
+  <a href="https://github.com/object-digital-passport/specifications/releases/tag/v0.7"><img src="https://img.shields.io/badge/Protocol-v0.7-0969da?style=flat-square" alt="Protocol: v0.7"></a>
+  <a href="https://github.com/object-digital-passport/specifications/blob/main/chain/generations.json"><img src="https://img.shields.io/badge/Network-Polygon%20Mainnet-8247e5?style=flat-square" alt="Network: Polygon Mainnet"></a>
+  <a href="https://github.com/object-digital-passport/specifications/blob/main/SPEC.md"><img src="https://img.shields.io/badge/Standard-Open-555555?style=flat-square" alt="Standard: Open"></a>
+</p>
+
+<p align="center">
   <a href="organization-profile.md">🇬🇧 English</a> &nbsp;·&nbsp;
   <a href="organization-profile.ru.md">🇷🇺 Русский</a> &nbsp;·&nbsp;
   <a href="add-language.md"><strong>＋ Хотите добавить язык?</strong></a>
@@ -293,11 +300,7 @@ flowchart LR
 
 ---
 
-<table width="100%">
-<thead>
-<tr><th width="650" align="left" valign="middle">Открытая лицензия MIT</th><th width="250" align="right" valign="middle"><a href="https://github.com/object-digital-passport/specifications/blob/main/LICENSE"><img src="https://img.shields.io/badge/LICENSE-MIT-24292f?style=for-the-badge&amp;labelColor=555555" alt="MIT License"></a></th></tr>
-</thead>
-</table>
+<h3 align="center">Открытая лицензия MIT</h3>
 
 <div align="center">
 <table width="100%">
