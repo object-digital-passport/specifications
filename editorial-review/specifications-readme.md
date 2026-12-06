@@ -27,7 +27,7 @@ We separate the standard from any particular service: developers can build their
 <tr><th width="300" align="left">Task</th><th width="600" align="left">Where to go</th></tr>
 </thead>
 <tbody>
-<tr><td><strong>Understand ODP without technical knowledge</strong></td><td><a href="wiki/Home.md">Plain-language guide (Wiki draft)</a></td></tr>
+<tr><td><strong>Understand ODP without technical knowledge</strong></td><td><a href="wiki/Home.md">Wiki — ODP for first-time readers (draft)</a></td></tr>
 <tr><td><strong>Read an existing passport</strong></td><td><a href="https://object-digital-passport.github.io/verify-07.html">Web verifier — no wallet</a></td></tr>
 <tr><td><strong>Issue a passport</strong></td><td><a href="wiki/Issue-a-Passport.md">Step-by-step guide and precautions</a></td></tr>
 <tr><td><strong>Build an application</strong></td><td><a href="https://github.com/object-digital-passport/specifications/blob/main/SPEC.md">SPEC.md</a> · <a href="https://github.com/object-digital-passport/specifications/tree/main/schema/vectors">Conformance vectors</a></td></tr>

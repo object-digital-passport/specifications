@@ -8,6 +8,6 @@ Before publication: clone the wiki locally, review every existing page and recon
 
 ## Updated review structure
 
-26 pages, 13 bilingual pairs, grouped by Diátaxis. [Editorial rules](../documentation-rules.md) · [Reader evaluation](../reader-tests.md) · [Agent index](../../llms.txt) · [Catalogue](../wiki-catalogue.json).
+36 pages, 18 bilingual pairs. Public navigation follows reader goals and roles; the catalogue retains Diátaxis types and audience. [Editorial rules](../documentation-rules.md) · [Reader evaluation](../reader-tests.md) · [Agent index](../../llms.txt) · [Catalogue](../wiki-catalogue.json).
 
 Run `node editorial-review/check-wiki.mjs` from the repository root before publication. Optional `--full` generates an English aggregate on demand. The root AGENTS.md and llms.txt in this branch are drafts; update paths and publish llms.txt at the website root only after approval. No automatic Wiki sync or public discovery endpoint was installed.

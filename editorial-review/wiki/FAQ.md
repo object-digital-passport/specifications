@@ -2,8 +2,6 @@
 
 [Русский](FAQ-ru.md) · [Home](Home.md)
 
-**Type:** reference · **Version:** v0.7 · **Status:** informative, editorial draft
-
 **Do I need a wallet?** Not to read or check. Profile registration and issuance require a wallet transaction.
 
 **How much does a passport cost?** ODP charges no protocol fee. Polygon gas varies; RPC and hosting may cost money.
@@ -19,6 +17,20 @@
 **Is this an NFT or mandatory European DPP?** No. ODP requires no NFT and does not replace the regulatory EU DPP.
 
 **How can I propose an improvement?** [Discussions](https://github.com/object-digital-passport/specifications/discussions), [Research](https://github.com/object-digital-passport/research), [Playground](https://github.com/object-digital-passport/playground).
+
+**I know nothing about blockchain. Is that a problem?** No. Reading a passport does not require buying cryptocurrency, learning programming or creating a profile.
+
+**Where is the passport itself?** The short card is in a public registry. Full materials can be stored in an .odpass archive or published online. See [Storage and Hosting](Storage-and-Hosting.md).
+
+**Can someone copy the QR?** Yes. Compare the object with the description and photographs; the code only locates a record.
+
+**If the ODP project ends, does everything disappear?** Reading the card does not require the ODP team to remain operational, but does require access to the original registry. Keep your own document copies.
+
+**Can a passport replace a receipt or contract?** No. It documents registered information, not transfer of legal ownership.
+
+**I'm an artist. Where do I start?** [The artist journey](For-Artists.md) explains what to prepare and hand over.
+
+**What are hashes, wallets and registries?** See the [plain-language glossary](Glossary.md).
 
 ## Related pages
 

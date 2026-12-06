@@ -27,7 +27,7 @@
 <tr><th width="300" align="left">Задача</th><th width="600" align="left">Куда перейти</th></tr>
 </thead>
 <tbody>
-<tr><td><strong>Понять ODP без технических знаний</strong></td><td><a href="wiki/Home-ru.md">Понятное руководство (черновик Wiki)</a></td></tr>
+<tr><td><strong>Понять ODP без технических знаний</strong></td><td><a href="wiki/Home-ru.md">Wiki — знакомство с ODP с нуля (черновик)</a></td></tr>
 <tr><td><strong>Посмотреть существующий паспорт</strong></td><td><a href="https://object-digital-passport.github.io/verify-07.html">Веб-верификатор — без кошелька</a></td></tr>
 <tr><td><strong>Создать паспорт</strong></td><td><a href="wiki/Issue-a-Passport-ru.md">Пошаговое руководство и предупреждения</a></td></tr>
 <tr><td><strong>Разработать приложение</strong></td><td><a href="https://github.com/object-digital-passport/specifications/blob/main/SPEC.md">SPEC.md</a> · <a href="https://github.com/object-digital-passport/specifications/tree/main/schema/vectors">Тестовые векторы</a></td></tr>

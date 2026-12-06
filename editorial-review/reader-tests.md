@@ -18,3 +18,19 @@ Run with a new human reader and a new agent without chat history. Start from Wik
 | What is v1.0? | 2027 target, not guaranteed; long-term core, existing contracts already immutable. |
 
 Record pass/fail, evidence, confusing wording and revisions. No fresh-reader or browser evaluation has been performed in this draft.
+
+## First-time nontechnical readers
+
+Ask participants who have never used ODP or a blockchain wallet. Start at Home; do not mention the specification or give hints about navigation. Ask them to explain in their own words, rather than repeat technical terms.
+
+| Task | Observable success |
+| --- | --- |
+| Read the first screen and explain ODP | Can explain what the record is, why it is useful and at least one limitation, without needing technical terms. |
+| An artist wants to document a painting | Finds the artist journey and identifies what to prepare and what to pass to the recipient. |
+| A buyer finds a QR on a product | Finds buyer guidance, knows reading requires no wallet and that QR is not proof of authenticity. |
+| A maker wants to release 500 objects | Finds brand journey, understands one edition passport and individual unit codes. |
+| A museum discovers evidence of a fake | Finds collection journey and understands the separate concern, not automatic verdict. |
+| A website has disappeared | Can find storage guidance and distinguish card, original files and backups. |
+| A reader is confused by hash or wallet | Finds glossary from Home and explains the term in everyday language. |
+
+Acceptance: readers independently find relevant pages and explain the key distinctions. Record wrong turns, jargon and confusion; improve the page rather than coach the reader. These tests are planned, not completed.

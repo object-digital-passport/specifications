@@ -33,3 +33,7 @@ Every page states version, status and primary normative section; link additional
 - [Anthropic doc-coauthoring](https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring): fresh-reader evaluation idea; not a completed evaluation.
 
 Third-party skills were consulted as editorial references; no external skill package or executable was installed.
+
+## Nontechnical entry path
+
+The first screen of Home must answer: what is it, why would I care, and what should I do next? Start with a concrete everyday situation, not the version, architecture or Diátaxis labels. Organize navigation around reader goals and roles. Keep metadata and normative citations at the bottom of public-facing pages; the catalogue retains page type and audience for agents. Explain a term on first use and link the glossary. Keep costs and relevant safety limits near the actions they affect. Preserve a separate developer/agent entry. Do not equate adding more pages with comprehension; evaluate with novice readers using reader-tests.md.

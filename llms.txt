@@ -21,6 +21,14 @@ Editorial review snapshot; not published Wiki content. Normative revision: 66445
 - [Bundle format](https://raw.githubusercontent.com/object-digital-passport/specifications/664455e981ccbbb62859ea5f78495fee316e32b5/schema/bundle-0.7/README.md): Archive service files and validation.
 - [Conformance vectors](https://raw.githubusercontent.com/object-digital-passport/specifications/664455e981ccbbb62859ea5f78495fee316e32b5/schema/vectors/README.md): Canonical bytes, hashes and operation/edition fixtures.
 
+## Newcomer journeys
+
+- [I am an artist: why use ODP?](editorial-review/wiki/For-Artists.md): Artist's journey from studio documentation to handover and future research.
+- [I am a buyer: how do I check an object?](editorial-review/wiki/For-Buyers.md): Consumer journey before purchase, during handover and resale.
+- [I make products or editions](editorial-review/wiki/For-Brands.md): Brand's choices for individual items and editions; costs, labels and activation.
+- [I work with collections or expertise](editorial-review/wiki/For-Museums.md): Accession, independent statements, concerns and preservation.
+- [Plain-language glossary](editorial-review/wiki/Glossary.md): Definitions of registry, wallet, hash, generation, archive and other terms for newcomers.
+
 ## Guides and explanations
 
 - [Quick Start](editorial-review/wiki/Quick-Start.md): Read an existing passport without a wallet; distinguish missing and unavailable.

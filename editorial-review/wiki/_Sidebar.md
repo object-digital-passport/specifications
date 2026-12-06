@@ -2,60 +2,68 @@
 
 ## English
 
-- [Home](Home)
+**Start here**
 
-**Tutorials**
-
+- [Welcome to ODP](Home)
 - [Quick Start](Quick-Start)
-- [Developer quick start](Developer-Quick-Start)
+- [Plain-language glossary](Glossary)
+- [FAQ](FAQ)
 
-**How-to**
+**Find your situation**
+
+- [I am an artist: why use ODP?](For-Artists)
+- [I am a buyer: how do I check an object?](For-Buyers)
+- [I make products or editions](For-Brands)
+- [I work with collections or expertise](For-Museums)
+
+**How ODP works**
 
 - [Prepare and issue a passport](Issue-a-Passport)
-- [Statements and concerns](Statements-and-Concerns)
-
-**Explanation**
-
 - [How Verification Works](How-Verification-Works)
-- [Physical protection and NFC](NFC-Seals)
 - [Storage and Hosting](Storage-and-Hosting)
-- [Versions and Releases](Versions-and-Releases)
+- [Physical protection and NFC](NFC-Seals)
 - [Editions and activation](Editions)
-
-**Reference**
-
 - [Profiles and Object ID](Object-ID-Profile)
-- [FAQ](FAQ)
+- [Statements and concerns](Statements-and-Concerns)
+- [Versions and Releases](Versions-and-Releases)
+
+**Developers and AI agents**
+
+- [Developer quick start](Developer-Quick-Start)
 - [AI agent source map](Agent-Guide)
 
 ## Русский
 
-- [Главная](Home-ru)
+**Начните здесь**
 
-**Учебный пример**
-
+- [Добро пожаловать в ODP](Home-ru)
 - [Быстрый старт](Quick-Start-ru)
-- [Первый тест разработчика](Developer-Quick-Start-ru)
+- [Словарь простыми словами](Glossary-ru)
+- [Вопросы и ответы](FAQ-ru)
 
-**Практическая инструкция**
+**Найдите свою ситуацию**
+
+- [Я художник: зачем мне ODP?](For-Artists-ru)
+- [Я покупатель: как проверить вещь?](For-Buyers-ru)
+- [Я выпускаю товары или тиражи](For-Brands-ru)
+- [Я работаю с коллекцией или экспертизой](For-Museums-ru)
+
+**Как устроен ODP**
 
 - [Подготовить и выпустить паспорт](Issue-a-Passport-ru)
-- [Заключения и возражения](Statements-and-Concerns-ru)
-
-**Объяснение**
-
 - [Как работает проверка](How-Verification-Works-ru)
-- [Физическая защита и NFC](NFC-Seals-ru)
 - [Хранение и публикация](Storage-and-Hosting-ru)
-- [Версии и релизы](Versions-and-Releases-ru)
+- [Физическая защита и NFC](NFC-Seals-ru)
 - [Тиражи и активация](Editions-ru)
-
-**Справочник**
-
 - [Профили и описание объекта](Object-ID-Profile-ru)
-- [Вопросы и ответы](FAQ-ru)
+- [Заключения и возражения](Statements-and-Concerns-ru)
+- [Версии и релизы](Versions-and-Releases-ru)
+
+**Разработчики и AI-агенты**
+
+- [Первый тест разработчика](Developer-Quick-Start-ru)
 - [Карта источников для AI-агентов](Agent-Guide-ru)
 
 ---
 
-[Normative SPEC](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md) · [Releases](https://github.com/object-digital-passport/specifications/releases)
+[Normative SPEC](https://raw.githubusercontent.com/object-digital-passport/specifications/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md)
