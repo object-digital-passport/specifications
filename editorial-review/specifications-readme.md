@@ -1,137 +1,116 @@
-<img src="https://raw.githubusercontent.com/object-digital-passport/design-kit/a72e506b0c89c1cbc6474db59439c172b122c91d/brand/odp-mark-black.png" alt="Object Digital Passport logo" width="96">
+<p align="center"><img src="https://raw.githubusercontent.com/object-digital-passport/design-kit/a72e506b0c89c1cbc6474db59439c172b122c91d/brand/odp-mark-black.png" width="160" alt="ODP"></p>
 
-# Object Digital Passport — Specification
+<h2 align="center">Object Digital Passport — Specification</h2>
 
-**An open protocol for registering and independently checking records about physical and digital objects.**
+<p align="center">Open rules for creating, registering and checking digital object passports.</p>
 
-[Русский](specifications-readme.ru.md) · [Normative specification](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
+<p align="center">
+  <a href="https://github.com/object-digital-passport/specifications/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-24292f?style=flat-square" alt="License: MIT"></a>
+  <a href="https://github.com/object-digital-passport/specifications/releases/tag/v0.7"><img src="https://img.shields.io/badge/Protocol-v0.7-0969da?style=flat-square" alt="Protocol: v0.7"></a>
+  <a href="https://github.com/object-digital-passport/specifications/blob/main/chain/generations.json"><img src="https://img.shields.io/badge/Network-Polygon%20Mainnet-8247e5?style=flat-square" alt="Network: Polygon Mainnet"></a>
+</p>
 
-## Why this standard?
+<p align="center"><a href="specifications-readme.md">🇬🇧 English</a> · <a href="specifications-readme.ru.md">🇷🇺 Русский</a> · <a href="add-language.md">＋ Want to add a language?</a></p>
 
-Information about an object often outlives changes in ownership, applications and storage. Yet a surviving description may be difficult to connect to the original record or check for changes.
+## Why this repository exists
 
-ODP separates registration from storage. Applications can change, materials can move, and registered data remain immutable. This repository defines shared rules for independent implementations.
+A digital passport needs a common set of rules even when different applications create and read it. ODP makes it possible to document an object, register information about it and independently check supplied materials. This repository defines how that should work.
 
-## From an object to a passport
+We separate the standard from any particular service: developers can build their own applications, while artists, brands and museums can choose where to keep their materials.
 
-A creator, brand or museum (the issuer) describes an object. For a physical object, this may include photographs, dimensions, materials and distinguishing features; for a digital object, a description and the original file.
+[ODP overview](https://github.com/object-digital-passport) · [Normative specification](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
 
-At registration, the public registry assigns an ID and stores a short card, issuer ID and wallet, date, classifications and cryptographic hashes. A hash is a digital fingerprint against which a supplied document or file can be compared.
+## Start with what you need
 
-[**Open a v0.7 passport**](https://object-digital-passport.github.io/verify-07.html) — no wallet or archive is required to read the record.
+<table width="100%">
+<thead>
+<tr><th width="300" align="left">Task</th><th width="600" align="left">Where to go</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Understand ODP without technical knowledge</strong></td><td><a href="wiki/Home.md">Plain-language guide (Wiki draft)</a></td></tr>
+<tr><td><strong>Read an existing passport</strong></td><td><a href="https://object-digital-passport.github.io/verify-07.html">Web verifier — no wallet</a></td></tr>
+<tr><td><strong>Issue a passport</strong></td><td><a href="wiki/Quick-Start.md">Step-by-step guide and precautions</a></td></tr>
+<tr><td><strong>Build an application</strong></td><td><a href="https://github.com/object-digital-passport/specifications/blob/main/SPEC.md">SPEC.md</a> · <a href="https://github.com/object-digital-passport/specifications/tree/main/schema/vectors">Conformance vectors</a></td></tr>
+<tr><td><strong>Research or propose an improvement</strong></td><td><a href="https://github.com/object-digital-passport/research">Research</a> · <a href="https://github.com/object-digital-passport/playground">Playground</a> · <a href="https://github.com/object-digital-passport/specifications/discussions">Discussions</a></td></tr>
+</tbody>
+</table>
 
-## Storage and verification
+---
 
-ODP separates the immutable record from the ways in which materials can be retrieved.
+## From an object to a verifiable record
+
+An artist, brand, professional or museum describes an object. At registration the registry assigns a passport ID and stores a short card, issuer information, date and digital fingerprints (hashes) of the data.
 
 ```mermaid
 flowchart LR
-    I["Issuer describes an object"] --> R["Registry: card and hashes"]
-    I --> H["Online: description and materials"]
-    I --> A[".odpass: complete local copy"]
+    I["Object description"] --> R["Public registry"]
+    I --> A["Local .odpass archive"]
+    I --> H["Online storage"]
     R --> V["Read the record"]
     R --> C["Compare materials"]
-    H --> C
     A --> C
+    H --> C
 ```
 
-| Where data reside | What is stored |
-| --- | --- |
-| Public registry | Card, registration information, classifications, hashes and status |
-| Independent hosting | Canonical `passport.json` or an `.odpass` archive; separately, the committed public photo copy |
-| Local `.odpass` | Full description, original files, required supporting materials and receipt |
+<table width="100%">
+<thead>
+<tr><th width="300" align="left">Where data reside</th><th width="600" align="left">What this provides</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Public registry</strong></td><td>Card, status, hashes and registration information are readable without an archive.</td></tr>
+<tr><td><strong>.odpass archive</strong></td><td>Full description, original files and receipt for independent storage and handover.</td></tr>
+<tr><td><strong>Independent hosting</strong></td><td>Optional publication of materials. Locations can change without changing registered hashes.</td></tr>
+</tbody>
+</table>
 
-Online publication is optional. The `ODPHosting` satellite allows the original issuer or its authorized agent to update storage locations (HTTPS, IPFS, Arweave) without changing core hashes. The standard recommends independent retrieval routes rather than one service.
+Hosting is a retrieval route, not a source of trust. A conforming client checks retrieved materials against the registry and does not present mismatching data as verified. Offline checks establish internal consistency, not registration or current status.
 
-A storage address is not a source of trust. Clients must check the canonical document and files against registered SHA-256 commitments, compare card fields and verify other commitments. An archive is checked through its contents and receipt, not a hash of the entire ZIP. Mismatching data must not be accepted as verified; content must be handled safely without executing active code. If hosting is unavailable, the client shows the available card and identifies missing materials.
+[Verification explained](wiki/How-Verification-Works.md) · [Storage and publication](wiki/Storage-and-Hosting.md)
 
-[Hosting](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#hosting) · [Durable storage](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#161-durable-hosting-normative-should) · [Publication and retrieval](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#2219-photo-copy-storage-and-publication)
+---
 
-## What does a check establish?
+## Architecture
 
-| Available evidence | Possible result |
-| --- | --- |
-| Original registry | Registration, issuer ID and wallet, date, card and status |
-| Registry and a separate file | Whether the file matches its registered hash, when one is provided |
-| Archive alone | Internal consistency; registration and current status are unconfirmed |
-| Registry and materials from archive or hosting | Whether the description and available files match registered data |
-
-Results are shown separately. Registration confirmation requires authenticated state from the original registry generation. Object authenticity, ownership and the issuer's real-world identity require independent evidence and comparison with the object.
-
-[Verification algorithm](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#11-verification-algorithm) · [Trust model](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#153-trust-model-and-limitations)
-
-## Why the protocol is built this way
-
-- **Independent core.** The deployed v0.7 core has no administrator, owner, proxy or global pause. Cards, classifications and hashes are immutable.
-- **Development without rewriting the past.** Nine satellite contracts read a pinned core, hold separate state and cannot change its records. New generations do not replace historical addresses.
-- **Independent evidence.** Institutional statements, author attestations, concerns and a statement journal supplement records. Statement withdrawal has its own lifecycle and does not change the card.
-- **Scale.** A B edition passport can cover up to 1,048,576 units with individual keys and separate activation. Units do not have their own passports. Activation does not establish ownership.
-- **Interoperability.** Physical object descriptions follow [ICOM Object ID](https://icom.museum/en/resources/standards-guidelines/objectid/) principles. ODP is designed to sit beside GS1, IIIF, C2PA and institutional catalogues; full integrations need separate work. ODP is not a regulatory EU DPP.
+An immutable core sits at the centre of the current generation. Nine satellite contracts add features without the ability to rewrite the original card.
 
 ```mermaid
 flowchart LR
     A["Independent applications"] --> C["ODP Core"]
     A --> S["9 satellite contracts"]
-    S -->|read pinned core| C
+    S -->|read| C
 ```
 
-<details>
-<summary>Lifecycle rules and extensions</summary>
+- **Independence:** no administrator, owner, proxy or global pause in the core.
+- **Extensibility:** editions, statements, concerns, relations, hosting and other functions remain separate.
+- **Affordability:** no ODP fee; network writes incur gas, reads require no transaction.
+- **Interoperability:** ODP complements existing catalogues and standards rather than requiring their replacement.
+- **Verifiability:** checks are separate; object authenticity and issuer identity require independent evidence.
 
-The original issuer can revoke once before print finalization, within 72 hours for C or 24 hours for B/P/M. After the window or finalization, corrections require a new passport and a separate explanation. Finalization is irreversible; the core does not control physical printing.
+[Core architecture and rules](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#8-immutable-on-chain-record) · [Satellite contracts](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#13-sdk-and-satellite-requirements)
 
-Satellites: editions, author attestations, concerns, hosting, profile directory, relations, institutional statements, document anchoring and statement journal.
+---
 
-[Core](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#8-immutable-on-chain-record) · [Extensions](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#13-sdk-and-satellite-requirements) · [Editions](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#20-edition-keys-and-activation)
+## Current version and development
 
-</details>
+```mermaid
+flowchart LR
+    A["v0.7 · now"] --> B["v0.8"] --> C["v1.0 · 2027 goal"]
+```
 
-## Cost of use
+v0.7 (ABI 0.7-redesign-8) is deployed on Polygon mainnet. A new generation introduces a new contract; historical records remain in their original registry. Documentation and application patches do not require a new core. The v1.0 goal is a long-term core without routine generation replacement.
 
-ODP charges no protocol fee. The current generation uses Polygon, allowing low network costs, although fees vary.
+> [!NOTE]
+> v0.7 remains in development, pending independent contract security review. Full client conformance is not established. Secure NFC authentication and the proposed .odpseal remain research.
 
-| Action | Cost |
-| --- | --- |
-| Profile registration and passport issuance | Network fee |
-| Reading and checking without a network write | No paid transaction |
-| Local archive storage and sharing | No protocol fee |
-| Publishing materials | Terms of the chosen storage provider |
+[Release history](https://github.com/object-digital-passport/specifications/releases) · [Roadmap](https://github.com/object-digital-passport/specifications/issues/181) · [v1.0 readiness](https://github.com/object-digital-passport/specifications/issues/202) · [How versions work](wiki/Versions-and-Releases.md)
 
-Third-party RPC, service and hosting providers may charge. Verification requires no mandatory subscription, NFT or ODP account.
-
-## Try it
-
-**[Read an existing passport](https://object-digital-passport.github.io/verify-07.html).** The browser client reads records and revocation status and checks supplied files with an archive; complete §11 result coverage and hosted retrieval implementation require separate assessment. [Earlier generations](https://object-digital-passport.github.io/verify.html) use their original registries.
-
-**Issue a passport.** v0.7 is alpha, pending an independent contract security audit. Use a dedicated test wallet and non-sensitive data. One wallet can register one permanent profile in this registry.
-
-| Type | Intended use |
-| --- | --- |
-| C | Creator |
-| B | Brand |
-| P | Professional |
-| M | Museum or collection |
-
-Types are self-declared. C/P/M issue unique passports only; only B can issue editions.
-
-[Register a profile](https://object-digital-passport.github.io/profile-07.html) · [Issue a passport](https://object-digital-passport.github.io/issue-07.html)
-
-## Development status
-
-| Version | Status |
-| --- | --- |
-| v0.7 | Alpha on Polygon mainnet since 25 September 2026 |
-| v0.7.1 | Documentation and tooling pre-release for the same registry |
-| v0.8 | Proposals and experiments; not deployed |
-| v1.0 | Stable release criteria remain open |
-
-Hardware NFC verification is not shipped in v0.7. The proposed private `.odpseal` remains an experiment without validated hardware results; a holder of the symmetric secret can emulate a tag response.
-
-[Roadmap](https://github.com/object-digital-passport/specifications/issues/181) · [v1.0 readiness](https://github.com/object-digital-passport/specifications/issues/202) · [Deployment manifest](https://github.com/object-digital-passport/specifications/blob/main/chain/generations.json) · [Core contract](https://polygonscan.com/address/0x3281492981DCD492cc2F7c17398134e1D3B5CA1F#code)
+---
 
 ## For developers
 
-Start with [SPEC.md](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md) or reproduce a [conformance vector](https://github.com/object-digital-passport/specifications/tree/main/schema/vectors). Vectors check individual protocol components, not complete client conformance.
+1. Read the English [SPEC.md](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md), which defines the normative rules.
+2. Select the generation using the [deployment manifest](https://github.com/object-digital-passport/specifications/blob/main/chain/generations.json), not a version number alone.
+3. Reproduce a [conformance vector](https://github.com/object-digital-passport/specifications/tree/main/schema/vectors). One passing vector does not establish full client conformance.
 
 ```bash
 cd chain
@@ -140,21 +119,26 @@ npx hardhat clean
 npm run check
 ```
 
-| Resource | Contents |
-| --- | --- |
-| [chain/](https://github.com/object-digital-passport/specifications/tree/main/chain) | Contracts, ABIs and tests |
-| [schema/](https://github.com/object-digital-passport/specifications/tree/main/schema) | Schemas and vectors |
-| [Security model](https://github.com/object-digital-passport/specifications/blob/main/docs/SECURITY.md) | Threats and limitations |
-| [Documentation](https://github.com/object-digital-passport/specifications/blob/main/docs/README.md) | Guides and release history |
+<table width="100%">
+<thead>
+<tr><th width="300" align="left">Resource</th><th width="600" align="left">Purpose</th></tr>
+</thead>
+<tbody>
+<tr><td><strong><a href="https://github.com/object-digital-passport/specifications/tree/main/chain">chain/</a></strong></td><td>Contracts, ABIs, tests and utilities</td></tr>
+<tr><td><strong><a href="https://github.com/object-digital-passport/specifications/tree/main/schema">schema/</a></strong></td><td>Data schemas and conformance vectors</td></tr>
+<tr><td><strong><a href="https://github.com/object-digital-passport/specifications/blob/main/review/v07-abi8-release/README.md">ABI8 release bundle</a></strong></td><td>Approved compiler input for reproducing deployed bytecode; sourceCommit identifies the base revision and is not a substitute for the input.</td></tr>
+<tr><td><strong><a href="https://github.com/object-digital-passport/specifications/blob/main/docs/SECURITY.md">Security model</a></strong></td><td>Trust boundaries and threats</td></tr>
+<tr><td><strong><a href="https://github.com/object-digital-passport/specifications/blob/main/docs/README.md">Documentation</a></strong></td><td>Technical material and historical versions</td></tr>
+</tbody>
+</table>
 
-The [web client](https://github.com/object-digital-passport/object-digital-passport.github.io) is a separate implementation, not the normative standard.
+---
 
 ## Contribute
 
-ODP was started by Andrei Chernikov, an artist and archivist without a formal programming background. The initial implementation was AI-assisted; independent engineering review, security auditing and alternative implementations are especially important.
+> [!IMPORTANT]
+> Independent engineering review, security auditing, research and alternative implementations are especially important to ODP. The initial implementation was AI-assisted.
 
-[Open tasks](https://github.com/object-digital-passport/specifications/issues) · [Discussions](https://github.com/object-digital-passport/specifications/discussions) · [NFC research](https://github.com/object-digital-passport/specifications/issues/119) · [Contribution guide](https://github.com/object-digital-passport/specifications/blob/main/docs/CONTRIBUTING.md) · [Report a vulnerability privately](https://github.com/object-digital-passport/specifications/security/advisories/new)
+<p align="center"><a href="https://github.com/object-digital-passport/specifications/issues">Open tasks</a> · <a href="https://github.com/object-digital-passport/specifications/discussions">Discussions</a> · <a href="https://github.com/object-digital-passport/specifications/blob/main/docs/CONTRIBUTING.md">Contribution guide</a> · <a href="https://github.com/object-digital-passport/specifications/security/advisories/new">Report a vulnerability privately</a></p>
 
-Organization membership is not required.
-
-[MIT license](https://github.com/object-digital-passport/specifications/blob/main/LICENSE). The English SPEC.md is normative; translations are informative.
+<p align="center">Standard and contracts: <a href="https://github.com/object-digital-passport/specifications/blob/main/LICENSE">MIT</a>. English SPEC.md is normative; translations are informative.</p>

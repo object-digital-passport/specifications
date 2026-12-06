@@ -1,137 +1,116 @@
-<img src="https://raw.githubusercontent.com/object-digital-passport/design-kit/a72e506b0c89c1cbc6474db59439c172b122c91d/brand/odp-mark-black.png" alt="Логотип Object Digital Passport" width="96">
+<p align="center"><img src="https://raw.githubusercontent.com/object-digital-passport/design-kit/a72e506b0c89c1cbc6474db59439c172b122c91d/brand/odp-mark-black.png" width="160" alt="ODP"></p>
 
-# Object Digital Passport — Specification
+<h2 align="center">Object Digital Passport — Specification</h2>
 
-**Открытый протокол регистрации и независимой проверки записей о физических и цифровых объектах.**
+<p align="center">Открытые правила создания, регистрации и проверки цифровых паспортов объектов.</p>
 
-[English](specifications-readme.md) · [Нормативная спецификация](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
+<p align="center">
+  <a href="https://github.com/object-digital-passport/specifications/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-24292f?style=flat-square" alt="License: MIT"></a>
+  <a href="https://github.com/object-digital-passport/specifications/releases/tag/v0.7"><img src="https://img.shields.io/badge/Protocol-v0.7-0969da?style=flat-square" alt="Protocol: v0.7"></a>
+  <a href="https://github.com/object-digital-passport/specifications/blob/main/chain/generations.json"><img src="https://img.shields.io/badge/Network-Polygon%20Mainnet-8247e5?style=flat-square" alt="Network: Polygon Mainnet"></a>
+</p>
 
-## Зачем нужен этот стандарт?
+<p align="center"><a href="specifications-readme.md">🇬🇧 English</a> · <a href="specifications-readme.ru.md">🇷🇺 Русский</a> · <a href="add-language.md">＋ Хотите добавить язык?</a></p>
 
-Информация об объекте часто переживает смену владельцев, приложений и хранилищ. Но сохранившееся описание не всегда можно связать с первоначальной записью или проверить, не было ли оно изменено.
+## Зачем нужен этот репозиторий?
 
-ODP разделяет регистрацию сведений и их хранение. Приложения могут меняться, материалы можно переносить, а зарегистрированные данные остаются неизменными. Этот репозиторий определяет общие правила для независимых реализаций.
+У цифрового паспорта должна быть одна понятная система правил, даже если его создают и читают разные приложения. ODP позволяет документировать объект, регистрировать сведения о нём и независимо проверять полученные материалы. Этот репозиторий описывает, как это должно работать.
 
-## От объекта к паспорту
+Мы отделяем стандарт от конкретного сервиса: разработчик может создать собственное приложение, а автор, бренд или музей — самостоятельно выбрать, где хранить свои материалы.
 
-Автор, бренд или музей (издатель) описывает объект. Для физического объекта это могут быть фотографии, размеры, материалы и отличительные признаки; для цифрового — описание и оригинальный файл.
+[Обзор ODP](https://github.com/object-digital-passport) · [Нормативная спецификация](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
 
-При регистрации публичный реестр присваивает записи ID, сохраняет краткую карточку, ID и кошелёк издателя, дату, классификации и криптографические хеши. Хеш — цифровой отпечаток данных, с которым можно сравнить полученный документ или файл.
+## Начните с того, что вам нужно
 
-[**Посмотреть паспорт v0.7**](https://object-digital-passport.github.io/verify-07.html) — кошелёк и архив для чтения записи не нужны.
+<table width="100%">
+<thead>
+<tr><th width="300" align="left">Задача</th><th width="600" align="left">Куда перейти</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Понять ODP без технических знаний</strong></td><td><a href="wiki/Home-ru.md">Понятное руководство (черновик Wiki)</a></td></tr>
+<tr><td><strong>Посмотреть существующий паспорт</strong></td><td><a href="https://object-digital-passport.github.io/verify-07.html">Веб-верификатор — без кошелька</a></td></tr>
+<tr><td><strong>Создать паспорт</strong></td><td><a href="wiki/Quick-Start-ru.md">Пошаговое руководство и предупреждения</a></td></tr>
+<tr><td><strong>Разработать приложение</strong></td><td><a href="https://github.com/object-digital-passport/specifications/blob/main/SPEC.md">SPEC.md</a> · <a href="https://github.com/object-digital-passport/specifications/tree/main/schema/vectors">Тестовые векторы</a></td></tr>
+<tr><td><strong>Исследовать технологию или предложить улучшение</strong></td><td><a href="https://github.com/object-digital-passport/research">Research</a> · <a href="https://github.com/object-digital-passport/playground">Playground</a> · <a href="https://github.com/object-digital-passport/specifications/discussions">Discussions</a></td></tr>
+</tbody>
+</table>
 
-## Хранение и проверка
+---
 
-ODP отделяет неизменяемую запись от способов получения материалов.
+## От объекта к проверяемой записи
+
+Автор, бренд, профессионал или музей описывает объект. При регистрации реестр присваивает паспорту ID и сохраняет краткую карточку, сведения об издателе, дату и цифровые отпечатки (хеши) данных.
 
 ```mermaid
 flowchart LR
-    I["Издатель описывает объект"] --> R["Реестр: карточка и хеши"]
-    I --> H["Онлайн: описание и материалы"]
-    I --> A[".odpass: полная локальная копия"]
+    I["Описание объекта"] --> R["Публичный реестр"]
+    I --> A["Локальный архив .odpass"]
+    I --> H["Онлайн-хранилище"]
     R --> V["Чтение записи"]
-    R --> C["Сверка материалов"]
-    H --> C
+    R --> C["Проверка материалов"]
     A --> C
+    H --> C
 ```
 
-| Где находятся данные | Что хранится |
-| --- | --- |
-| Публичный реестр | Карточка, сведения о регистрации, классификации, хеши и статус |
-| Независимый хостинг | Канонический `passport.json` или архив `.odpass`, отдельно — зарегистрированная публичная копия фото |
-| Локальный `.odpass` | Полное описание, оригинальные файлы, предусмотренные форматом дополнительные материалы и квитанция |
+<table width="100%">
+<thead>
+<tr><th width="300" align="left">Где хранятся данные</th><th width="600" align="left">Что это даёт</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Публичный реестр</strong></td><td>Карточка, статус, хеши и сведения о регистрации доступны без архива.</td></tr>
+<tr><td><strong>Архив .odpass</strong></td><td>Полное описание, оригинальные файлы и квитанция для самостоятельного хранения и передачи.</td></tr>
+<tr><td><strong>Независимый хостинг</strong></td><td>Необязательная публикация материалов. Адреса можно менять без изменения зарегистрированных хешей.</td></tr>
+</tbody>
+</table>
 
-Онлайн-публикация необязательна. Вспомогательный контракт `ODPHosting` позволяет исходному издателю или уполномоченному агенту менять адреса хранения (HTTPS, IPFS, Arweave), не меняя хеши в ядре. Стандарт рекомендует независимые маршруты получения данных, а не единственный сервис.
+Хостинг — только источник получения данных, а не источник доверия. Совместимый клиент сверяет полученные материалы с реестром и не показывает несовпадающие данные как проверенные. Без сети можно проверить внутреннюю согласованность архива, но не подтвердить регистрацию и актуальный статус.
 
-Адрес хранения — не источник доверия. Клиент должен проверить канонический документ и файлы по зарегистрированным SHA-256, сверить поля карточки и другие обязательства. Архив проверяется по содержимому и квитанции, а не по хешу ZIP целиком. Не совпадающие данные нельзя принимать как проверенные; содержимое должно обрабатываться безопасно, без запуска активного кода. При недоступности хостинга клиент показывает доступную карточку и явно сообщает, каких материалов нет.
+[Подробнее о проверке](wiki/How-Verification-Works-ru.md) · [Хранение и публикация](wiki/Storage-and-Hosting-ru.md)
 
-[Хостинг](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#hosting) · [Долговременное хранение](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#161-durable-hosting-normative-should) · [Публикация и получение](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#2219-photo-copy-storage-and-publication)
+---
 
-## Что устанавливает проверка?
+## Архитектура
 
-| Доступные сведения | Возможный результат |
-| --- | --- |
-| Исходный реестр | Регистрация, ID и кошелёк издателя, дата, карточка и статус |
-| Реестр и отдельный файл | Соответствие зарегистрированному хешу файла, если он предусмотрен |
-| Только архив | Внутренняя согласованность; регистрация и актуальный статус не подтверждены |
-| Реестр и материалы из архива или хостинга | Соответствие описания и доступных файлов зарегистрированным данным |
-
-Результаты показываются отдельно. Для подтверждения регистрации требуется аутентифицированное состояние исходного поколения реестра. Подлинность объекта, право собственности и реальная личность издателя требуют независимых свидетельств и сопоставления с самим объектом.
-
-[Алгоритм проверки](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#11-verification-algorithm) · [Модель доверия](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#153-trust-model-and-limitations)
-
-## Почему протокол устроен так
-
-- **Независимое ядро.** В развёрнутом v0.7 нет администратора, владельца, прокси или глобальной остановки. Карточка, классификации и хеши неизменны.
-- **Развитие без переписывания прошлого.** Девять вспомогательных контрактов читают закреплённое ядро, имеют собственное состояние и не могут менять его записи. Новые поколения не подменяют старые адреса.
-- **Независимые свидетельства.** Заявления учреждений, аттестации авторов, замечания и журнал заявлений дополняют запись. Отзыв заявления имеет собственный жизненный цикл и не изменяет карточку.
-- **Масштабирование.** Паспорт тиража B может охватывать до 1 048 576 единиц с индивидуальными ключами и отдельной активацией. Единица не получает отдельный паспорт. Активация не доказывает право собственности.
-- **Совместимость.** Описание физических объектов опирается на принципы [ICOM Object ID](https://icom.museum/en/resources/standards-guidelines/objectid/). ODP задуман рядом с GS1, IIIF, C2PA и музейными каталогами; полноценные интеграции требуют отдельной работы. ODP не является регуляторным EU DPP.
+В центре текущего поколения находится неизменяемое ядро. Девять вспомогательных контрактов добавляют функции, не имея права переписывать исходную карточку.
 
 ```mermaid
 flowchart LR
     A["Независимые приложения"] --> C["Ядро ODP"]
     A --> S["9 вспомогательных контрактов"]
-    S -->|читают закреплённое ядро| C
+    S -->|чтение| C
 ```
 
-<details>
-<summary>Правила жизненного цикла и расширения</summary>
+- **Независимость:** нет администратора, владельца, прокси или глобальной остановки ядра.
+- **Расширяемость:** тиражи, заявления, возражения, связи, хостинг и другие функции работают отдельно.
+- **Доступность:** нет комиссии ODP; запись в сеть требует сетевой комиссии, чтение — нет транзакции.
+- **Совместимость:** ODP дополняет существующие каталоги и стандарты, а не требует их замены.
+- **Проверяемость:** результаты проверки разделены; подлинность предмета и личность издателя требуют независимых свидетельств.
 
-Исходный издатель может один раз отозвать паспорт до финализации печати в пределах 72 часов для C или 24 часов для B/P/M. После срока или финализации исправление требует нового паспорта и отдельного пояснения. Финализация необратима; ядро не контролирует физическую печать.
+[Архитектура и правила ядра](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#8-immutable-on-chain-record) · [Вспомогательные контракты](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#13-sdk-and-satellite-requirements)
 
-Вспомогательные контракты: тиражи, аттестации авторов, замечания, хостинг, каталог профилей, связи, заявления учреждений, хеши документов и журнал заявлений.
+---
 
-[Ядро](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#8-immutable-on-chain-record) · [Расширения](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#13-sdk-and-satellite-requirements) · [Тиражи](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#20-edition-keys-and-activation)
+## Текущая версия и развитие
 
-</details>
+```mermaid
+flowchart LR
+    A["v0.7 · сейчас"] --> B["v0.8"] --> C["v1.0 · цель 2027"]
+```
 
-## Стоимость использования
+v0.7 (ABI 0.7-redesign-8) развёрнута в Polygon mainnet. При смене поколения появляется новый контракт; старые записи остаются в исходном реестре. Патчи документации и приложений не требуют нового ядра. Цель v1.0 — долгосрочное ядро без плановой смены поколений.
 
-ODP не взимает комиссию протокола. В качестве сети для текущего поколения выбран Polygon, что позволяет сохранять низкие сетевые издержки, но размер комиссии меняется.
+> [!NOTE]
+> v0.7 находится в разработке; независимый аудит безопасности контрактов ещё предстоит. Полнота реализации клиентами требований SPEC не подтверждена. Защищённая NFC-аутентификация и предложенный .odpseal остаются исследованиями.
 
-| Действие | Издержки |
-| --- | --- |
-| Регистрация профиля и выпуск паспорта | Сетевая комиссия |
-| Чтение и проверка без записи в сеть | Нет платной транзакции |
-| Локальное хранение и передача архива | Нет комиссии протокола |
-| Публикация материалов | По условиям выбранного хостинга |
+[История релизов](https://github.com/object-digital-passport/specifications/releases) · [Дорожная карта](https://github.com/object-digital-passport/specifications/issues/181) · [Готовность v1.0](https://github.com/object-digital-passport/specifications/issues/202) · [Принцип версий](wiki/Versions-and-Releases-ru.md)
 
-Сторонние RPC, сервисы и хостинги могут взимать плату. Нет обязательной подписки, NFT или аккаунта ODP для проверки.
-
-## Попробовать
-
-**[Прочитать существующий паспорт](https://object-digital-passport.github.io/verify-07.html).** Браузерный клиент читает записи и статус отзыва, сверяет предоставленные файлы с архивом; полнота результатов §11 и реализации получения материалов с хостингов требует отдельной оценки. Для [ранних поколений](https://object-digital-passport.github.io/verify.html) используется исходный реестр.
-
-**Выпустить паспорт.** v0.7 — альфа без независимого аудита безопасности контрактов. Используйте отдельный тестовый кошелёк и нечувствительные данные. Один кошелёк может зарегистрировать один постоянный профиль в этом реестре.
-
-| Тип | Назначение |
-| --- | --- |
-| C | Автор |
-| B | Бренд |
-| P | Профессионал |
-| M | Музей или коллекция |
-
-Тип самодекларируемый. C/P/M выпускают только уникальные паспорта; только B может выпускать тиражи.
-
-[Зарегистрировать профиль](https://object-digital-passport.github.io/profile-07.html) · [Выпустить паспорт](https://object-digital-passport.github.io/issue-07.html)
-
-## Состояние проекта
-
-| Версия | Состояние |
-| --- | --- |
-| v0.7 | Альфа в основной сети Polygon с 25 сентября 2026 года |
-| v0.7.1 | Предрелиз документации и инструментов для того же реестра |
-| v0.8 | Предложения и эксперименты, не развёрнута |
-| v1.0 | Открытые критерии стабильного релиза |
-
-Аппаратная NFC-проверка не выпущена в v0.7. Предложенный приватный `.odpseal` — эксперимент без подтверждённых аппаратных испытаний; держатель симметричного секрета может имитировать ответ метки.
-
-[Дорожная карта](https://github.com/object-digital-passport/specifications/issues/181) · [Готовность v1.0](https://github.com/object-digital-passport/specifications/issues/202) · [Манифест развёртывания](https://github.com/object-digital-passport/specifications/blob/main/chain/generations.json) · [Контракт ядра](https://polygonscan.com/address/0x3281492981DCD492cc2F7c17398134e1D3B5CA1F#code)
+---
 
 ## Разработчикам
 
-Начните с [SPEC.md](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md) или воспроизведите [тестовый вектор](https://github.com/object-digital-passport/specifications/tree/main/schema/vectors). Векторы проверяют отдельные части протокола, не полное соответствие клиента.
+1. Прочитайте английский [SPEC.md](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md) — он определяет нормативные правила.
+2. Выберите поколение по [манифесту развёртывания](https://github.com/object-digital-passport/specifications/blob/main/chain/generations.json), а не по одному номеру версии.
+3. Воспроизведите [тестовый вектор](https://github.com/object-digital-passport/specifications/tree/main/schema/vectors). Проверка одного вектора не означает полного соответствия клиента.
 
 ```bash
 cd chain
@@ -140,21 +119,26 @@ npx hardhat clean
 npm run check
 ```
 
-| Ресурс | Содержание |
-| --- | --- |
-| [chain/](https://github.com/object-digital-passport/specifications/tree/main/chain) | Контракты, ABI и тесты |
-| [schema/](https://github.com/object-digital-passport/specifications/tree/main/schema) | Схемы и векторы |
-| [Модель безопасности](https://github.com/object-digital-passport/specifications/blob/main/docs/ru/SECURITY.md) | Угрозы и ограничения |
-| [Документация](https://github.com/object-digital-passport/specifications/blob/main/docs/ru/README-docs.md) | Руководства и история версий |
+<table width="100%">
+<thead>
+<tr><th width="300" align="left">Ресурс</th><th width="600" align="left">Назначение</th></tr>
+</thead>
+<tbody>
+<tr><td><strong><a href="https://github.com/object-digital-passport/specifications/tree/main/chain">chain/</a></strong></td><td>Контракты, ABI, тесты и инструменты</td></tr>
+<tr><td><strong><a href="https://github.com/object-digital-passport/specifications/tree/main/schema">schema/</a></strong></td><td>Схемы данных и тестовые векторы</td></tr>
+<tr><td><strong><a href="https://github.com/object-digital-passport/specifications/blob/main/review/v07-abi8-release/README.md">Пакет ABI8</a></strong></td><td>Утверждённый ввод компилятора для воспроизведения развёрнутого байткода; sourceCommit обозначает базовую ревизию, не заменяет этот ввод.</td></tr>
+<tr><td><strong><a href="https://github.com/object-digital-passport/specifications/blob/main/docs/ru/SECURITY.md">Модель безопасности</a></strong></td><td>Границы доверия и угрозы</td></tr>
+<tr><td><strong><a href="https://github.com/object-digital-passport/specifications/blob/main/docs/ru/README-docs.md">Документация</a></strong></td><td>Технические материалы и исторические версии</td></tr>
+</tbody>
+</table>
 
-[Веб-клиент](https://github.com/object-digital-passport/object-digital-passport.github.io) — отдельная реализация, не нормативный стандарт.
+---
 
-## Присоединиться
+## Участие
 
-ODP основал Андрей Черников, художник и архивист без формального образования в программировании. Начальная реализация создана с помощью ИИ; независимая инженерная проверка, аудит безопасности и альтернативные реализации особенно важны.
+> [!IMPORTANT]
+> Независимая инженерная проверка, аудит безопасности, исследования и альтернативные реализации особенно важны для ODP. Начальная реализация проекта создана с помощью ИИ.
 
-[Открытые задачи](https://github.com/object-digital-passport/specifications/issues) · [Обсуждения](https://github.com/object-digital-passport/specifications/discussions) · [NFC-исследование](https://github.com/object-digital-passport/specifications/issues/119) · [Правила участия](https://github.com/object-digital-passport/specifications/blob/main/docs/ru/CONTRIBUTING.md) · [Приватное сообщение об уязвимости](https://github.com/object-digital-passport/specifications/security/advisories/new)
+<p align="center"><a href="https://github.com/object-digital-passport/specifications/issues">Открытые задачи</a> · <a href="https://github.com/object-digital-passport/specifications/discussions">Обсуждения</a> · <a href="https://github.com/object-digital-passport/specifications/blob/main/docs/ru/CONTRIBUTING.md">Правила участия</a> · <a href="https://github.com/object-digital-passport/specifications/security/advisories/new">Приватно сообщить об уязвимости</a></p>
 
-Вступать в организацию необязательно.
-
-[Лицензия MIT](https://github.com/object-digital-passport/specifications/blob/main/LICENSE). Английский SPEC.md является нормативным; переводы — информационные.
+<p align="center">Стандарт и контракты — <a href="https://github.com/object-digital-passport/specifications/blob/main/LICENSE">MIT</a>. Английский SPEC.md является нормативным, переводы — информационные.</p>

@@ -1,0 +1,22 @@
+# Versions and Releases
+
+[Русский](Versions-and-Releases-ru.md) · [Home](Home.md)
+
+Before a stable release ODP develops through generations. Each new core generation has a separate contract. Profiles and passports belong to the original generation; moving to a new one requires new registration, while historical records remain readable via their original registry.
+
+```mermaid
+flowchart LR
+    A["v0.7 · now"] --> B["v0.8"] --> C["v1.0 · 2027 goal"]
+```
+
+v0.7 was deployed on Polygon mainnet on 25 September 2026, ABI 0.7-redesign-8. A documentation or tooling update such as v0.7.1 does not change the core address. v0.8 is not deployed.
+
+Testing starts in isolated environments; prepared generations are also evaluated under real mainnet conditions. This does not replace a security audit. The v1.0 goal in 2027 is a long-term immutable core without routine replacement. Already deployed cores are immutable.
+
+Developers must select the contract by trusted address, network, ABI and deployed runtime hash, not a version number alone.
+
+[Releases](https://github.com/object-digital-passport/specifications/releases) · [Manifest](https://github.com/object-digital-passport/specifications/blob/main/chain/generations.json) · [Roadmap](https://github.com/object-digital-passport/specifications/issues/181) · [v1.0 criteria](https://github.com/object-digital-passport/specifications/issues/202)
+
+---
+
+Plain-language guide to v0.7, not normative specification. Standard capabilities do not establish complete client readiness. [SPEC.md](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
