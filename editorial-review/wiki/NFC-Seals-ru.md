@@ -2,6 +2,8 @@
 
 [English](NFC-Seals.md) · [Главная](Home-ru.md)
 
+**Тип:** Объяснение · **Версия:** v0.7 · **Статус:** пояснение стандарта, редакторский черновик
+
 Паспорт сам по себе не делает предмет защищённым от подделки. Можно сочетать несколько независимых способов идентификации.
 
 | Механизм | Что даёт и чего не даёт |
@@ -16,8 +18,15 @@
 
 Профессиональные и музейные профили могут публиковать отдельные заключения и обоснованные возражения. Это дополнительные свидетельства, не автоматический вердикт.
 
-[SPEC §6](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#6-physical-seal) · [Тиражи §20](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#20-edition-keys-and-activation) · [NFC research](https://github.com/object-digital-passport/specifications/issues/119)
+[SPEC §6](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#6-physical-seal) · [Тиражи §20](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#20-edition-keys-and-activation) · [NFC research](https://github.com/object-digital-passport/specifications/issues/119)
 
----
+## Связанные страницы
 
-Понятное руководство для v0.7, не нормативная спецификация. Возможности стандарта не означают полную готовность приложений. [SPEC.md](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
+- [Тиражи и активация](Editions-ru.md)
+- [Как работает проверка](How-Verification-Works-ru.md)
+
+## Нормативный источник
+
+[SPEC v0.7, закреплённая редакция](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#6-physical-seal) · [Актуальная SPEC](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
+
+Этот текст объясняет правила, но не заменяет английскую SPEC. Возможность в стандарте не означает готовность конкретного приложения.

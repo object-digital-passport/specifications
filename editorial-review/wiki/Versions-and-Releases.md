@@ -2,6 +2,8 @@
 
 [Русский](Versions-and-Releases-ru.md) · [Home](Home.md)
 
+**Type:** explanation · **Version:** v0.7 · **Status:** informative, editorial draft
+
 Before a stable release ODP develops through generations. Each new core generation has a separate contract. Profiles and passports belong to the original generation; moving to a new one requires new registration, while historical records remain readable via their original registry.
 
 ```mermaid
@@ -17,6 +19,13 @@ Developers must select the contract by trusted address, network, ABI and deploye
 
 [Releases](https://github.com/object-digital-passport/specifications/releases) · [Manifest](https://github.com/object-digital-passport/specifications/blob/main/chain/generations.json) · [Roadmap](https://github.com/object-digital-passport/specifications/issues/181) · [v1.0 criteria](https://github.com/object-digital-passport/specifications/issues/202)
 
----
+## Related pages
 
-Plain-language guide to v0.7, not normative specification. Standard capabilities do not establish complete client readiness. [SPEC.md](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
+- [AI agent source map](Agent-Guide.md)
+- [Developer quick start](Developer-Quick-Start.md)
+
+## Normative source
+
+[SPEC v0.7, pinned revision](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#14-versioning) · [Current SPEC](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
+
+This guide explains the rules; it does not replace the English SPEC. A standard capability is not evidence of client readiness.

@@ -2,6 +2,8 @@
 
 [English](Object-ID-Profile.md) · [Главная](Home-ru.md)
 
+**Тип:** Справочник · **Версия:** v0.7 · **Статус:** пояснение стандарта, редакторский черновик
+
 Профиль отвечает на вопрос «кто зарегистрировал сведения?». Паспорт отвечает на вопрос «какой объект описан?».
 
 | Профиль v0.7 | Для кого |
@@ -17,8 +19,15 @@
 
 Экспертные заключения P/M добавляются отдельно, не исправляя запись автора. Независимый каталог может помочь сопоставить профиль с организацией, но не является центральным удостоверяющим органом. Имя организации в клиенте допустимо лишь для активной записи с указанием оператора каталога.
 
-[SPEC §3](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#3-profile-id) · [Паспорт §9](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#9-passport-json) · [Каталоги](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#2210-institution-identity-and-independent-directories-a6)
+[SPEC §3](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#3-profile-id) · [Паспорт §9](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#9-passport-json) · [Каталоги](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#2210-institution-identity-and-independent-directories-a6)
 
----
+## Связанные страницы
 
-Понятное руководство для v0.7, не нормативная спецификация. Возможности стандарта не означают полную готовность приложений. [SPEC.md](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
+- [Подготовить и выпустить паспорт](Issue-a-Passport-ru.md)
+- [Заключения и возражения](Statements-and-Concerns-ru.md)
+
+## Нормативный источник
+
+[SPEC v0.7, закреплённая редакция](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#3-profile-id) · [Актуальная SPEC](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
+
+Этот текст объясняет правила, но не заменяет английскую SPEC. Возможность в стандарте не означает готовность конкретного приложения.
