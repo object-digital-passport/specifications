@@ -2,7 +2,7 @@
 
 [Русский](Object-ID-Profile-ru.md) · [Home](Home.md)
 
-**Type:** reference · **Version:** v0.7 · **Status:** informative, editorial draft
+When an artist, shop or museum creates a passport, readers need to distinguish the person or organization registering information from the described object. That is why profiles and passports have separate identifiers.
 
 A profile answers “who registered the information?” A passport answers “which object was described?”
 
@@ -21,6 +21,8 @@ P/M expert statements are added separately without altering the issuer's record.
 
 [SPEC §3](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#3-profile-id) · [Passport §9](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#9-passport-json) · [Directories](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#2210-institution-identity-and-independent-directories-a6)
 
+Unfamiliar terms? [Plain-language glossary](Glossary.md).
+
 ## Related pages
 
 - [Prepare and issue a passport](Issue-a-Passport.md)
@@ -31,3 +33,5 @@ P/M expert statements are added separately without altering the issuer's record.
 [SPEC v0.7, pinned revision](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#3-profile-id) · [Current SPEC](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
 
 This guide explains the rules; it does not replace the English SPEC. A standard capability is not evidence of client readiness.
+
+**Type:** reference · **Version:** v0.7 · **Status:** informative, editorial draft

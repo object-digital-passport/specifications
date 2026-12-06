@@ -2,7 +2,7 @@
 
 [Русский](Statements-and-Concerns-ru.md) · [Home](Home.md)
 
-**Type:** how-to · **Version:** v0.7 · **Status:** informative, editorial draft
+Imagine a museum receives a painting, and later examination reveals information absent from the original description. ODP lets a new statement exist beside the original record rather than replacing it.
 
 When an expert finds a mismatch, the original record cannot be rewritten. v0.7 provides separate statements instead.
 
@@ -18,6 +18,8 @@ A concern means a profile reported a problem, not an automatic counterfeit verdi
 
 [Concerns](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#concerns) · [Statement journal](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#statement-journal-normative-lifecycle).
 
+Unfamiliar terms? [Plain-language glossary](Glossary.md).
+
 ## Related pages
 
 - [How Verification Works](How-Verification-Works.md)
@@ -28,3 +30,5 @@ A concern means a profile reported a problem, not an automatic counterfeit verdi
 [SPEC v0.7, pinned revision](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#4-institutional-statements-and-affiliation) · [Current SPEC](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
 
 This guide explains the rules; it does not replace the English SPEC. A standard capability is not evidence of client readiness.
+
+**Type:** how-to · **Version:** v0.7 · **Status:** informative, editorial draft

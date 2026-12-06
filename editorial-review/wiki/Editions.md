@@ -2,7 +2,7 @@
 
 [Русский](Editions-ru.md) · [Home](Home.md)
 
-**Type:** explanation · **Version:** v0.7 · **Status:** informative, editorial draft
+Imagine a run of 500 identical shirts. There is no need to issue 500 separate passports: one passport describes the run, while a number and concealed code distinguish individual units.
 
 A brand can register one passport for a production run, such as 500 pairs of shoes. Each unit has an index and key, not a separate passport.
 
@@ -21,6 +21,8 @@ It records key use, not buyer identity, authenticity or ownership. Earlier use c
 
 [Detailed rules](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#20-edition-keys-and-activation).
 
+Unfamiliar terms? [Plain-language glossary](Glossary.md).
+
 ## Related pages
 
 - [Physical protection and NFC](NFC-Seals.md)
@@ -31,3 +33,5 @@ It records key use, not buyer identity, authenticity or ownership. Earlier use c
 [SPEC v0.7, pinned revision](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#20-edition-keys-and-activation) · [Current SPEC](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
 
 This guide explains the rules; it does not replace the English SPEC. A standard capability is not evidence of client readiness.
+
+**Type:** explanation · **Version:** v0.7 · **Status:** informative, editorial draft

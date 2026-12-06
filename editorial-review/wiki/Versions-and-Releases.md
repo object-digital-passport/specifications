@@ -2,7 +2,7 @@
 
 [Русский](Versions-and-Releases-ru.md) · [Home](Home.md)
 
-**Type:** explanation · **Version:** v0.7 · **Status:** informative, editorial draft
+ODP is still developing. If you create a passport today, you may wonder what happens when the next version comes out. A new generation does not rewrite your old record: it remains in the registry where it was created.
 
 Before a stable release ODP develops through generations. Each new core generation has a separate contract. Profiles and passports belong to the original generation; moving to a new one requires new registration, while historical records remain readable via their original registry.
 
@@ -19,6 +19,8 @@ Developers must select the contract by trusted address, network, ABI and deploye
 
 [Releases](https://github.com/object-digital-passport/specifications/releases) · [Manifest](https://github.com/object-digital-passport/specifications/blob/main/chain/generations.json) · [Roadmap](https://github.com/object-digital-passport/specifications/issues/181) · [v1.0 criteria](https://github.com/object-digital-passport/specifications/issues/202)
 
+Unfamiliar terms? [Plain-language glossary](Glossary.md).
+
 ## Related pages
 
 - [AI agent source map](Agent-Guide.md)
@@ -29,3 +31,5 @@ Developers must select the contract by trusted address, network, ABI and deploye
 [SPEC v0.7, pinned revision](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#14-versioning) · [Current SPEC](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
 
 This guide explains the rules; it does not replace the English SPEC. A standard capability is not evidence of client readiness.
+
+**Type:** explanation · **Version:** v0.7 · **Status:** informative, editorial draft
