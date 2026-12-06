@@ -1,0 +1,192 @@
+{
+  "formatVersion": 1,
+  "publicationStatus": "editorial-review",
+  "protocolVersion": "0.7",
+  "abiGeneration": "0.7-redesign-8",
+  "normativeRevision": "664455e981ccbbb62859ea5f78495fee316e32b5",
+  "normativeSource": "https://raw.githubusercontent.com/object-digital-passport/specifications/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md",
+  "pages": [
+    {
+      "id": "Home",
+      "type": "explanation",
+      "description": "What ODP does and does not establish; choose a reading path.",
+      "files": {
+        "en": "wiki/Home.md",
+        "ru": "wiki/Home-ru.md"
+      },
+      "titles": {
+        "en": "Home",
+        "ru": "Главная"
+      },
+      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#1-overview"
+    },
+    {
+      "id": "Quick-Start",
+      "type": "tutorial",
+      "description": "Read an existing passport without a wallet; distinguish missing and unavailable.",
+      "files": {
+        "en": "wiki/Quick-Start.md",
+        "ru": "wiki/Quick-Start-ru.md"
+      },
+      "titles": {
+        "en": "Quick Start",
+        "ru": "Быстрый старт"
+      },
+      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#11-verification-algorithm"
+    },
+    {
+      "id": "Issue-a-Passport",
+      "type": "how-to",
+      "description": "Preparation, privacy, permanent registration, revocation and print finalization.",
+      "files": {
+        "en": "wiki/Issue-a-Passport.md",
+        "ru": "wiki/Issue-a-Passport-ru.md"
+      },
+      "titles": {
+        "en": "Prepare and issue a passport",
+        "ru": "Подготовить и выпустить паспорт"
+      },
+      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#8-immutable-on-chain-record"
+    },
+    {
+      "id": "How-Verification-Works",
+      "type": "explanation",
+      "description": "Separate chain, file, issuer and physical-object checks.",
+      "files": {
+        "en": "wiki/How-Verification-Works.md",
+        "ru": "wiki/How-Verification-Works-ru.md"
+      },
+      "titles": {
+        "en": "How Verification Works",
+        "ru": "Как работает проверка"
+      },
+      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#11-verification-algorithm"
+    },
+    {
+      "id": "Storage-and-Hosting",
+      "type": "explanation",
+      "description": "Registry card, local archive, replaceable hosting and hash checks.",
+      "files": {
+        "en": "wiki/Storage-and-Hosting.md",
+        "ru": "wiki/Storage-and-Hosting-ru.md"
+      },
+      "titles": {
+        "en": "Storage and Hosting",
+        "ru": "Хранение и публикация"
+      },
+      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#2219-photo-copy-storage-and-publication"
+    },
+    {
+      "id": "NFC-Seals",
+      "type": "explanation",
+      "description": "Physical identification, limits and NFC research status.",
+      "files": {
+        "en": "wiki/NFC-Seals.md",
+        "ru": "wiki/NFC-Seals-ru.md"
+      },
+      "titles": {
+        "en": "Physical protection and NFC",
+        "ru": "Физическая защита и NFC"
+      },
+      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#6-physical-seal"
+    },
+    {
+      "id": "Object-ID-Profile",
+      "type": "reference",
+      "description": "C/B/P/M, self-declared identity and Object ID descriptions.",
+      "files": {
+        "en": "wiki/Object-ID-Profile.md",
+        "ru": "wiki/Object-ID-Profile-ru.md"
+      },
+      "titles": {
+        "en": "Profiles and Object ID",
+        "ru": "Профили и описание объекта"
+      },
+      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#3-profile-id"
+    },
+    {
+      "id": "Editions",
+      "type": "explanation",
+      "description": "One passport per run, separate keys, activation and limits.",
+      "files": {
+        "en": "wiki/Editions.md",
+        "ru": "wiki/Editions-ru.md"
+      },
+      "titles": {
+        "en": "Editions and activation",
+        "ru": "Тиражи и активация"
+      },
+      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#20-edition-keys-and-activation"
+    },
+    {
+      "id": "Statements-and-Concerns",
+      "type": "how-to",
+      "description": "P/M statements, concerns and withdrawal.",
+      "files": {
+        "en": "wiki/Statements-and-Concerns.md",
+        "ru": "wiki/Statements-and-Concerns-ru.md"
+      },
+      "titles": {
+        "en": "Statements and concerns",
+        "ru": "Заключения и возражения"
+      },
+      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#4-institutional-statements-and-affiliation"
+    },
+    {
+      "id": "Versions-and-Releases",
+      "type": "explanation",
+      "description": "Generation identity, immutable deployments, roadmap and release policy.",
+      "files": {
+        "en": "wiki/Versions-and-Releases.md",
+        "ru": "wiki/Versions-and-Releases-ru.md"
+      },
+      "titles": {
+        "en": "Versions and Releases",
+        "ru": "Версии и релизы"
+      },
+      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#14-versioning"
+    },
+    {
+      "id": "FAQ",
+      "type": "reference",
+      "description": "Common questions about costs, ownership, storage and verification.",
+      "files": {
+        "en": "wiki/FAQ.md",
+        "ru": "wiki/FAQ-ru.md"
+      },
+      "titles": {
+        "en": "FAQ",
+        "ru": "Вопросы и ответы"
+      },
+      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#1-overview"
+    },
+    {
+      "id": "Developer-Quick-Start",
+      "type": "tutorial",
+      "description": "Pinned offline vector tutorial with prerequisites and exit criterion.",
+      "files": {
+        "en": "wiki/Developer-Quick-Start.md",
+        "ru": "wiki/Developer-Quick-Start-ru.md"
+      },
+      "titles": {
+        "en": "Developer quick start",
+        "ru": "Первый тест разработчика"
+      },
+      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#10-hashing-normative"
+    },
+    {
+      "id": "Agent-Guide",
+      "type": "reference",
+      "description": "Route questions to normative, implementation, deployment or proposal evidence.",
+      "files": {
+        "en": "wiki/Agent-Guide.md",
+        "ru": "wiki/Agent-Guide-ru.md"
+      },
+      "titles": {
+        "en": "AI agent source map",
+        "ru": "Карта источников для AI-агентов"
+      },
+      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#7-networks-and-generations"
+    }
+  ]
+}
