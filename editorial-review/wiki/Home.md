@@ -50,7 +50,7 @@ Reading an existing passport needs no account, cryptocurrency wallet or purchase
 
 ## How much does it cost?
 
-ODP charges no protocol fee. Reading requires no paid transaction. Creating a passport incurs a variable network fee. Paid hosting and other third-party services may cost extra.
+ODP charges no protocol fee. Reading requires no paid transaction. Creating a passport incurs a fee charged by the Polygon blockchain for processing and recording the operation. The amount varies with network conditions; it is not a payment to ODP. Paid hosting and other third-party services may cost extra.
 
 ## Explore further
 

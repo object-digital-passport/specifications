@@ -14,12 +14,12 @@ You do not need programming knowledge to read a passport. Here are the words you
 | .odpass archive | A portable package of description, originals and registration files. Not required to read the card. |
 | Hosting | An online location from which materials can be downloaded. Locations can change. |
 | Wallet | A tool managing a key used to authorize network writes. Reading a passport does not require one. |
-| Network fee | A fee to write to the network, not an ODP fee. |
+| Network fee | A fee charged by the blockchain network for processing and recording an operation, not an ODP fee. |
 | Profile | A permanent identifier for a registered creator, brand, professional or museum. Not identity certification. |
 | Generation | A particular deployed registry version. Older passports are checked in their own registry. |
 | Revocation | A separate record that the issuer revoked a passport under the rules. History remains. |
 | QR | A code that helps locate a passport. It can be copied. |
-| NFC | A tag readable at close range. Cryptographic NFC checking in ODP is still research. |
+| NFC | A tag readable at close range. Secure NFC checking in ODP is in development. |
 | Activation | First valid use of an edition unit key recorded in the network, not proof of ownership. |
 
 ## What next?

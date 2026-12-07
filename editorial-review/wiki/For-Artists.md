@@ -10,7 +10,7 @@ ODP lets you register a description and preserve materials that can help identif
 
 1. **In the studio.** Photograph the work and record its title, materials, dimensions and distinguishing features. Preserve the original file for a digital work.
 2. **Before an exhibition or sale.** Create a creator profile and register a passport. Keep its number and full document archive. Publishing a photo online is a separate choice.
-3. **At handover.** Give the recipient the passport number, registry information and archive. A QR label may be added after final print readiness is confirmed.
+3. **At handover.** Give the recipient the passport number, registry information and archive. You can add a label with a QR code and passport number. Before printing, confirm readiness separately so the passport can no longer be revoked. [Why this matters](Issue-a-Passport.md#why-confirm-readiness-for-printing).
 4. **Years later.** Another recipient can find the original card, compare preserved materials against it and examine independent expert statements if any were added.
 
 ## What does this give you?

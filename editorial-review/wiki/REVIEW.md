@@ -11,3 +11,7 @@ Before publication: clone the wiki locally, review every existing page and recon
 36 pages, 18 bilingual pairs. Public navigation follows reader goals and roles; the catalogue retains Diátaxis types and audience. [Editorial rules](../documentation-rules.md) · [Reader evaluation](../reader-tests.md) · [Agent index](../../llms.txt) · [Catalogue](../wiki-catalogue.json).
 
 Run `node editorial-review/check-wiki.mjs` from the repository root before publication. Optional `--full` generates an English aggregate on demand. The root AGENTS.md and llms.txt in this branch are drafts; update paths and publish llms.txt at the website root only after approval. No automatic Wiki sync or public discovery endpoint was installed.
+
+## Static diagram assets
+
+When publishing the Wiki to the separate Wiki repository, copy `editorial-review/assets/storage-{ru,en}.svg` and `editorial-review/assets/roadmap-{ru,en}.svg` into a Wiki `assets/` directory, update image paths from `../assets/` to `assets/`, and check actual rendering. For publishing organization and Specifications READMEs, carry the necessary assets and rewrite their relative paths to match their destinations. The current review paths intentionally work inside the review branch.

@@ -4,7 +4,7 @@
 
 **Do I need a wallet?** Not to read or check. Profile registration and issuance require a wallet transaction.
 
-**How much does a passport cost?** ODP charges no protocol fee. Polygon gas varies; RPC and hosting may cost money.
+**How much does a passport cost?** ODP charges no protocol fee. Polygon charges a variable fee for processing and recording an operation on the blockchain. This is not a payment to ODP. Third-party network access and hosting may cost money.
 
 **What if I lose the .odpass?** The card remains readable in the original registry. Lost originals cannot be reconstructed from hashes.
 

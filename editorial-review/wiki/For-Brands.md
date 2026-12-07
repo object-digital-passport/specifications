@@ -14,7 +14,7 @@ An individual item can have its own passport. For a production run, v0.7 provide
 
 1. **Before production.** Describe the run, materials and features. Prepare the data and decide what will be public. If using concealed unit codes, prepare them securely before registration.
 2. **Registration.** Create a brand profile and register the edition passport. Opening the edition with a fixed unit count requires separate confirmation.
-3. **Marking.** After checking the record, edition and final print readiness, prepare labels. QR and readable numbers help buyers locate the record. Handle concealed codes securely during storage and printing.
+3. **Marking.** Check the record and opened edition, then confirm print readiness in a separate operation. This closes revocation. After confirmation, save the final labels. QR and readable numbers help buyers locate the record. Handle concealed codes securely during storage and printing.
 4. **Sale.** Buyers can read information without a wallet. Where activation is supported, they can use the concealed unit code after receiving the product.
 5. **Later.** When changing shops, update material locations without changing registered fingerprints.
 
@@ -22,7 +22,7 @@ An individual item can have its own passport. For a production run, v0.7 provide
 
 One edition passport avoids issuing a separate passport for every unit. Registration, edition opening and activation are network writes; costs depend on network fees. Consider label production and storage separately.
 
-Markings and concealed codes can make copying harder but do not guarantee authenticity. Activation data is public and can reveal usage over time. Secure NFC remains research in v0.7.
+Markings and concealed codes can make copying harder but do not guarantee authenticity. Activation data is public and can reveal usage over time.
 
 Before a real run, assess client readiness, complete a test scenario and ensure secrets are protected.
 

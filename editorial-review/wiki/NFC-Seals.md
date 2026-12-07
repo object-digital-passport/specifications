@@ -12,13 +12,13 @@ A passport alone does not protect an object against counterfeiting. Several inde
 | QR and readable ID | Locate a record; can be copied. |
 | Numbered seal | Adds a physical characteristic; may be transferred. |
 | Concealed edition code | One-time unit-key activation; not proof of ownership. |
-| Secure NFC tag | Research into cryptographic tag checks; secure attachment to the object is necessary. |
+| Secure NFC tag | Cryptographic tag checks and, depending on the model, tamper detection. Secure physical attachment is necessary. |
 
-NFC is a tag that can be read at close range. Secure models can perform cryptographic checks, but this depends on the specific hardware. These are explanatory methods, not official protection grades. Hardware NFC authentication is not shipped in v0.7. NTAG 424 DNA TagTamper and the proposed private .odpseal format remain research. A symmetric-secret holder can emulate a tag response; clone-proof claims are inappropriate.
+NFC is a tag that can be read at close range. Secure models can perform cryptographic checks, but this depends on the specific hardware. These are explanatory methods, not official protection grades. Secure NFC authentication is in development and is not a shipped v0.7 feature. A symmetric-secret holder can emulate a tag response; clone-proof claims are inappropriate.
 
 Professional and museum profiles can publish separate statements and evidence-backed concerns. These supplement checks, not automatic verdicts.
 
-[SPEC §6](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#6-physical-seal) · [Editions §20](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#20-edition-keys-and-activation) · [NFC research](https://github.com/object-digital-passport/specifications/issues/119)
+[SPEC §6](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#6-physical-seal) · [Editions §20](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#20-edition-keys-and-activation) · [NFC development](https://github.com/object-digital-passport/specifications/issues/119)
 
 Unfamiliar terms? [Plain-language glossary](Glossary.md).
 
