@@ -176,7 +176,7 @@ The public registry holds a short object card, registration date, issuer identif
 
 Detailed descriptions, photographs and other materials can be kept separately, on independent hosting or in a portable `.odpass` archive. The archive provides a way to preserve and hand over the full description and original materials yourself. It is not required to read the public card.
 
-<p align="center"><img src="assets/storage-en.svg" width="550" alt="Polygon stores reference hashes. The application calculates hashes of data from online storage or .odpass and compares them with the corresponding registered hashes. A match confirms the checked data's integrity; a mismatch fails the check."></p>
+<p align="center"><img src="assets/hash-verification-en.svg" width="550" alt="Polygon stores reference hashes. The application calculates hashes of data from online storage or .odpass and compares them with the corresponding registered hashes. A match confirms the checked data's integrity; a mismatch fails the check."></p>
 
 **The central principle of ODP:** it does not matter whether materials come from a website or an `.odpass` archive. The application recalculates hashes of the description and available committed files and compares them with the corresponding hashes on the blockchain. A match confirms integrity of the checked data; a mismatch fails the check. Missing materials remain unchecked.
 
