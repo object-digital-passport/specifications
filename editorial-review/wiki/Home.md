@@ -10,7 +10,7 @@ Imagine buying a painting from an artist. Twenty years later it goes to a museum
 
 It is not a person's passport or a bank card. It is a record about a particular item, work or digital file with its own number, called an identifier.
 
-For example, an artist describes a painting, photographs it and registers a passport. A public registry retains a short card: title, declared authorship, description, who registered the information and when, and digital fingerprints of the materials.
+For example, an artist describes a painting, photographs it and registers a passport. The public Polygon blockchain — a shared network, not an ODP server — retains a short card: title, declared authorship, description, who registered the information and when, and digital fingerprints of the materials.
 
 Detailed photographs and documents can be kept locally, handed to another person or published online. The passport number helps locate the record; fingerprints help check whether received materials match those registered.
 
@@ -20,10 +20,16 @@ Detailed photographs and documents can be kept locally, handed to another person
 
 | Everyday situation | How ODP helps |
 | --- | --- |
-| An artist sells a work and loses contact with the buyer | The registered card remains accessible in its original registry while that registry is available. |
+| An artist sells a work and loses contact with the buyer | The registered card is stored on the blockchain independently of the artist, buyer and ODP team. |
 | A manufacturer's website closes | Reading the card does not need that site. Preserved document copies can be checked separately. |
 | Supplied photos might have been replaced | File fingerprints can be compared. |
 | A museum discovers new information | A separate statement can be added without rewriting the original record. |
+
+## Why is a passport designed to last for decades?
+
+The card is registered once on the blockchain. It needs no renewal, subscription or ODP website. Even if the project team stops working, the records are not deleted from network history. New applications can read them using the same rules.
+
+Keep multiple copies of photographs and documents. [More about longevity and storage](Storage-and-Hosting.md#why-a-passport-does-not-depend-on-one-service).
 
 ## Find your situation
 

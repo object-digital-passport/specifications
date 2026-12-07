@@ -24,7 +24,7 @@
 
 **Can someone copy the QR?** Yes. Compare the object with the description and photographs; the code only locates a record.
 
-**If the ODP project ends, does everything disappear?** Reading the card does not require the ODP team to remain operational, but does require access to the original registry. Keep your own document copies.
+**If the ODP project ends, does everything disappear?** No. The card is stored on the Polygon blockchain, not a project server. Other applications can read it through independent network nodes. Keep your own document copies. [More about longevity and its boundaries](Storage-and-Hosting.md#why-a-passport-does-not-depend-on-one-service).
 
 **Can a passport replace a receipt or contract?** No. It documents registered information, not transfer of legal ownership.
 

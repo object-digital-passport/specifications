@@ -69,6 +69,8 @@ Hosting is a retrieval route, not a source of trust. A conforming client checks 
 
 ---
 
+**Longevity.** The registry is an immutable contract on Polygon, not an ODP-operated service. Records require no renewal and do not disappear when an app or website closes. Independent clients can use their own or third-party nodes; material hosts are replaceable. [Longevity model and its boundaries](wiki/Storage-and-Hosting.md#why-a-passport-does-not-depend-on-one-service).
+
 ## Architecture
 
 An immutable core sits at the centre of the current generation. Nine satellite contracts add features without the ability to rewrite the original card.

@@ -47,7 +47,7 @@
     <tr><th width="300" align="left">Problem</th><th width="600" align="left">ODP's approach</th></tr>
   </thead>
   <tbody>
-    <tr><td><strong>A service shuts down</strong></td><td>The public record does not require the ODP team to remain operational</td></tr>
+    <tr><td><strong>A service shuts down</strong></td><td>The record is stored on the Polygon blockchain, independent of the service or ODP team</td></tr>
     <tr><td><strong>Data can be changed unnoticed</strong></td><td>Registered descriptions are bound to immutable cryptographic fingerprints</td></tr>
     <tr><td><strong>Information is locked to a platform</strong></td><td>An open specification, independent applications and portable data</td></tr>
     <tr><td><strong>Materials are lost during handover</strong></td><td>Self-managed storage and replaceable online locations</td></tr>
@@ -83,7 +83,7 @@ You have finished a painting and want its documentation to survive a sale or han
 
 4. **Sell or hand over.** Give the archive to the buyer, gallery or museum with the work. The recipient opens the card by ID or QR, compares available materials and examines the work against the description. Reading requires no wallet. Additional physical marking can use the protection layers described below.
 
-5. **Years later.** A new holder or researcher can find the same record even if your website closes, provided the original registry is accessible. Preserved materials can be checked against registered hashes; later expert statements can be added separately.
+5. **Years later.** A new holder or researcher can find the same record directly on the blockchain, independently of whether your website still exists. Preserved materials can be checked against registered hashes; later expert statements can be added separately.
 
 **What ODP adds:** a verifiable starting point for the documentation of the work. The record establishes which profile registered the information and when, not authorship or physical authenticity by itself.
 
@@ -158,7 +158,7 @@ You have found a rare collectible and want to understand what you can establish 
 
 4. **Decide.** For an edition, also check the unit index and activation state in a supporting client. After purchase, you can obtain the archive and, if there is a concealed code, initiate activation. A mismatch or missing evidence calls for investigation, not an automatic counterfeit verdict.
 
-5. **Keep it for the future.** Retain the ID and archive. On resale, give them to the next buyer, who can check the record independently. If the seller's website closes, the card remains accessible as long as the original registry is available.
+5. **Keep it for the future.** Retain the ID and archive. On resale, give them to the next buyer, who can check the record independently. Closing the seller's website does not remove the card from the blockchain.
 
 **What ODP adds:** a way to independently inspect registered information without relying on a shop or one application. A passport does not replace examination, proof of ownership or checking the seller.
 
@@ -187,9 +187,19 @@ flowchart LR
     A --> C
 ```
 
-Hosting locations can change without changing the registered hashes. Applications must compare retrieved data with registry commitments and must not accept altered materials as verified. If supporting materials become unavailable, the public card can still be read while the original registry is accessible.
+Hosting locations can change without changing the registered hashes. Applications must compare retrieved data with registry commitments and must not accept altered materials as verified. Even if every online copy of supporting materials disappears, the card and its digital fingerprints remain in blockchain history.
 
 A passport helps establish what was registered and when. Object authenticity, ownership and the issuer's real-world identity require independent evidence.
+
+---
+
+## Designed for longevity
+
+ODP is designed for objects that may outlive their creators, companies and digital services. The core record is stored on the public Polygon blockchain, not an ODP server. The deployed core is immutable: the project team cannot switch it off, delete a record or rewrite it. No mandatory subscription or passport renewal is required.
+
+Other applications can read the same records through independent network nodes. Full materials can be kept independently and moved between hosts without changing the registered fingerprints.
+
+[How longevity works and where its technical boundaries lie](wiki/Storage-and-Hosting.md#why-a-passport-does-not-depend-on-one-service).
 
 ---
 
@@ -225,7 +235,7 @@ Hash checks establish correspondence with registered data; activation records fi
 - **Affordability.** ODP charges no protocol fee and requires no subscription. Registration incurs only the Polygon network fee; reads and local comparisons require no paid transaction. Third-party storage and network access providers may charge.
 - **Verifiability.** Matching hashes show correspondence with registered data. Separate statements by authors, experts and museums can supplement a record without rewriting it.
 
-ODP is intended to complement existing catalogues and standards, not replace them. Long-term verification depends on access to the original registry and necessary materials.
+ODP is intended to complement existing catalogues and standards, not replace them. 
 
 ---
 

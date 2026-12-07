@@ -22,6 +22,28 @@ A conforming client checks hashes before using fetched materials, treats hosting
 
 Keep independent backups. A hash is not a backup and cannot reconstruct a file.
 
+## Why a passport does not depend on one service
+
+ODP is designed to maximize the longevity of object information, not tie it to the lifespan of an application.
+
+| What might happen | What happens to the passport |
+| --- | --- |
+| An artist's or shop's website closes | The card and registered fingerprints are not deleted from the blockchain. |
+| The ODP team stops working | No central administrator can switch off the core. Other applications can read it through Polygon nodes. |
+| An application stops working | Another implementation of the open standard can be used. |
+| Photo hosting disappears | The card remains in network history. Files can be retrieved from a personal copy or another host and compared with fingerprints. |
+| A new ODP version arrives | The old passport stays in its own registry generation; its data are not automatically migrated or rewritten. |
+
+## Technical boundary of longevity
+
+A blockchain removes reliance on one operator, but cannot guarantee that any network will exist forever. If one Polygon node or access provider is unavailable, an application must try other nodes; users may run their own node. This is an access problem, not disappearance or revocation of a passport.
+
+If Polygon PoS itself stops, records remain in its history insofar as that history is preserved, but live verification stops. v0.7 has no fallback anchor on another network. Without access to original chain state, a reader can check internal archive consistency and compare with previously authenticated data, stating the observation time, but cannot newly confirm registration and current status.
+
+ODP longevity therefore combines three things: an immutable record on a public network, open reading rules and independent preservation of original materials. Hashes cannot reconstruct lost files.
+
+[Exact rules: SPEC §1](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#1-overview) · [§15.3](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#153-trust-model-and-limitations) · [§16.1](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#161-durable-hosting-normative-should).
+
 [SPEC §15](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#15-odpass-bundle) · [Publication §22.19](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#2219-photo-copy-storage-and-publication)
 
 Unfamiliar terms? [Plain-language glossary](Glossary.md).
