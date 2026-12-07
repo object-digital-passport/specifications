@@ -39,13 +39,7 @@ No mandatory NFT. No ODP account or protocol fee for verification; RPC and stora
 | Keep | The portable `.odpass` bundle holds the description, files and registration receipt. |
 | Verify | A reader checks the original registry, compares hashes, and evaluates issuer identity and physical evidence separately. |
 
-```mermaid
-flowchart TB
-    ID["Original registry"] --> STATUS["Registration and status"]
-    FILE[".odpass"] --> HASH["Document and files"]
-    ID --> HASH
-    EVID["Independent evidence"] --> HUMAN["Issuer and object"]
-```
+<p align="center"><img src="docs/assets/verification-en.svg" width="580" alt="The registry establishes registration and status; the archive and registry support file checks; independent evidence concerns the issuer and object."></p>
 
 These are separate results. Without the files, the registry can still be read, but file integrity is unconfirmed. With the archive alone, check internal consistency; registration and current status require authenticated chain evidence.
 
@@ -53,12 +47,7 @@ ODP follows [ICOM Object ID](https://icom.museum/en/resources/standards-guidelin
 
 The deployed v0.7 core has no administrator, proxy or global pause. Nine satellites have separate state and operation-specific permissions; they cannot write to the core. Independent implementations can read the public registry directly. Long-term verification depends on preserving the original files and access to the original chain; no specific lifetime is guaranteed.
 
-```mermaid
-flowchart TB
-    APP["Client"] --> CORE["ODP Core"]
-    APP --> SAT["9 satellites"]
-    SAT -. "Read pinned core" .-> CORE
-```
+<p align="center"><img src="docs/assets/architecture-en.svg" width="580" alt="A client accesses the core and nine satellites; satellites read the pinned core."></p>
 
 Satellites: editions, statement journal, institutional statements, concerns, author attestation, relations, hosting, directory and document anchoring.
 

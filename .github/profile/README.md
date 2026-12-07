@@ -20,13 +20,7 @@ The issued description, files and receipt travel in `.odpass`. The original regi
 
 A passport is evidence of a registered description, not a guarantee of authenticity, identity or ownership.
 
-```mermaid
-flowchart TB
-    ID["Original registry"] --> STATUS["Registration and status"]
-    FILE[".odpass"] --> HASH["Document and files"]
-    ID --> HASH
-    EVID["Independent evidence"] --> HUMAN["Issuer and object"]
-```
+<p align="center"><img src="../../docs/assets/verification-en.svg" width="580" alt="The registry establishes registration and status; the archive and registry support file checks; independent evidence concerns the issuer and object."></p>
 
 ## Help build ODP
 
