@@ -36,4 +36,4 @@ Issuance incurs a network fee. Profiles and cards are permanent, so read the iss
 
 ---
 
-Guide to ODP v0.7. The project is in development; not every described capability is available in every application. [Exact protocol rules](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#9-passport-json). Editorial draft.
+Guide to ODP v0.7. The project is in development; not every described capability is available in every application. [Exact protocol rules](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#9-passport-json).

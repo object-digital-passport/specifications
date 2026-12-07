@@ -2,7 +2,7 @@
 
 [Русский](Developer-Quick-Start-ru.md) · [Home](Home.md)
 
-**Type:** tutorial · **Version:** v0.7 · **Status:** informative, editorial draft
+**Type:** tutorial · **Version:** v0.7 · **Status:** informative
 
 Goal: reproduce reference document checks locally, without sending a transaction or connecting a wallet.
 

@@ -34,4 +34,4 @@ Before a real run, assess client readiness, complete a test scenario and ensure 
 
 ---
 
-Guide to ODP v0.7. The project is in development; not every described capability is available in every application. [Exact protocol rules](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#20-edition-keys-and-activation). Editorial draft.
+Guide to ODP v0.7. The project is in development; not every described capability is available in every application. [Exact protocol rules](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#20-edition-keys-and-activation).

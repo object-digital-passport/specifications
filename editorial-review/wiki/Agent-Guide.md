@@ -2,7 +2,7 @@
 
 [Русский](Agent-Guide-ru.md) · [Home](Home.md)
 
-**Type:** reference · **Version:** v0.7 · **Status:** informative, editorial draft
+**Type:** reference · **Version:** v0.7 · **Status:** informative
 
 This page routes researchers, developers and AI agents to evidence. It defines no new protocol rule and authorizes no transaction.
 
