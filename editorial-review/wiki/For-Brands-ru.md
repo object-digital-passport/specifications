@@ -34,4 +34,4 @@ ODP позволяет зарегистрировать описание тов�
 
 ---
 
-Руководство по ODP v0.7. Проект развивается; не все описанные возможности доступны в каждом приложении. [Точные правила стандарта](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#20-edition-keys-and-activation). Редакторский черновик.
+Руководство по ODP v0.7. Проект развивается; не все описанные возможности доступны в каждом приложении. [Точные правила стандарта](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#20-edition-keys-and-activation).
