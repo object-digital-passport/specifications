@@ -34,4 +34,4 @@ Unfamiliar terms? [Plain-language glossary](Glossary.md).
 
 This guide explains the rules; it does not replace the English SPEC. A standard capability is not evidence of client readiness.
 
-**Type:** explanation · **Version:** v0.7 · **Status:** informative, editorial draft
+**Type:** explanation · **Version:** v0.7 · **Status:** informative
