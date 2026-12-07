@@ -204,10 +204,10 @@ A digital passport alone does not prevent an object from being copied. ODP makes
     <tr><th width="32%" align="left">Layer</th><th width="68%" align="left">What it adds</th></tr>
   </thead>
   <tbody>
-    <tr><td><strong>1. Description</strong></td><td>Photographs, materials, dimensions, distinguishing features and digital fingerprints; for a digital object, the original file hash.</td></tr>
-    <tr><td><strong>2. Physical marking</strong></td><td>QR, readable ID and an optional numbered seal. They connect the object to a record and can help reveal signs of label transfer.</td></tr>
-    <tr><td><strong>3. Concealed code</strong></td><td>A separate unit key, one-time activation and its recorded time.</td></tr>
-    <tr><td><strong>4. NFC tag</strong></td><td>Additional tag checks using a cryptographic response and, where supported, evidence of tampering.</td></tr>
+    <tr><td><strong>1.&nbsp;Description</strong></td><td>Photographs, materials, dimensions, distinguishing features and digital fingerprints; for a digital object, the original file hash.</td></tr>
+    <tr><td><strong>2.&nbsp;Marking</strong></td><td>QR, readable ID and an optional numbered seal. They connect the object to a record and can help reveal signs of label transfer.</td></tr>
+    <tr><td><strong>3.&nbsp;Concealed code</strong></td><td>A separate unit key, one-time activation and its recorded time.</td></tr>
+    <tr><td><strong>4.&nbsp;NFC tag</strong></td><td>Additional tag checks using a cryptographic response and, where supported, evidence of tampering.</td></tr>
   </tbody>
 </table>
 </div>
