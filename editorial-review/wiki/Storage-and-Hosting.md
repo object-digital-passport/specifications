@@ -6,13 +6,7 @@ You may have a passport number, a photo on a website, and original documents on 
 
 Think of a passport as a public registry card with supporting materials that can be stored separately.
 
-```mermaid
-flowchart LR
-    R["Public registry"] --> V["Read the card"]
-    R --> C["Compare hashes"]
-    H["Hosting"] --> C
-    A[".odpass archive"] --> C
-```
+<p align="center"><img src="../assets/storage-en.svg" width="550" alt="Object description: blockchain card, online or local materials, fingerprint checks."></p>
 
 The registry stores a card and digital fingerprints (hashes), not photographs. The complete .odpass is the primary copy: description, originals, service files and receipt. Online publication is optional. HTTPS, IPFS and Arweave locations can be updated without changing registered fingerprints.
 

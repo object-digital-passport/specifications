@@ -24,7 +24,7 @@ We separate the standard from any particular service: developers can build their
 
 <table width="100%">
 <thead>
-<tr><th width="300" align="left">Task</th><th width="600" align="left">Where to go</th></tr>
+<tr><th width="32%" align="left">Task</th><th width="68%" align="left">Where to go</th></tr>
 </thead>
 <tbody>
 <tr><td><strong>Understand ODP without technical knowledge</strong></td><td><a href="wiki/Home.md">Wiki — ODP for first-time readers (draft)</a></td></tr>
@@ -41,20 +41,11 @@ We separate the standard from any particular service: developers can build their
 
 An artist, brand, professional or museum describes an object. At registration the registry assigns a passport ID and stores a short card, issuer information, date and digital fingerprints (hashes) of the data.
 
-```mermaid
-flowchart LR
-    I["Object description"] --> R["Public registry"]
-    I --> A["Local .odpass archive"]
-    I --> H["Online storage"]
-    R --> V["Read the record"]
-    R --> C["Compare materials"]
-    A --> C
-    H --> C
-```
+<p align="center"><img src="assets/storage-en.svg" width="550" alt="Object description: blockchain card, online or local materials, fingerprint checks."></p>
 
 <table width="100%">
 <thead>
-<tr><th width="300" align="left">Where data reside</th><th width="600" align="left">What this provides</th></tr>
+<tr><th width="32%" align="left">Where data reside</th><th width="68%" align="left">What this provides</th></tr>
 </thead>
 <tbody>
 <tr><td><strong>Public registry</strong></td><td>Card, status, hashes and registration information are readable without an archive.</td></tr>
@@ -75,16 +66,11 @@ Hosting is a retrieval route, not a source of trust. A conforming client checks 
 
 An immutable core sits at the centre of the current generation. Nine satellite contracts add features without the ability to rewrite the original card.
 
-```mermaid
-flowchart LR
-    A["Independent applications"] --> C["ODP Core"]
-    A --> S["9 satellite contracts"]
-    S -->|read| C
-```
+<p align="center"><img src="assets/architecture-en.svg" width="550" alt="Applications access the core and nine satellites; satellites read the core."></p>
 
 - **Independence:** no administrator, owner, proxy or global pause in the core.
 - **Extensibility:** editions, statements, concerns, relations, hosting and other functions remain separate.
-- **Affordability:** no ODP fee; network writes incur gas, reads require no transaction.
+- **Affordability:** no ODP fee; the network charges for processing and recording writes, while reads require no transaction.
 - **Interoperability:** ODP complements existing catalogues and standards rather than requiring their replacement.
 - **Verifiability:** checks are separate; object authenticity and issuer identity require independent evidence.
 
@@ -94,15 +80,12 @@ flowchart LR
 
 ## Current version and development
 
-```mermaid
-flowchart LR
-    A["v0.7 · now"] --> B["v0.8"] --> C["v1.0 · 2027 goal"]
-```
+<p align="center"><img src="assets/roadmap-en.svg" width="550" alt="v0.7 now, v0.8, v1.0 — 2027 goal"></p>
 
 v0.7 (ABI 0.7-redesign-8) is deployed on Polygon mainnet. A new generation introduces a new contract; historical records remain in their original registry. Documentation and application patches do not require a new core. The v1.0 goal is a long-term core without routine generation replacement.
 
 > [!NOTE]
-> v0.7 remains in development, pending independent contract security review. Full client conformance is not established. Secure NFC authentication and the proposed .odpseal remain research.
+> v0.7 remains in development, pending independent contract security review. Full client conformance is not established. Secure NFC authentication is in development.
 
 [Release history](https://github.com/object-digital-passport/specifications/releases) · [Roadmap](https://github.com/object-digital-passport/specifications/issues/181) · [v1.0 readiness](https://github.com/object-digital-passport/specifications/issues/202) · [How versions work](wiki/Versions-and-Releases.md)
 
@@ -125,7 +108,7 @@ npm run check
 
 <table width="100%">
 <thead>
-<tr><th width="300" align="left">Resource</th><th width="600" align="left">Purpose</th></tr>
+<tr><th width="32%" align="left">Resource</th><th width="68%" align="left">Purpose</th></tr>
 </thead>
 <tbody>
 <tr><td><strong><a href="https://github.com/object-digital-passport/specifications/tree/main/chain">chain/</a></strong></td><td>Contracts, ABIs, tests and utilities</td></tr>

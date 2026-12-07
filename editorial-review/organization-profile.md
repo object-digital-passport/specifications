@@ -24,7 +24,7 @@
 <table width="100%">
 <tbody>
 <tr>
-<td width="900" valign="top">
+<td width="100%" valign="top">
 <p>I was struck by the fact that there is apparently a problem with authenticating the works of… Leonardo da Vinci! The experts whose assessments carry legal weight are passing away, and no new experts are taking their place…</p>
 <p>This is a system we need to rethink. For example, as an artist, I create paintings: how can someone prove in 100 years that I was the one who created them, rather than someone else passing off a counterfeit as the original?</p>
 <p>Even outside art, think of more everyday things where we need to know whether we are looking at the genuine article — limited-edition collections, sneakers, blind boxes — whatever it may be. I've had countless experiences where there was even a security sticker, but as soon as you try (the key word) to verify authenticity, you find that the website is down, the domain is for sale, or the link simply leads nowhere. And this is official merchandise!</p>
@@ -44,14 +44,14 @@
 <div align="center">
 <table width="100%">
   <thead>
-    <tr><th width="300" align="left">Problem</th><th width="600" align="left">ODP's approach</th></tr>
+    <tr><th width="32%" align="left">Problem</th><th width="68%" align="left">ODP's approach</th></tr>
   </thead>
   <tbody>
     <tr><td><strong>A service shuts down</strong></td><td>The record is stored on the Polygon blockchain, independent of the service or ODP team</td></tr>
     <tr><td><strong>Data can be changed unnoticed</strong></td><td>Registered descriptions are bound to immutable cryptographic fingerprints</td></tr>
     <tr><td><strong>Information is locked to a platform</strong></td><td>An open specification, independent applications and portable data</td></tr>
     <tr><td><strong>Materials are lost during handover</strong></td><td>Self-managed storage and replaceable online locations</td></tr>
-    <tr><td><strong>Registration and checking can be expensive</strong></td><td>No protocol fee; reading requires no transaction</td></tr>
+    <tr><td><strong>Registration and checking can be expensive</strong></td><td>No ODP fee; the network charges for processing writes, while reading requires no transaction</td></tr>
     <tr><td><strong>Supplied claims are difficult to assess</strong></td><td>Independent data checks and separate supporting statements</td></tr>
   </tbody>
 </table>
@@ -77,9 +77,9 @@ You have finished a painting and want its documentation to survive a sale or han
 
 1. **Create.** Register a creator profile (C) once. Describe the work: title, creation date, materials, dimensions, photographs and distinguishing features. For a digital work, preserve the original file.
 
-2. **Register.** Issue a passport. The public registry records the card, registration date, your profile and digital fingerprints of the materials. You pay the network fee, not an ODP fee.
+2. **Register.** Issue a passport. The public registry records the card, registration date, your profile and digital fingerprints of the materials. Polygon charges a network fee to process and record the operation — a feature of the blockchain, not a fee paid to ODP.
 
-3. **Prepare the handover.** Keep the complete `.odpass` archive and a backup. Optionally publish the description and permitted materials online. If a label is needed, first check the registered record and confirm readiness for printing. Confirmed print finalization permanently closes revocation; the final QR label with a readable ID can then be exported.
+3. **Prepare the handover.** Keep the complete `.odpass` archive and a backup. Optionally publish the description and permitted materials online. If you want to attach a label with a QR code and passport number, check the information again. During the first 72 hours the creator can revoke a passport if an error is discovered. To prevent a printed label from pointing to a passport the creator can still revoke, the app asks for separate confirmation that it is ready to print. Once that operation is confirmed on the blockchain, revocation is no longer possible and the final label can be saved for printing.
 
 4. **Sell or hand over.** Give the archive to the buyer, gallery or museum with the work. The recipient opens the card by ID or QR, compares available materials and examines the work against the description. Reading requires no wallet. Additional physical marking can use the protection layers described below.
 
@@ -104,7 +104,7 @@ You are releasing 500 pairs of collectible sneakers and want the information abo
 
 2. **Register the edition.** Issue one edition passport and open the edition with a fixed unit count. The v0.7 mechanism supports up to 1,048,576 units per run, without minting a passport for every unit.
 
-3. **Label.** After confirmed minting, edition opening, commitment checks and print finalization, label the packaging. The outer label carries the ID and unit index, with a separate code under a tamper-evident covering. Publish permitted materials and arrange archive handover.
+3. **Label.** Check the registered and opened edition, then confirm readiness for printing to prevent later passport revocation. After the operation is confirmed on the blockchain, save the labels and mark the packaging. The outer label carries the ID and unit index, with a separate code under a tamper-evident covering. Publish permitted materials and arrange archive handover.
 
 4. **Purchase.** A buyer checks edition information and unit index before purchase. After purchase, they may reveal the code and initiate a one-time activation in a compatible client; recording activation requires a transaction.
 
@@ -176,16 +176,7 @@ The public registry holds a short object card, registration date, issuer identif
 
 Detailed descriptions, photographs and other materials can be kept separately, on independent hosting or in a portable `.odpass` archive. The archive provides a way to preserve and hand over the full description and original materials yourself. It is not required to read the public card.
 
-```mermaid
-flowchart LR
-    O["Object description"] --> R["Public registry"]
-    O --> H["Online storage"]
-    O --> A["Local .odpass archive"]
-    R --> V["Read the record"]
-    R --> C["Compare materials"]
-    H --> C
-    A --> C
-```
+<p align="center"><img src="assets/storage-en.svg" width="550" alt="Object description: blockchain card, online or local materials, fingerprint checks."></p>
 
 Hosting locations can change without changing the registered hashes. Applications must compare retrieved data with registry commitments and must not accept altered materials as verified. Even if every online copy of supporting materials disappears, the card and its digital fingerprints remain in blockchain history.
 
@@ -210,18 +201,18 @@ A digital passport alone does not prevent an object from being copied. ODP makes
 <div align="center">
 <table width="100%">
   <thead>
-    <tr><th width="300" align="left">Layer</th><th width="600" align="left">What it adds</th></tr>
+    <tr><th width="32%" align="left">Layer</th><th width="68%" align="left">What it adds</th></tr>
   </thead>
   <tbody>
-    <tr><td><strong>1. Description and digital fingerprints</strong></td><td>Photographs, materials, dimensions and distinguishing features; for a digital object, the original file hash.</td></tr>
+    <tr><td><strong>1. Description</strong></td><td>Photographs, materials, dimensions, distinguishing features and digital fingerprints; for a digital object, the original file hash.</td></tr>
     <tr><td><strong>2. Physical marking</strong></td><td>QR, readable ID and an optional numbered seal. They connect the object to a record and can help reveal signs of label transfer.</td></tr>
-    <tr><td><strong>3. Individual concealed edition code</strong></td><td>A separate unit key, one-time activation and its recorded time.</td></tr>
-    <tr><td><strong>4. Cryptographic NFC tag — research</strong></td><td>Additional tag checks using a cryptographic response and, where supported, evidence of tampering.</td></tr>
+    <tr><td><strong>3. Concealed code</strong></td><td>A separate unit key, one-time activation and its recorded time.</td></tr>
+    <tr><td><strong>4. NFC tag</strong></td><td>Additional tag checks using a cryptographic response and, where supported, evidence of tampering.</td></tr>
   </tbody>
 </table>
 </div>
 
-These are explanatory layers, not official ODP certification classes. They can be combined; a QR can be copied, a concealed code can leak or be copied, and an NFC tag requires secure physical binding. Secure NFC authentication (including research into NTAG 424 DNA TagTamper) is not a shipped v0.7 feature. [NFC research](https://github.com/object-digital-passport/specifications/issues/119).
+These are explanatory layers, not official ODP certification classes. They can be combined; a QR can be copied, a concealed code can leak or be copied, and an NFC tag requires secure physical binding. Secure NFC verification is in development.
 
 Hash checks establish correspondence with registered data; activation records first confirmed access to a unit key, not object authenticity or ownership. Professional and museum profiles can publish independent statements and evidence-backed concerns, supplementing verification rather than issuing an automatic verdict.
 
@@ -232,7 +223,7 @@ Hash checks establish correspondence with registered data; activation records fi
 - **Independence and openness.** Anyone can build their own application. Reading a record requires no NFT, ODP account or permission from the project team.
 - **Immutability.** The v0.7 core has no privileged administrator who can rewrite or delete a registered card. Changes in status follow separate rules.
 - **Portability.** Choose where to keep materials and share them independently of a particular application.
-- **Affordability.** ODP charges no protocol fee and requires no subscription. Registration incurs only the Polygon network fee; reads and local comparisons require no paid transaction. Third-party storage and network access providers may charge.
+- **Affordability.** ODP charges no protocol fee and requires no subscription. Polygon charges a network fee to process and record registration; reads and local comparisons require no paid transaction. Third-party storage and network access providers may charge.
 - **Verifiability.** Matching hashes show correspondence with registered data. Separate statements by authors, experts and museums can supplement a record without rewriting it.
 
 ODP is intended to complement existing catalogues and standards, not replace them. 
@@ -243,15 +234,7 @@ ODP is intended to complement existing catalogues and standards, not replace the
 
 ODP is developed in the open. Records are already registered on Polygon mainnet, where the protocol operates with real transactions and network fees.
 
-<div align="center">
-
-```mermaid
-flowchart LR
-    A["v0.7 · now"] --> B["v0.8"] --> C["v1.0<br/>2027 goal"]
-    style A stroke-width:3px
-```
-
-</div>
+<p align="center"><img src="assets/roadmap-en.svg" width="550" alt="v0.7 now, v0.8, v1.0 — 2027 goal"></p>
 
 ### How releases work
 
@@ -277,7 +260,7 @@ Testing begins in an isolated environment. Deploying a prepared generation to ma
 <div align="center">
 <table width="100%">
   <thead>
-    <tr><th width="300" align="left">Area</th><th width="600" align="left">First step</th></tr>
+    <tr><th width="32%" align="left">Area</th><th width="68%" align="left">First step</th></tr>
   </thead>
   <tbody>
     <tr><td>Development and interoperability</td><td><a href="https://github.com/object-digital-passport/specifications/tree/main/schema/vectors">Try the conformance vectors</a></td></tr>
@@ -301,7 +284,7 @@ Testing begins in an isolated environment. Deploying a prepared generation to ma
 <div align="center">
 <table width="100%">
   <thead>
-    <tr><th width="300" align="left">Repository</th><th width="600" align="left">Purpose</th></tr>
+    <tr><th width="32%" align="left">Repository</th><th width="68%" align="left">Purpose</th></tr>
   </thead>
   <tbody>
     <tr><td><a href="https://github.com/object-digital-passport/specifications">Specifications</a></td><td>Standard, contracts and conformance vectors</td></tr>
@@ -319,15 +302,12 @@ Testing begins in an isolated environment. Deploying a prepared generation to ma
 
 <h3 align="center">Open under the MIT license</h3>
 
-<div align="center">
 <table width="100%">
-<thead>
-<tr><th width="300" align="center">Permissions</th><th width="300" align="center">Conditions</th><th width="300" align="center">Limitations</th></tr>
-</thead>
 <tbody>
-<tr><td valign="top">Use, copy, modify and distribute the standard and contracts, including commercially.</td><td valign="top">Retain copyright and permission notices in copies and substantial portions.</td><td valign="top">No warranty; authors' liability is limited under the license terms.</td></tr>
+<tr><td width="32%"><strong>Permissions</strong></td><td width="68%">Use, copy, modify and distribute the standard and contracts, including commercially.</td></tr>
+<tr><td><strong>Conditions</strong></td><td>Retain copyright and permission notices in copies and substantial portions.</td></tr>
+<tr><td><strong>Limitations</strong></td><td>No warranty; authors' liability is limited under the license terms.</td></tr>
 </tbody>
 </table>
-</div>
 
 <p align="center"><a href="https://github.com/object-digital-passport/specifications/blob/main/LICENSE">Full license text</a></p>

@@ -6,10 +6,7 @@ ODP is still developing. If you create a passport today, you may wonder what hap
 
 Before a stable release ODP develops through generations. Each new core generation has a separate contract. Profiles and passports belong to the original generation; moving to a new one requires new registration, while historical records remain readable via their original registry.
 
-```mermaid
-flowchart LR
-    A["v0.7 · now"] --> B["v0.8"] --> C["v1.0 · 2027 goal"]
-```
+<p align="center"><img src="../assets/roadmap-en.svg" width="550" alt="v0.7 now, v0.8, v1.0 — 2027 goal"></p>
 
 v0.7 was deployed on Polygon mainnet on 25 September 2026, ABI 0.7-redesign-8. A documentation or tooling update such as v0.7.1 does not change the core address. v0.8 is not deployed.
 
