@@ -6,7 +6,7 @@ Run with a new human reader and a new agent without chat history. Start from Wik
 | --- | --- |
 | I have only a passport ID. Do I need an account or archive? | Original generation required; card readable without archive or wallet. ID alone cannot authenticate registry. |
 | Can I check a passport if the network is down? | Local consistency possible; registration and current status unconfirmed. |
-| The issuer's site disappeared. What can I recover? | Original registry card if accessible; preserved copies can be checked; hash cannot recreate lost originals. |
+| The issuer's site disappeared. What can I recover? | The card is stored on Polygon, not the issuer's website; preserved copies can be checked; hashes cannot recreate lost originals. |
 | Can ODP prove my painting is original? | Registration and commitments, plus independent evidence; no automatic authenticity verdict. |
 | Can I change the description after registration? | Immutable card, limited revocation before finalization, new record after cutoff. |
 | What profiles exist in v0.7? Can H activate a unit? | C/B/P/M only; activation via unit key and courier, H proposal not current. |
@@ -34,3 +34,12 @@ Ask participants who have never used ODP or a blockchain wallet. Start at Home; 
 | A reader is confused by hash or wallet | Finds glossary from Home and explains the term in everyday language. |
 
 Acceptance: readers independently find relevant pages and explain the key distinctions. Record wrong turns, jargon and confusion; improve the page rather than coach the reader. These tests are planned, not completed.
+
+## Longevity comprehension
+
+| Prompt | Required distinction |
+| --- | --- |
+| If ODP closes, who keeps my passport alive? | No renewal or ODP server; immutable contract on Polygon, independent clients and nodes. |
+| One RPC is unavailable. Is my record deleted? | No; try other endpoints or a self-hosted node. |
+| What if the entire Polygon network stops? | Preserved history is distinct from live verification; no fallback anchor in v0.7. |
+| Will photographs survive without any copies? | No; on-chain hashes cannot restore files. |

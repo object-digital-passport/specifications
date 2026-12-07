@@ -8,7 +8,7 @@ You do not need programming knowledge to read a passport. Here are the words you
 | --- | --- |
 | Digital passport | An object record and associated verifiable materials. |
 | Passport ID | The record number. Exact verification also needs the original registry. |
-| Registry | A public place where the registered card is kept. |
+| Registry | An immutable contract on the public Polygon blockchain that holds the card, not an ODP server. |
 | Blockchain | A network maintaining a shared record log. ODP uses it to register information, not to store photos. |
 | Hash | A digital fingerprint of a file. Even a small change normally gives a different fingerprint. It cannot reconstruct the file. |
 | .odpass archive | A portable package of description, originals and registration files. Not required to read the card. |

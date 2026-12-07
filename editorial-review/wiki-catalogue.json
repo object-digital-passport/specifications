@@ -81,7 +81,7 @@
     {
       "id": "Storage-and-Hosting",
       "type": "explanation",
-      "description": "Registry card, local archive, replaceable hosting and hash checks.",
+      "description": "Blockchain longevity, independence from ODP-operated services, multi-node access, local archives, replaceable hosting and limits if original chain state or files are lost.",
       "files": {
         "en": "wiki/Storage-and-Hosting.md",
         "ru": "wiki/Storage-and-Hosting-ru.md"

@@ -15,7 +15,7 @@ ODP lets you register a description and preserve materials that can help identif
 
 ## What does this give you?
 
-You need not maintain your own website for decades just to keep the registered card accessible. You can preserve and share materials independently of a platform. Registration records which profile published the information and when.
+The card is stored on the Polygon blockchain, not your website. It requires no renewal; closing the site or the ODP project does not delete the record. You can preserve and share materials independently of a platform. Registration records which profile published the information and when.
 
 This does not replace copyright, a sale contract, a certificate or expert examination. Registering a false description does not make it true.
 

@@ -14,7 +14,7 @@ A hash is a digital fingerprint of a file: if the file changes, its fingerprint 
 | Issuer | Profile and wallet are read from the registry; real-world identity is established independently. |
 | Object | Compare with description, photographs and independent evidence. |
 
-Missing files, unavailable registry, hash mismatch and revocation are different situations. None automatically establishes counterfeiting. Unsupported checks must be explicit.
+Missing files, inability to retrieve blockchain data, hash mismatch and revocation are different situations. An unavailable node does not mean the record has disappeared: the application must try other network nodes. None automatically establishes counterfeiting. Unsupported checks must be explicit.
 
 A QR can be copied. It locates the record but cannot prove a physical object is bound to it. Compare a supplied photograph with the object itself, not just its hash.
 

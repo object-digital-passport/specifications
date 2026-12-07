@@ -13,7 +13,7 @@ This branch contains draft documentation. The deployed protocol, main branch and
 
 ## Non-negotiable boundaries
 
-English SPEC is normative; translations and Wiki are informative. v0.7 ABI 0.7-redesign-8 is the review baseline. Do not use version byte or passport ID alone to select a registry. Do not equate integrity, activation or institutional statements with authenticity or legal ownership. Report unsupported, missing, unavailable and revoked separately.
+English SPEC is normative; translations and Wiki are informative. v0.7 ABI 0.7-redesign-8 is the review baseline. Do not use version byte or passport ID alone to select a registry. Do not equate integrity, activation or institutional statements with authenticity or legal ownership. Report unsupported, missing, unavailable and revoked separately. The registry is an immutable Polygon contract, not an ODP service. Distinguish project/site/RPC shutdown from loss of original chain access or file bytes. See SPEC §15.3 for the no-fallback boundary; do not promise perpetual availability.
 
 Keep approved source/build evidence, schemas, manifests and vectors unchanged during editorial work. Do not rewrite founder-approved text without approval. Do not merge, deploy, sign, broadcast, publish to the live Wiki or change main without separate explicit authorization. Never request wallet secrets. Test vectors contain public test secrets only.
 

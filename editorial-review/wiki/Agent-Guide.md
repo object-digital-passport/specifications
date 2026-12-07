@@ -41,6 +41,12 @@ This page routes researchers, developers and AI agents to evidence. It defines n
 
 State the version, source and claim status: rule, implementation, authenticated deployment or proposal. If evidence is incomplete, state what was not checked. Never substitute the current generation for an unknown one. Reads need no secrets or signatures.
 
+## Longevity: distinguish records from access
+
+The v0.7 registry is an immutable contract on Polygon PoS (chain ID 137), not an ODP server. Project, application, website or individual RPC shutdown does not delete a record. SPEC §15.3 requires multiple RPC routes, recommends user-supplied nodes and defines the boundary: if the network itself stops, live verification stops; there is no fallback anchor. Preserved history and previously authenticated data are not confirmation of current state. Original files are stored separately. Do not promise perpetual availability or call temporary access failure deletion or revocation.
+
+[§15.3](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#153-trust-model-and-limitations) · [Longevity](Storage-and-Hosting.md)
+
 ## Related pages
 
 - [Developer quick start](Developer-Quick-Start.md)
