@@ -1,42 +1,66 @@
-<h1 align="center">Object Digital Passport</h1>
+# Object Digital Passport
+
+**An open standard for verifiable records about physical and digital objects.**
+
+Give an artwork, collectible, product or archive item a digital passport. Keep the record portable and verifiable without depending on a single platform.
+
+[**Verify a passport**](https://object-digital-passport.github.io/verify-07.html) · [Read the standard](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md) · [Join the discussion](https://github.com/object-digital-passport/specifications/discussions)
 
 <p align="center">
-  <b>An open standard for verifiable records about physical and digital objects.</b><br>
-  Register a description of an artwork, edition or archive item. Anyone can check which profile registered it and whether the files match the public record.
+  <img src="https://raw.githubusercontent.com/object-digital-passport/design-kit/a72e506b0c89c1cbc6474db59439c172b122c91d/brand/odp-mark-black.png" alt="ODP — original white mark on black" width="320">
 </p>
 
-<p align="center">
-  <a href="https://object-digital-passport.github.io/verify-07.html"><b>Verify a passport</b></a> ·
-  <a href="https://object-digital-passport.github.io/">Website</a> ·
-  <a href="https://object-digital-passport.github.io/specifications/spec/">Specification</a> ·
-  <a href="https://github.com/object-digital-passport/specifications/discussions">Discussions</a> ·
-  <a href="https://github.com/orgs/object-digital-passport/projects/3">Roadmap</a>
-</p>
+The reference verifier checks registration/status and supplied files; full result reporting remains under review.
+
+## What ODP does
+
+With the original registry and files, anyone can check when a record was registered, which public profile registered it, and whether its files match the registered fingerprints.
+
+The issued description, files and receipt travel in `.odpass`. The original registry provides registration and current status; compare the issuer and object separately. Offline archive checks establish internal consistency only. No mandatory NFT, subscription or ODP account for verification. Registration requires a wallet and network fees; ODP charges no protocol fee. RPC and storage providers may charge.
+
+A passport is evidence of a registered description, not a guarantee of authenticity, identity or ownership.
+
+<p align="center"><img src="../../docs/assets/verification-en.svg" width="580" alt="The registry establishes registration and status; the archive and registry support file checks; independent evidence concerns the issuer and object."></p>
+
+## Help build ODP
+
+We welcome contributors and independent projects interested in an open standard.
+
+| Area | Where to start |
+| --- | --- |
+| Protocol & engineering | [Open tasks](https://github.com/object-digital-passport/specifications/issues) |
+| Security & hardware | [NFC research](https://github.com/object-digital-passport/specifications/issues/119) · [Security model](https://github.com/object-digital-passport/specifications/blob/main/docs/SECURITY.md) · [Private report](https://github.com/object-digital-passport/specifications/security/advisories/new) |
+| Design & accessibility | [Design Kit](https://github.com/object-digital-passport/design-kit) |
+| Research & pilot testing | [Playground](https://github.com/object-digital-passport/playground) · [Research](https://github.com/object-digital-passport/research) |
+| Documentation & languages | [Contributing guide](https://github.com/object-digital-passport/specifications/blob/main/docs/CONTRIBUTING.md) |
+
+Start with a [discussion](https://github.com/object-digital-passport/specifications/discussions) or pick a [good first issue](https://github.com/object-digital-passport/specifications/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22). You do not need to join the organization to contribute.
 
 ## Current status
 
-[**v0.7**](https://github.com/object-digital-passport/specifications/releases/tag/v0.7) is the current protocol on Polygon. The reference website supports [profile registration](https://object-digital-passport.github.io/profile-07.html), [passport issuance](https://object-digital-passport.github.io/issue-07.html) and [verification](https://object-digital-passport.github.io/verify-07.html) for v0.7. Earlier passports can be checked through the [legacy verifier](https://object-digital-passport.github.io/verify.html).
+| Version | Status |
+| --- | --- |
+| [v0.7](https://github.com/object-digital-passport/specifications/releases/tag/v0.7) | Live on Polygon mainnet; alpha, pending independent security audit |
+| [v0.7.1](https://github.com/object-digital-passport/specifications/releases/tag/v0.7.1) | Pre-release documentation and tooling for the same registry |
+| [v0.8](https://github.com/object-digital-passport/specifications/releases/tag/v0.8) | Proposals and experiments, not deployed |
+| v1.0 | Stable release criteria remain open |
 
-[v0.7.1](https://github.com/object-digital-passport/specifications/releases/tag/v0.7.1) is a pre-release with documentation and tooling updates for the same registry. [v0.8](https://github.com/object-digital-passport/specifications/releases/tag/v0.8) is a proposal for public feedback. The v0.7 registry implementation is alpha and has yet to undergo an independent security audit.
+[Roadmap](https://github.com/object-digital-passport/specifications/issues/181) · [Task board](https://github.com/orgs/object-digital-passport/projects/3) · [v1.0 readiness](https://github.com/object-digital-passport/specifications/issues/202)
 
-A digital passport records who registered a description and lets readers check whether the files match it. The issuer's real-world identity and the object's authenticity require separate evidence. Verification needs no wallet or account. Registration uses a wallet and costs Polygon network fees.
+## Explore the project
 
-## Repositories
+| Repository | Purpose |
+| --- | --- |
+| [Specifications](https://github.com/object-digital-passport/specifications) | Standard, contracts, schemas and test vectors |
+| [Web App](https://github.com/object-digital-passport/object-digital-passport.github.io) | [Register a profile](https://object-digital-passport.github.io/profile-07.html), [issue](https://object-digital-passport.github.io/issue-07.html) and [verify](https://object-digital-passport.github.io/verify-07.html) passports; full verification-result reporting remains under review |
+| [Playground](https://github.com/object-digital-passport/playground) | Experimental integrations and pilot scenarios |
+| [Research](https://github.com/object-digital-passport/research) | Technology and use cases |
+| [Swift Core](https://github.com/object-digital-passport/swift-core) | Early-stage Swift library targeting v0.6; v0.7 conformance and live NFC checks remain open |
+| [Design Kit](https://github.com/object-digital-passport/design-kit) | Labels and visual design |
+| [Profile Directory](https://github.com/object-digital-passport/odp-profile-directory) | Independent profile discovery; domain claims are not identity verification |
 
-| Repository | What it contains |
-|:--|:--|
-| [specifications](https://github.com/object-digital-passport/specifications) | The standard, registry contracts, schemas, test vectors and offline tools. |
-| [object-digital-passport.github.io](https://github.com/object-digital-passport/object-digital-passport.github.io) | The reference web application for profiles, issuance and verification. |
-| [swift-core](https://github.com/object-digital-passport/swift-core) | An early Swift package for canonicalization, hashing, registry reads and wallet cryptography. |
-| [odp-profile-directory](https://github.com/object-digital-passport/odp-profile-directory) | Directory format and verification tools. Includes synthetic v0.6 examples and an initial v0.7 listing backed by evidence on the profile owner's domain. That evidence confirms the domain claim. Organization identity is a separate check. |
-| [odp-directory-v0.6](https://github.com/object-digital-passport/odp-directory-v0.6) | Independently curated profile directory for v0.6. |
-| [design-kit](https://github.com/object-digital-passport/design-kit) | Public design work and issues for physical labels and Tangem card skins. |
-| [.github](https://github.com/object-digital-passport/.github) | The organization profile shown on this page. |
+An Apple client is in development (closed alpha). See the roadmap for other components. Older passports use their original registry: [legacy verifier](https://object-digital-passport.github.io/verify.html) · [v0.6 directory](https://github.com/object-digital-passport/odp-directory-v0.6).
 
-Private projects include an Apple client in development, the retired Android NFC companion, a reference gas sponsorship service and a planned MCP integration.
+[Website](https://object-digital-passport.github.io/) · [Deployment manifest](https://github.com/object-digital-passport/specifications/blob/main/chain/generations.json) · [Contract ABIs](https://github.com/object-digital-passport/specifications/tree/main/chain/abi)
 
-## Documentation and contributions
-
-- [Specification source](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md) · [Schemas and vectors](https://github.com/object-digital-passport/specifications/tree/main/schema) · [Security model](https://github.com/object-digital-passport/specifications/blob/main/docs/SECURITY.md)
-- [Deployment addresses and verification evidence](https://github.com/object-digital-passport/specifications/blob/main/chain/generations.json) · [Contract ABIs](https://github.com/object-digital-passport/specifications/tree/main/chain/abi)
-- [Product roadmap](https://github.com/orgs/object-digital-passport/projects/3) · [Open roadmap issue](https://github.com/object-digital-passport/specifications/issues/181) · [Contributing](https://github.com/object-digital-passport/specifications/blob/main/docs/CONTRIBUTING.md)
+The core standard and contracts are MIT-licensed.
