@@ -10,7 +10,7 @@
   <a href="https://github.com/object-digital-passport/specifications/blob/main/chain/generations.json"><img src="https://img.shields.io/badge/Network-Polygon%20Mainnet-8247e5?style=flat-square" alt="Network: Polygon Mainnet"></a>
 </p>
 
-<p align="center"><a href="specifications-readme.md">🇬🇧 English</a> · <a href="specifications-readme.ru.md">🇷🇺 Русский</a> · <a href="add-language.md">＋ Want to add a language?</a></p>
+<p align="center"><a href="specifications-readme.md">🇬🇧 English</a> · <a href="specifications-readme.ru.md">🇷🇺 Русский</a><br><a href="add-language.md">＋ Want to add a language?</a></p>
 
 ## Why this repository exists
 
@@ -27,10 +27,10 @@ We separate the standard from any particular service: developers can build their
 <tr><th width="32%" align="left">Task</th><th width="68%" align="left">Where to go</th></tr>
 </thead>
 <tbody>
-<tr><td><strong>Understand ODP without technical knowledge</strong></td><td><a href="wiki/Home.md">Wiki — ODP for first-time readers (draft)</a></td></tr>
+<tr><td><strong>Understand ODP without technical knowledge</strong></td><td><a href="wiki/Home.md">Wiki — ODP for first-time readers</a></td></tr>
 <tr><td><strong>Read an existing passport</strong></td><td><a href="https://object-digital-passport.github.io/verify-07.html">Web verifier — no wallet</a></td></tr>
 <tr><td><strong>Issue a passport</strong></td><td><a href="wiki/Issue-a-Passport.md">Step-by-step guide and precautions</a></td></tr>
-<tr><td><strong>Build an application</strong></td><td><a href="https://github.com/object-digital-passport/specifications/blob/main/SPEC.md">SPEC.md</a> · <a href="https://github.com/object-digital-passport/specifications/tree/main/schema/vectors">Conformance vectors</a></td></tr>
+<tr><td><strong>Build an application</strong></td><td><a href="https://github.com/object-digital-passport/specifications/blob/main/SPEC.md">SPEC.md</a> · <a href="https://github.com/object-digital-passport/specifications/tree/main/schema/vectors">Reference examples for testing apps</a></td></tr>
 <tr><td><strong>Research or propose an improvement</strong></td><td><a href="https://github.com/object-digital-passport/research">Research</a> · <a href="https://github.com/object-digital-passport/playground">Playground</a> · <a href="https://github.com/object-digital-passport/specifications/discussions">Discussions</a></td></tr>
 </tbody>
 </table>
@@ -82,12 +82,12 @@ An immutable core sits at the centre of the current generation. Nine satellite c
 
 ## Current version and development
 
-<p align="center"><img src="assets/roadmap-en.svg" width="550" alt="v0.7 now, v0.8, v1.0 — 2027 goal"></p>
+<p align="center"><img src="assets/roadmap-flexible-en.svg" width="550" alt="v0.7 now, v0.8, possible intermediate versions, v1.0 — 2027 goal"></p>
 
-v0.7 (ABI 0.7-redesign-8) is deployed on Polygon mainnet. A new generation introduces a new contract; historical records remain in their original registry. Documentation and application patches do not require a new core. The v1.0 goal is a long-term core without routine generation replacement.
+v0.7 is deployed on Polygon mainnet. Additional intermediate versions may follow v0.8. A new generation introduces a new contract; historical records remain in their original registry. Documentation and application patches do not require a new core. The v1.0 goal is a long-term core without routine generation replacement.
 
 > [!NOTE]
-> v0.7 remains in development, pending independent contract security review. Full client conformance is not established. Secure NFC authentication is in development.
+> The project is in active development. Plans, features of future versions and priorities may change in response to feedback.
 
 [Release history](https://github.com/object-digital-passport/specifications/releases) · [Roadmap](https://github.com/object-digital-passport/specifications/issues/181) · [v1.0 readiness](https://github.com/object-digital-passport/specifications/issues/202) · [How versions work](wiki/Versions-and-Releases.md)
 
@@ -99,7 +99,7 @@ v0.7 (ABI 0.7-redesign-8) is deployed on Polygon mainnet. A new generation intro
 
 1. Read the English [SPEC.md](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md), which defines the normative rules.
 2. Select the generation using the [deployment manifest](https://github.com/object-digital-passport/specifications/blob/main/chain/generations.json), not a version number alone.
-3. Reproduce a [conformance vector](https://github.com/object-digital-passport/specifications/tree/main/schema/vectors). One passing vector does not establish full client conformance.
+3. Run the [reference example checks](https://github.com/object-digital-passport/specifications/tree/main/schema/vectors). These are ready-made data sets with known correct results, such as an object description and its expected hash. They help ensure different apps process the same data according to the same rules. One passing test does not establish full conformance.
 
 ```bash
 cd chain
@@ -113,9 +113,9 @@ npm run check
 <tr><th width="32%" align="left">Resource</th><th width="68%" align="left">Purpose</th></tr>
 </thead>
 <tbody>
-<tr><td><strong><a href="https://github.com/object-digital-passport/specifications/tree/main/chain">chain/</a></strong></td><td>Contracts, ABIs, tests and utilities</td></tr>
-<tr><td><strong><a href="https://github.com/object-digital-passport/specifications/tree/main/schema">schema/</a></strong></td><td>Data schemas and conformance vectors</td></tr>
-<tr><td><strong><a href="https://github.com/object-digital-passport/specifications/blob/main/review/v07-abi8-release/README.md">ABI8 release bundle</a></strong></td><td>Approved compiler input for reproducing deployed bytecode; sourceCommit identifies the base revision and is not a substitute for the input.</td></tr>
+<tr><td><strong><a href="https://github.com/object-digital-passport/specifications/tree/main/chain">chain/</a></strong></td><td>Contracts, interfaces, tests and utilities</td></tr>
+<tr><td><strong><a href="https://github.com/object-digital-passport/specifications/tree/main/schema">schema/</a></strong></td><td>Data schemas and reference examples</td></tr>
+<tr><td><strong><a href="https://github.com/object-digital-passport/specifications/blob/main/review/v07-abi8-release/README.md">Deployment build evidence</a></strong></td><td>Approved compiler input for reproducing deployed bytecode; sourceCommit identifies the base revision and is not a substitute for the input.</td></tr>
 <tr><td><strong><a href="https://github.com/object-digital-passport/specifications/blob/main/docs/SECURITY.md">Security model</a></strong></td><td>Trust boundaries and threats</td></tr>
 <tr><td><strong><a href="https://github.com/object-digital-passport/specifications/blob/main/docs/README.md">Documentation</a></strong></td><td>Technical material and historical versions</td></tr>
 </tbody>
@@ -126,7 +126,11 @@ npm run check
 ## Contribute
 
 > [!IMPORTANT]
-> Independent engineering review, security auditing, research and alternative implementations are especially important to ODP. The initial implementation was AI-assisted.
+> We welcome any help at all. Whether you are a developer, researcher, artist, designer, part of an organization, or someone discovering ODP for the first time, your perspective matters. Even if you simply read the documentation and found something confusing, your feedback is valuable.
+>
+> Independent engineering review, security auditing and alternative implementations are also important. The initial implementation was AI-assisted.
+
+Not sure how you can help? Open [Issues](https://github.com/object-digital-passport/specifications/issues) or [Discussions](https://github.com/object-digital-passport/specifications/discussions) and simply write: “I want to help, but I don't know how.” We can find a suitable task together. Organization membership is not required.
 
 <p align="center"><a href="https://github.com/object-digital-passport/specifications/issues">Open tasks</a> · <a href="https://github.com/object-digital-passport/specifications/discussions">Discussions</a> · <a href="https://github.com/object-digital-passport/specifications/blob/main/docs/CONTRIBUTING.md">Contribution guide</a> · <a href="https://github.com/object-digital-passport/specifications/security/advisories/new">Report a vulnerability privately</a></p>
 

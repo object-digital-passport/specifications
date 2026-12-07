@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="organization-profile.md">🇬🇧 English</a> &nbsp;·&nbsp;
-  <a href="organization-profile.ru.md">🇷🇺 Русский</a> &nbsp;·&nbsp;
+  <a href="organization-profile.ru.md">🇷🇺 Русский</a><br>
   <a href="add-language.md"><strong>＋ Want to add a language?</strong></a>
 </p>
 
@@ -236,11 +236,11 @@ ODP is intended to complement existing catalogues and standards, not replace the
 
 ODP is developed in the open. Records are already registered on Polygon mainnet, where the protocol operates with real transactions and network fees.
 
-<p align="center"><img src="assets/roadmap-en.svg" width="550" alt="v0.7 now, v0.8, v1.0 — 2027 goal"></p>
+<p align="center"><img src="assets/roadmap-flexible-en.svg" width="550" alt="v0.7 now, v0.8, possible intermediate versions, v1.0 — 2027 goal"></p>
 
 ### How releases work
 
-Before the stable release, we develop the protocol through generations: v0.7, v0.8 and onward. Changes to core rules require a new contract; profiles and passports of the new generation are registered anew, while historical records remain in their original registry. Documentation and application updates, such as v0.7.1, do not require a new core contract.
+Before the stable release, we develop the protocol through generations. Additional intermediate versions may follow v0.8, depending on results and feedback. Changes to core rules require a new contract; profiles and passports of the new generation are registered anew, while historical records remain in their original registry. Documentation and application updates, such as v0.7.1, do not require a new core contract.
 
 Testing begins in an isolated environment. Deploying a prepared generation to mainnet allows us to evaluate real-world operation, but does not replace testing or independent security review.
 
@@ -257,7 +257,9 @@ Testing begins in an isolated environment. Deploying a prepared generation to ma
 ## Help shape the standard
 
 > [!IMPORTANT]
-> We welcome independent developers, researchers, artists, designers and organizations, especially projects working on digital passports, object identification and preservation of object information.
+> We welcome any help at all. Whether you are a developer, researcher, artist, designer, part of an organization, or someone discovering ODP for the first time, your perspective matters. Even if you simply read the documentation and found something confusing, your feedback is valuable.
+>
+> We are especially interested in collaborating with projects working on digital passports, object identification and preservation of object information.
 
 <div align="center">
 <table width="100%">
@@ -265,7 +267,8 @@ Testing begins in an isolated environment. Deploying a prepared generation to ma
     <tr><th width="32%" align="left">Area</th><th width="68%" align="left">First step</th></tr>
   </thead>
   <tbody>
-    <tr><td>Development and interoperability</td><td><a href="https://github.com/object-digital-passport/specifications/tree/main/schema/vectors">Try the conformance vectors</a></td></tr>
+    <tr><td>Anyone</td><td><a href="https://github.com/object-digital-passport/specifications/discussions">Share feedback, a question or an idea</a></td></tr>
+    <tr><td>Development and interoperability</td><td><a href="https://github.com/object-digital-passport/specifications/tree/main/schema/vectors">Check an app against reference examples</a></td></tr>
     <tr><td>Security and physical labels</td><td><a href="https://github.com/object-digital-passport/research">Explore research questions</a></td></tr>
     <tr><td>Art, archives and design</td><td><a href="https://github.com/object-digital-passport/playground">Explore pilot scenarios</a></td></tr>
   </tbody>
@@ -277,7 +280,7 @@ Testing begins in an isolated environment. Deploying a prepared generation to ma
   <a href="https://github.com/object-digital-passport/specifications/security/advisories/new">Report a vulnerability privately</a>
 </p>
 
-<p align="center">Organization membership is not required.</p>
+Not sure how you can help? Open [Issues](https://github.com/object-digital-passport/specifications/issues) or [Discussions](https://github.com/object-digital-passport/specifications/discussions) and simply write: “I want to help, but I don't know how.” We can find a suitable task together. Organization membership is not required.
 
 ---
 
@@ -289,7 +292,7 @@ Testing begins in an isolated environment. Deploying a prepared generation to ma
     <tr><th width="32%" align="left">Repository</th><th width="68%" align="left">Purpose</th></tr>
   </thead>
   <tbody>
-    <tr><td><a href="https://github.com/object-digital-passport/specifications">Specifications</a></td><td>Standard, contracts and conformance vectors</td></tr>
+    <tr><td><a href="https://github.com/object-digital-passport/specifications">Specifications</a></td><td>Standard, contracts and reference examples for testing applications</td></tr>
     <tr><td><a href="https://github.com/object-digital-passport/object-digital-passport.github.io">Web App</a></td><td>Browser client</td></tr>
     <tr><td><a href="https://github.com/object-digital-passport/playground">Playground</a></td><td>Experiments and pilots</td></tr>
     <tr><td><a href="https://github.com/object-digital-passport/research">Research</a></td><td>Research and interoperability</td></tr>

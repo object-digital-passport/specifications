@@ -10,7 +10,7 @@
   <a href="https://github.com/object-digital-passport/specifications/blob/main/chain/generations.json"><img src="https://img.shields.io/badge/Network-Polygon%20Mainnet-8247e5?style=flat-square" alt="Network: Polygon Mainnet"></a>
 </p>
 
-<p align="center"><a href="specifications-readme.md">🇬🇧 English</a> · <a href="specifications-readme.ru.md">🇷🇺 Русский</a> · <a href="add-language.md">＋ Хотите добавить язык?</a></p>
+<p align="center"><a href="specifications-readme.md">🇬🇧 English</a> · <a href="specifications-readme.ru.md">🇷🇺 Русский</a><br><a href="add-language.md">＋ Хотите добавить язык?</a></p>
 
 ## Зачем нужен этот репозиторий?
 
@@ -27,10 +27,10 @@
 <tr><th width="32%" align="left">Задача</th><th width="68%" align="left">Куда перейти</th></tr>
 </thead>
 <tbody>
-<tr><td><strong>Понять ODP без технических знаний</strong></td><td><a href="wiki/Home-ru.md">Wiki — знакомство с ODP с нуля (черновик)</a></td></tr>
+<tr><td><strong>Понять ODP без технических знаний</strong></td><td><a href="wiki/Home-ru.md">Wiki — знакомство с ODP с нуля</a></td></tr>
 <tr><td><strong>Посмотреть существующий паспорт</strong></td><td><a href="https://object-digital-passport.github.io/verify-07.html">Веб-верификатор — без кошелька</a></td></tr>
 <tr><td><strong>Создать паспорт</strong></td><td><a href="wiki/Issue-a-Passport-ru.md">Пошаговое руководство и предупреждения</a></td></tr>
-<tr><td><strong>Разработать приложение</strong></td><td><a href="https://github.com/object-digital-passport/specifications/blob/main/SPEC.md">SPEC.md</a> · <a href="https://github.com/object-digital-passport/specifications/tree/main/schema/vectors">Тестовые векторы</a></td></tr>
+<tr><td><strong>Разработать приложение</strong></td><td><a href="https://github.com/object-digital-passport/specifications/blob/main/SPEC.md">SPEC.md</a> · <a href="https://github.com/object-digital-passport/specifications/tree/main/schema/vectors">Эталонные примеры для проверки приложений</a></td></tr>
 <tr><td><strong>Исследовать технологию или предложить улучшение</strong></td><td><a href="https://github.com/object-digital-passport/research">Research</a> · <a href="https://github.com/object-digital-passport/playground">Playground</a> · <a href="https://github.com/object-digital-passport/specifications/discussions">Discussions</a></td></tr>
 </tbody>
 </table>
@@ -82,12 +82,12 @@
 
 ## Текущая версия и развитие
 
-<p align="center"><img src="assets/roadmap-ru.svg" width="550" alt="v0.7 сейчас, v0.8, v1.0 — цель 2027"></p>
+<p align="center"><img src="assets/roadmap-flexible-ru.svg" width="550" alt="v0.7 сейчас, v0.8, возможные промежуточные версии, v1.0 — цель 2027"></p>
 
-v0.7 (ABI 0.7-redesign-8) развёрнута в Polygon mainnet. При смене поколения появляется новый контракт; старые записи остаются в исходном реестре. Патчи документации и приложений не требуют нового ядра. Цель v1.0 — долгосрочное ядро без плановой смены поколений.
+v0.7 развёрнута в основной сети Polygon. После v0.8 возможны промежуточные версии. При смене поколения появляется новый контракт; старые записи остаются в исходном реестре. Патчи документации и приложений не требуют нового ядра. Цель v1.0 — долгосрочное ядро без плановой смены поколений.
 
 > [!NOTE]
-> v0.7 находится в разработке; независимый аудит безопасности контрактов ещё предстоит. Полнота реализации клиентами требований SPEC не подтверждена. Защищённая NFC-аутентификация находится в разработке.
+> Проект находится в активной разработке. Планы, функции будущих версий и приоритеты могут меняться в зависимости от обратной связи.
 
 [История релизов](https://github.com/object-digital-passport/specifications/releases) · [Дорожная карта](https://github.com/object-digital-passport/specifications/issues/181) · [Готовность v1.0](https://github.com/object-digital-passport/specifications/issues/202) · [Принцип версий](wiki/Versions-and-Releases-ru.md)
 
@@ -99,7 +99,7 @@ v0.7 (ABI 0.7-redesign-8) развёрнута в Polygon mainnet. При сме
 
 1. Прочитайте английский [SPEC.md](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md) — он определяет нормативные правила.
 2. Выберите поколение по [манифесту развёртывания](https://github.com/object-digital-passport/specifications/blob/main/chain/generations.json), а не по одному номеру версии.
-3. Воспроизведите [тестовый вектор](https://github.com/object-digital-passport/specifications/tree/main/schema/vectors). Проверка одного вектора не означает полного соответствия клиента.
+3. Запустите [проверку на эталонных примерах](https://github.com/object-digital-passport/specifications/tree/main/schema/vectors). Это готовые наборы данных с заранее известными правильными результатами — например, описание объекта и ожидаемый хеш. Они помогают убедиться, что разные приложения обрабатывают одинаковые данные по одним правилам. Один успешный тест не подтверждает полное соответствие стандарту.
 
 ```bash
 cd chain
@@ -113,9 +113,9 @@ npm run check
 <tr><th width="32%" align="left">Ресурс</th><th width="68%" align="left">Назначение</th></tr>
 </thead>
 <tbody>
-<tr><td><strong><a href="https://github.com/object-digital-passport/specifications/tree/main/chain">chain/</a></strong></td><td>Контракты, ABI, тесты и инструменты</td></tr>
-<tr><td><strong><a href="https://github.com/object-digital-passport/specifications/tree/main/schema">schema/</a></strong></td><td>Схемы данных и тестовые векторы</td></tr>
-<tr><td><strong><a href="https://github.com/object-digital-passport/specifications/blob/main/review/v07-abi8-release/README.md">Пакет ABI8</a></strong></td><td>Утверждённый ввод компилятора для воспроизведения развёрнутого байткода; sourceCommit обозначает базовую ревизию, не заменяет этот ввод.</td></tr>
+<tr><td><strong><a href="https://github.com/object-digital-passport/specifications/tree/main/chain">chain/</a></strong></td><td>Контракты, интерфейсы, тесты и инструменты</td></tr>
+<tr><td><strong><a href="https://github.com/object-digital-passport/specifications/tree/main/schema">schema/</a></strong></td><td>Схемы данных и эталонные примеры</td></tr>
+<tr><td><strong><a href="https://github.com/object-digital-passport/specifications/blob/main/review/v07-abi8-release/README.md">Материалы развёртывания</a></strong></td><td>Утверждённый ввод компилятора для воспроизведения развёрнутого байткода; sourceCommit обозначает базовую ревизию, не заменяет этот ввод.</td></tr>
 <tr><td><strong><a href="https://github.com/object-digital-passport/specifications/blob/main/docs/ru/SECURITY.md">Модель безопасности</a></strong></td><td>Границы доверия и угрозы</td></tr>
 <tr><td><strong><a href="https://github.com/object-digital-passport/specifications/blob/main/docs/ru/README-docs.md">Документация</a></strong></td><td>Технические материалы и исторические версии</td></tr>
 </tbody>
@@ -126,7 +126,11 @@ npm run check
 ## Участие
 
 > [!IMPORTANT]
-> Независимая инженерная проверка, аудит безопасности, исследования и альтернативные реализации особенно важны для ODP. Начальная реализация проекта создана с помощью ИИ.
+> Мы рады абсолютно любой помощи. Неважно, кто вы: разработчик, исследователь, художник, дизайнер, представитель организации или человек, который впервые узнал об ODP. Даже если вы просто прочитали документацию и что-то показалось непонятным, ваш отзыв важен.
+>
+> Нам также важны независимая инженерная проверка, аудит безопасности и альтернативные реализации. Начальная реализация проекта создана с помощью ИИ.
+
+Не знаете, чем можете помочь? Откройте [Issues](https://github.com/object-digital-passport/specifications/issues) или [Discussions](https://github.com/object-digital-passport/specifications/discussions) и просто напишите: «Хочу помочь, но не знаю чем». Вместе найдём подходящую задачу. Вступать в организацию необязательно.
 
 <p align="center"><a href="https://github.com/object-digital-passport/specifications/issues">Открытые задачи</a> · <a href="https://github.com/object-digital-passport/specifications/discussions">Обсуждения</a> · <a href="https://github.com/object-digital-passport/specifications/blob/main/docs/ru/CONTRIBUTING.md">Правила участия</a> · <a href="https://github.com/object-digital-passport/specifications/security/advisories/new">Приватно сообщить об уязвимости</a></p>
 

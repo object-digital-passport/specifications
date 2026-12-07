@@ -6,6 +6,8 @@
 
 Goal: reproduce reference document checks locally, without sending a transaction or connecting a wallet.
 
+**What are reference examples (test vectors)?** They are prepared inputs and known correct results, such as an object description and its expected hash. When different applications produce the same correct result, this helps check that they follow the same standard rules.
+
 ## Prerequisites
 
 Git, Node.js 22.10 or later, and npm. Use the pinned SPEC/source revision.

@@ -14,4 +14,6 @@ Run `node editorial-review/check-wiki.mjs` from the repository root before publi
 
 ## Static diagram assets
 
-When publishing the Wiki to the separate Wiki repository, copy `editorial-review/assets/hash-verification-{ru,en}.svg` and `editorial-review/assets/roadmap-{ru,en}.svg` into a Wiki `assets/` directory, update image paths from `../assets/` to `assets/`, and check actual rendering. For publishing organization and Specifications READMEs, carry the necessary assets and rewrite their relative paths to match their destinations. The current review paths intentionally work inside the review branch.
+When publishing the Wiki to the separate Wiki repository, copy `editorial-review/assets/hash-verification-{ru,en}.svg` and `editorial-review/assets/roadmap-flexible-{ru,en}.svg` into a Wiki `assets/` directory, update image paths from `../assets/` to `assets/`, and check actual rendering. For publishing organization and Specifications READMEs, carry the necessary assets and rewrite their relative paths to match their destinations. The current review paths intentionally work inside the review branch.
+
+Public-facing pages omit editorial-draft wording in their navigation; the branch, catalogue and this review note retain the unpublished review status. Public release summaries avoid internal build identifiers, which remain in the agent guide, manifest and approved build evidence. Detailed safety and conformance evidence remains in technical sources.

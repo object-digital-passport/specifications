@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="organization-profile.md">🇬🇧 English</a> &nbsp;·&nbsp;
-  <a href="organization-profile.ru.md">🇷🇺 Русский</a> &nbsp;·&nbsp;
+  <a href="organization-profile.ru.md">🇷🇺 Русский</a><br>
   <a href="add-language.md"><strong>＋ Хотите добавить язык?</strong></a>
 </p>
 
@@ -235,11 +235,11 @@ ODP задуман как дополнение к существующим ка�
 
 ODP развивается открыто. Мы уже регистрируем записи в основной сети Polygon (mainnet), где протокол работает с реальными транзакциями и сетевыми комиссиями.
 
-<p align="center"><img src="assets/roadmap-ru.svg" width="550" alt="v0.7 сейчас, v0.8, v1.0 — цель 2027"></p>
+<p align="center"><img src="assets/roadmap-flexible-ru.svg" width="550" alt="v0.7 сейчас, v0.8, возможные промежуточные версии, v1.0 — цель 2027"></p>
 
 ### Как выходят новые версии
 
-До стабильного релиза мы развиваем протокол по поколениям: v0.7, v0.8 и далее. При изменении правил ядра развёртывается новый контракт; профили и паспорта нового поколения регистрируются заново, а старые записи остаются в исходном реестре. Исправления документации и приложений, например v0.7.1, не требуют нового контракта.
+До стабильного релиза мы развиваем протокол по поколениям. После v0.8 могут появиться дополнительные промежуточные версии — их необходимость определим по результатам работы и обратной связи. При изменении правил ядра развёртывается новый контракт; профили и паспорта нового поколения регистрируются заново, а старые записи остаются в исходном реестре. Исправления документации и приложений, например v0.7.1, не требуют нового контракта.
 
 Испытания начинаются в изолированной среде. Развёртывание готового поколения в mainnet позволяет проверить работу в реальных условиях, но не заменяет тестирование и независимый аудит.
 
@@ -256,7 +256,9 @@ ODP развивается открыто. Мы уже регистрируем 
 ## Развивайте стандарт вместе с нами
 
 > [!IMPORTANT]
-> Мы приглашаем независимых разработчиков, исследователей, художников, дизайнеров и организации. Особенно интересно сотрудничество с проектами, работающими над цифровыми паспортами, идентификацией и сохранением информации об объектах.
+> Мы рады абсолютно любой помощи. Неважно, кто вы: разработчик, исследователь, художник, дизайнер, представитель организации или человек, который впервые узнал об ODP. Даже если вы просто прочитали документацию и что-то показалось непонятным, ваш отзыв важен.
+>
+> Особенно рады сотрудничеству с проектами, которые занимаются цифровыми паспортами, идентификацией и сохранением информации об объектах.
 
 <div align="center">
 <table width="100%">
@@ -264,7 +266,8 @@ ODP развивается открыто. Мы уже регистрируем 
     <tr><th width="32%" align="left">Направление</th><th width="68%" align="left">Первый шаг</th></tr>
   </thead>
   <tbody>
-    <tr><td>Разработка и совместимость</td><td><a href="https://github.com/object-digital-passport/specifications/tree/main/schema/vectors">Попробовать тестовые векторы</a></td></tr>
+    <tr><td>Любой читатель</td><td><a href="https://github.com/object-digital-passport/specifications/discussions">Поделиться отзывом, вопросом или идеей</a></td></tr>
+    <tr><td>Разработка и совместимость</td><td><a href="https://github.com/object-digital-passport/specifications/tree/main/schema/vectors">Проверить приложение на эталонных примерах</a></td></tr>
     <tr><td>Безопасность и физические метки</td><td><a href="https://github.com/object-digital-passport/research">Исследовать открытые вопросы</a></td></tr>
     <tr><td>Искусство, архивы и дизайн</td><td><a href="https://github.com/object-digital-passport/playground">Изучить пилотные сценарии</a></td></tr>
   </tbody>
@@ -276,7 +279,7 @@ ODP развивается открыто. Мы уже регистрируем 
   <a href="https://github.com/object-digital-passport/specifications/security/advisories/new">Приватно сообщить об уязвимости</a>
 </p>
 
-<p align="center">Вступать в организацию необязательно.</p>
+Не знаете, чем можете помочь? Откройте [Issues](https://github.com/object-digital-passport/specifications/issues) или [Discussions](https://github.com/object-digital-passport/specifications/discussions) и просто напишите: «Хочу помочь, но не знаю чем». Вместе найдём подходящую задачу. Вступать в организацию необязательно.
 
 ---
 
@@ -288,7 +291,7 @@ ODP развивается открыто. Мы уже регистрируем 
     <tr><th width="32%" align="left">Репозиторий</th><th width="68%" align="left">Назначение</th></tr>
   </thead>
   <tbody>
-    <tr><td><a href="https://github.com/object-digital-passport/specifications">Specifications</a></td><td>Стандарт, контракты и тестовые векторы</td></tr>
+    <tr><td><a href="https://github.com/object-digital-passport/specifications">Specifications</a></td><td>Стандарт, контракты и эталонные примеры для проверки приложений</td></tr>
     <tr><td><a href="https://github.com/object-digital-passport/object-digital-passport.github.io">Web App</a></td><td>Браузерный клиент</td></tr>
     <tr><td><a href="https://github.com/object-digital-passport/playground">Playground</a></td><td>Эксперименты и пилоты</td></tr>
     <tr><td><a href="https://github.com/object-digital-passport/research">Research</a></td><td>Исследования и совместимость</td></tr>

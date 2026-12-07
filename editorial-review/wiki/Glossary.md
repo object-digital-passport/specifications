@@ -20,6 +20,7 @@ You do not need programming knowledge to read a passport. Here are the words you
 | Revocation | A separate record that the issuer revoked a passport under the rules. History remains. |
 | QR | A code that helps locate a passport. It can be copied. |
 | NFC | A tag readable at close range. Secure NFC checking in ODP is in development. |
+| Test vector | A reference example with prepared data and a known correct result for testing applications. |
 | Activation | First valid use of an edition unit key recorded in the network, not proof of ownership. |
 
 ## What next?
