@@ -6,7 +6,11 @@ You may have a passport number, a photo on a website, and original documents on 
 
 Think of a passport as a public registry card with supporting materials that can be stored separately.
 
-<p align="center"><img src="../assets/storage-en.svg" width="550" alt="Object description: blockchain card, online or local materials, fingerprint checks."></p>
+<p align="center"><img src="../assets/storage-en.svg" width="550" alt="Polygon stores reference hashes. The application calculates hashes of data from online storage or .odpass and compares them with the corresponding registered hashes. A match confirms the checked data's integrity; a mismatch fails the check."></p>
+
+**The central principle of ODP:** it does not matter whether materials come from a website or an `.odpass` archive. The application recalculates hashes of the description and available committed files and compares them with the corresponding hashes on the blockchain. A match confirms integrity of the checked data; a mismatch fails the check. Missing materials remain unchecked.
+
+In v0.7, the description hash is calculated from canonical `passport.json`. File hashes cover exact bytes; the original photo and its lighter public copy have separate hashes. The `.odpass` ZIP container and service documents are not covered in their entirety by the description hash; they undergo the separate checks defined by the standard.
 
 The registry stores a card and digital fingerprints (hashes), not photographs. The complete .odpass is the primary copy: description, originals, service files and receipt. Online publication is optional. HTTPS, IPFS and Arweave locations can be updated without changing registered fingerprints.
 
