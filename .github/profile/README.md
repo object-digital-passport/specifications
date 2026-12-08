@@ -35,8 +35,6 @@
 </tbody>
 </table>
 
-*Note: this is the founder's personal motivation. The claim that no new Leonardo experts are emerging is unverified; [the attribution history of his works](https://www.nature.com/articles/s40494-020-00382-3) illustrates the complexity of authentication. Network fees vary; reading requires no paid transaction.*
-
 ---
 
 ## What problems are we addressing?
