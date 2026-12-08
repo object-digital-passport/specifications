@@ -71,6 +71,32 @@ promoted to hard.
 | `docs/V0.5.md` | `docs/ru/V0.5.md` | translated |
 | `docs/V0.6.md` | `docs/ru/V0.6.md` | translated |
 | `docs/VERSIONING_AND_RELEASES.md` | `docs/ru/VERSIONING_AND_RELEASES.md` | translated |
+| `docs/wiki/Home.md` | `docs/wiki/Home-ru.md` | translated |
+| `docs/wiki/Quick-Start.md` | `docs/wiki/Quick-Start-ru.md` | translated |
+| `docs/wiki/Issue-a-Passport.md` | `docs/wiki/Issue-a-Passport-ru.md` | translated |
+| `docs/wiki/How-Verification-Works.md` | `docs/wiki/How-Verification-Works-ru.md` | translated |
+| `docs/wiki/Storage-and-Hosting.md` | `docs/wiki/Storage-and-Hosting-ru.md` | translated |
+| `docs/wiki/NFC-Seals.md` | `docs/wiki/NFC-Seals-ru.md` | translated |
+| `docs/wiki/Object-ID-Profile.md` | `docs/wiki/Object-ID-Profile-ru.md` | translated |
+| `docs/wiki/Editions.md` | `docs/wiki/Editions-ru.md` | translated |
+| `docs/wiki/Statements-and-Concerns.md` | `docs/wiki/Statements-and-Concerns-ru.md` | translated |
+| `docs/wiki/Versions-and-Releases.md` | `docs/wiki/Versions-and-Releases-ru.md` | translated |
+| `docs/wiki/FAQ.md` | `docs/wiki/FAQ-ru.md` | translated |
+| `docs/wiki/Developer-Quick-Start.md` | `docs/wiki/Developer-Quick-Start-ru.md` | translated |
+| `docs/wiki/Agent-Guide.md` | `docs/wiki/Agent-Guide-ru.md` | translated |
+| `docs/wiki/For-Artists.md` | `docs/wiki/For-Artists-ru.md` | translated |
+| `docs/wiki/For-Buyers.md` | `docs/wiki/For-Buyers-ru.md` | translated |
+| `docs/wiki/For-Brands.md` | `docs/wiki/For-Brands-ru.md` | translated |
+| `docs/wiki/For-Museums.md` | `docs/wiki/For-Museums-ru.md` | translated |
+| `docs/wiki/Glossary.md` | `docs/wiki/Glossary-ru.md` | translated |
+| `.github/profile/README.md` | `.github/profile/README.ru.md` | translated |
+| `docs/add-language.md` | `docs/add-language.ru.md` | translated |
+| `AGENTS.md` | — | none: canonical machine-facing repository instructions; bilingual Agent Guide provides reader-facing navigation |
+| `docs/documentation-rules.md` | — | none: internal editorial maintenance rules, not a public tutorial |
+| `docs/reader-tests.md` | — | none: internal editorial acceptance-test checklist |
+| `docs/wiki/README.md` | — | none: bilingual index in one file |
+| `docs/wiki/_Sidebar.md` | — | none: bilingual navigation in one file |
+| `docs/wiki/_Footer.md` | — | none: shared bilingual footer |
 | `docs/TRANSLATIONS.md` | — | none: a file list this script reads; a second copy in Russian would be one more pair to keep in step, which is the problem this file exists to solve |
 | `docs/adr/*` | — | none: decision records are engineering history, and the reasoning a reader needs is in `docs/ru/EDITION_UNIT_KEYS.md` |
 | `docs/releases/*` | — | none: short announcements published to GitHub Releases in English, generated against `.github/RELEASE_TEMPLATE.md` |

@@ -1,0 +1,1 @@
+**Object Digital Passport** · MIT · Plain-language v0.7 guides / Понятные руководства. [Normative SPEC](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md) · [Discussions](https://github.com/object-digital-passport/specifications/discussions)
