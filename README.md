@@ -70,6 +70,25 @@ An immutable core sits at the centre of the current generation. Nine satellite c
 
 <p align="center"><img src="docs/assets/architecture-en.svg" width="550" alt="Applications access the core and nine satellites; satellites read the core."></p>
 
+<table width="100%">
+<thead>
+<tr><th width="36%" align="left">Contract</th><th width="64%" align="left">Function</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Editions</strong></td><td>Editions, individual units and their activation.</td></tr>
+<tr><td><strong>Author Attestation</strong></td><td>Signed authorship attestation.</td></tr>
+<tr><td><strong>Concerns</strong></td><td>Concerns and reports of discrepancies from professionals and museums.</td></tr>
+<tr><td><strong>Hosting</strong></td><td>Publication and updating of material storage locations.</td></tr>
+<tr><td><strong>Profile Directory</strong></td><td>Association of domain names with profiles.</td></tr>
+<tr><td><strong>Relations</strong></td><td>Relationships between profiles and organizations.</td></tr>
+<tr><td><strong>Institutional Proofs</strong></td><td>Statements from professionals and museums.</td></tr>
+<tr><td><strong>Document Anchor</strong></td><td>Registration of digital fingerprints of individual documents.</td></tr>
+<tr><td><strong>Statement Journal</strong></td><td>Additional statements, clarifications and their revision history.</td></tr>
+</tbody>
+</table>
+
+All nine contracts extend ODP without modifying the original records in the core.
+
 - **Independence:** no administrator, owner, proxy or global pause in the core.
 - **Extensibility:** editions, statements, concerns, relations, hosting and other functions remain separate.
 - **Affordability:** no ODP fee; the network charges for processing and recording writes, while reads require no transaction.
