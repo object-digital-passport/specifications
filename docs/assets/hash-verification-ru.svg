@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="333" viewBox="0 0 550 333" role="img" aria-labelledby="title desc">
+<title id="title">Сверка материалов с хешами в блокчейне</title><desc id="desc">Блокчейн хранит эталонные хеши. Приложение вычисляет хеши полученных материалов из онлайн-хранилища или архива .odpass и сравнивает с соответствующими зарегистрированными хешами. Совпадение подтверждает целостность проверенных данных; несовпадение означает, что сверка не пройдена.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 4 L0 8Z" fill="#8061b3"/></marker></defs>
+<g font-family="Arial, sans-serif">
+<path d="M275 69 V194" fill="none" stroke="#8061b3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M133 158 V175 H171 V194" fill="none" stroke="#8061b3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M417 158 V175 H379 V194" fill="none" stroke="#8061b3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M275 251 V260 H133 V273" fill="none" stroke="#8061b3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M275 251 V260 H417 V273" fill="none" stroke="#8061b3" stroke-width="2" marker-end="url(#arrow)"/>
+<g><rect x="10" y="8" width="530" height="61" rx="7" fill="#e2d9fa" stroke="#9272cb" stroke-width="1.5"/><text x="275" y="35" font-size="21" font-weight="600" fill="#34205e" text-anchor="middle">Блокчейн Polygon</text><text x="275" y="56" font-size="16.5" fill="#34205e" text-anchor="middle">Эталонные хеши · записаны при регистрации</text></g>
+<g><rect x="10" y="97" width="246" height="61" rx="7" fill="#f0ebfb" stroke="#9272cb" stroke-width="1.5"/><text x="133" y="124" font-size="21" font-weight="600" fill="#34205e" text-anchor="middle">Онлайн-хранилище</text><text x="133" y="145" font-size="16.5" fill="#34205e" text-anchor="middle">Вычисляем хеши данных</text></g>
+<g><rect x="294" y="97" width="246" height="61" rx="7" fill="#f0ebfb" stroke="#9272cb" stroke-width="1.5"/><text x="417" y="124" font-size="21" font-weight="600" fill="#34205e" text-anchor="middle">Архив .odpass</text><text x="417" y="145" font-size="16.5" fill="#34205e" text-anchor="middle">Вычисляем хеши данных</text></g>
+<g><rect x="10" y="194" width="530" height="57" rx="7" fill="#e2d9fa" stroke="#9272cb" stroke-width="1.5"/><text x="275" y="221" font-size="21" font-weight="600" fill="#34205e" text-anchor="middle">Сверка хешей</text><text x="275" y="242" font-size="16.5" fill="#34205e" text-anchor="middle">Полученные = зарегистрированные?</text></g>
+<rect x="10" y="273" width="246" height="52" rx="7" fill="#e1f3e7" stroke="#6b9b7a"/><text x="133" y="293" font-size="18" font-weight="600" fill="#235637" text-anchor="middle">Совпадают</text><text x="133" y="313" font-size="15.5" fill="#235637" text-anchor="middle">Целостность подтверждена</text>
+<rect x="294" y="273" width="246" height="52" rx="7" fill="#fae8e5" stroke="#b8776d"/><text x="417" y="293" font-size="18" font-weight="600" fill="#873c33" text-anchor="middle">Не совпадают</text><text x="417" y="313" font-size="15.5" fill="#873c33" text-anchor="middle">Сверка не пройдена</text>
+</g></svg>
