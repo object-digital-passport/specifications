@@ -82,7 +82,7 @@ An immutable core sits at the centre of the current generation. Nine satellite c
 
 ## Current version and development
 
-<p align="center"><img src="assets/roadmap-flexible-en.svg" width="550" alt="v0.7 now, v0.8, possible intermediate versions, v1.0 — 2027 goal"></p>
+<p align="center"><img src="assets/roadmap-aligned-en.svg" width="550" alt="v0.7 now, v0.8, possible intermediate versions, v1.0 — 2027 goal"></p>
 
 v0.7 is deployed on Polygon mainnet. Additional intermediate versions may follow v0.8. A new generation introduces a new contract; historical records remain in their original registry. Documentation and application patches do not require a new core. The v1.0 goal is a long-term core without routine generation replacement.
 

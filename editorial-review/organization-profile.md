@@ -236,7 +236,7 @@ ODP is intended to complement existing catalogues and standards, not replace the
 
 ODP is developed in the open. Records are already registered on Polygon mainnet, where the protocol operates with real transactions and network fees.
 
-<p align="center"><img src="assets/roadmap-flexible-en.svg" width="550" alt="v0.7 now, v0.8, possible intermediate versions, v1.0 — 2027 goal"></p>
+<p align="center"><img src="assets/roadmap-aligned-en.svg" width="550" alt="v0.7 now, v0.8, possible intermediate versions, v1.0 — 2027 goal"></p>
 
 ### How releases work
 
