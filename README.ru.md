@@ -10,7 +10,7 @@
   <a href="https://github.com/object-digital-passport/specifications/blob/main/chain/generations.json"><img src="https://img.shields.io/badge/Network-Polygon%20Mainnet-8247e5?style=flat-square" alt="Network: Polygon Mainnet"></a>
 </p>
 
-<p align="center"><a href="README.md">🇬🇧 English</a> · <a href="README.ru.md">🇷🇺 Русский</a><br><a href="docs/add-language.md">＋ Хотите добавить язык?</a></p>
+<p align="center"><a href="README.md">🇬🇧 English</a> · <a href="README.ru.md">🇷🇺 Русский</a><br><a href="docs/add-language.ru.md">＋ Хотите добавить язык?</a></p>
 
 ## Зачем нужен этот репозиторий?
 

@@ -16,7 +16,7 @@
 <p align="center">
   <a href="https://github.com/object-digital-passport/specifications/blob/main/.github/profile/README.md">🇬🇧 English</a> &nbsp;·&nbsp;
   <a href="https://github.com/object-digital-passport/specifications/blob/main/.github/profile/README.ru.md">🇷🇺 Русский</a><br>
-  <a href="https://github.com/object-digital-passport/specifications/blob/main/docs/add-language.md"><strong>＋ Хотите добавить язык?</strong></a>
+  <a href="https://github.com/object-digital-passport/specifications/blob/main/docs/add-language.ru.md"><strong>＋ Хотите добавить язык?</strong></a>
 </p>
 
 ## Почему мы создаём ODP
