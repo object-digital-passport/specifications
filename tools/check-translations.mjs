@@ -65,21 +65,17 @@ const walk = (dir) =>
 
 const rel = (p) => relative(repoRoot, p).split(sep).join("/");
 
-const englishDocs = [
+const allDocs = [
   ...readdirSync(repoRoot)
-    .filter((n) => n.endsWith(".md") && n !== "README.ru.md")
+    .filter((n) => n.endsWith(".md"))
     .map((n) => join(repoRoot, n)),
   ...walk(join(repoRoot, "docs")).filter((p) => p.endsWith(".md")),
-]
-  .map(rel)
-  .filter((p) => !p.startsWith("docs/ru/"))
-  .sort();
+].map(rel).sort();
 
-const russianDocs = walk(join(repoRoot, "docs", "ru"))
-  .filter((p) => p.endsWith(".md"))
-  .map(rel)
-  .concat(existsSync(join(repoRoot, "README.ru.md")) ? ["README.ru.md"] : [])
-  .sort();
+// Public bilingual guides use paired filenames alongside one another.
+const isRussian = (p) => p.startsWith("docs/ru/") || /(?:-ru|\.ru)\.md$/.test(p);
+const englishDocs = allDocs.filter((p) => !isRussian(p));
+const russianDocs = allDocs.filter(isRussian);
 
 // A row's English cell may be a directory glob, e.g. `docs/adr/*`.
 const covers = (pattern, path) =>

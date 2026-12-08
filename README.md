@@ -1,195 +1,137 @@
-<p align="center">
-  <img src="docs/readme/odp_cover_en.png" alt="Object Digital Passport" width="720">
-</p>
+<p align="center"><img src="https://raw.githubusercontent.com/object-digital-passport/design-kit/a72e506b0c89c1cbc6474db59439c172b122c91d/brand/odp-mark-black.png" width="160" alt="ODP"></p>
 
-<h1 align="center">Object Digital Passport</h1>
+<h2 align="center">Object Digital Passport — Specification</h2>
 
-<p align="center"><b>A free, open digital passport for real things — art, limited editions, archives — that anyone can verify. Forever.</b></p>
+<p align="center">Open rules for creating, registering and checking digital object passports.</p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green.svg" alt="MIT License"></a>
-  <a href="SPEC.md"><img src="https://img.shields.io/badge/spec-v0.7%20alpha-orange.svg" alt="Spec v0.7 alpha"></a>
-  <a href="https://github.com/object-digital-passport/specifications/actions/workflows/ci.yml"><img src="https://github.com/object-digital-passport/specifications/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="https://object-digital-passport.github.io/"><img src="https://img.shields.io/badge/live-demo-2ea44f.svg" alt="Live demo"></a>
-  <a href="https://github.com/object-digital-passport/specifications/wiki"><img src="https://img.shields.io/badge/docs-wiki-blue.svg" alt="Wiki"></a>
-  <a href="https://github.com/object-digital-passport/specifications/discussions"><img src="https://img.shields.io/github/discussions/object-digital-passport/object-digital-passport?color=blueviolet" alt="Discussions"></a>
+  <a href="https://github.com/object-digital-passport/specifications/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-24292f?style=flat-square" alt="License: MIT"></a>
+  <a href="https://github.com/object-digital-passport/specifications/releases/tag/v0.7"><img src="https://img.shields.io/badge/Protocol-v0.7-0969da?style=flat-square" alt="Protocol: v0.7"></a>
+  <a href="https://github.com/object-digital-passport/specifications/blob/main/chain/generations.json"><img src="https://img.shields.io/badge/Network-Polygon%20Mainnet-8247e5?style=flat-square" alt="Network: Polygon Mainnet"></a>
 </p>
 
-<p align="center">
-  🇬🇧 English · 🇷🇺 <a href="README.ru.md">Русский</a> — want another language? <a href="https://github.com/object-digital-passport/specifications/discussions">Tell us in Discussions</a>
-</p>
+<p align="center"><a href="README.md">🇬🇧 English</a> · <a href="README.ru.md">🇷🇺 Русский</a><br><a href="docs/add-language.md">＋ Want to add a language?</a></p>
+
+## Why this repository exists
+
+A digital passport needs a common set of rules even when different applications create and read it. ODP makes it possible to document an object, register information about it and independently check supplied materials. This repository defines how that should work.
+
+We separate the standard from any particular service: developers can build their own applications, while artists, brands and museums can choose where to keep their materials.
+
+[ODP overview](https://github.com/object-digital-passport) · [Normative specification](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
+
+## Start with what you need
+
+<table width="100%">
+<thead>
+<tr><th width="32%" align="left">Task</th><th width="68%" align="left">Where to go</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Understand ODP without technical knowledge</strong></td><td><a href="docs/wiki/Home.md">Wiki — ODP for first-time readers</a></td></tr>
+<tr><td><strong>Read an existing passport</strong></td><td><a href="https://object-digital-passport.github.io/verify-07.html">Web verifier — no wallet</a></td></tr>
+<tr><td><strong>Issue a passport</strong></td><td><a href="docs/wiki/Issue-a-Passport.md">Step-by-step guide and precautions</a></td></tr>
+<tr><td><strong>Build an application</strong></td><td><a href="https://github.com/object-digital-passport/specifications/blob/main/SPEC.md">SPEC.md</a> · <a href="https://github.com/object-digital-passport/specifications/tree/main/schema/vectors">Reference examples for testing apps</a></td></tr>
+<tr><td><strong>Research or propose an improvement</strong></td><td><a href="https://github.com/object-digital-passport/research">Research</a> · <a href="https://github.com/object-digital-passport/playground">Playground</a> · <a href="https://github.com/object-digital-passport/specifications/discussions">Discussions</a></td></tr>
+</tbody>
+</table>
 
 ---
 
-## What is this?
+## From an object to a verifiable record
 
-**Object Digital Passport (ODP)** gives a physical or digital object a passport that proves three things:
+An artist, brand, professional or museum describes an object. At registration the registry assigns a passport ID and stores a short card, issuer information, date and digital fingerprints (hashes) of the data.
 
-1. **When** it was registered — a blockchain timestamp nobody can backdate;
-2. **Who** registered it — a public profile ID you can cross-check on the issuer's own website;
-3. **That its description hasn't changed since** — cryptographic fingerprints of every photo, measurement, and distinguishing feature.
+<p align="center"><img src="docs/assets/hash-verification-en.svg" width="550" alt="Polygon stores reference hashes. The application calculates hashes of data from online storage or .odpass and compares them with the corresponding registered hashes. A match confirms the checked data's integrity; a mismatch fails the check."></p>
 
-No company in the middle. No subscription. Verifying is **always free** and will still work in 50, 100, or 250 years — because the registry lives on a public blockchain (Polygon), not on anyone's server. **What that promise is:** a registry, once deployed, keeps answering for as long as the chain does. **What it is not:** a promise that one address serves every generation — each `v0.x` line is a separate registry and passports do not migrate between them, so a passport verifies forever against *its own* line (SPEC.md §7). Registering costs only the network fee (~$0.01–0.03). The protocol itself charges **nothing, ever**. MIT-licensed, end to end.
+**The central principle of ODP:** it does not matter whether materials come from a website or an `.odpass` archive. The application recalculates hashes of the description and available committed files and compares them with the corresponding hashes on the blockchain. A match confirms integrity of the checked data; a mismatch fails the check. Missing materials remain unchecked.
 
-**The goal: make faking an object's history as hard as possible — for pennies.**
+<table width="100%">
+<thead>
+<tr><th width="32%" align="left">Where data reside</th><th width="68%" align="left">What this provides</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Public registry</strong></td><td>Card, status, hashes and registration information are readable without an archive.</td></tr>
+<tr><td><strong>.odpass archive</strong></td><td>Full description, original files and receipt for independent storage and handover.</td></tr>
+<tr><td><strong>Independent hosting</strong></td><td>Optional publication of materials. Locations can change without changing registered hashes.</td></tr>
+</tbody>
+</table>
 
-> 🟢 **v0.7 is live on Polygon mainnet since 25 September 2026** — [release note](docs/releases/v0.7.md), [addresses](docs/GUIDE.md#current-release), source code of all ten contracts [verified on Polygonscan](https://polygonscan.com/address/0x3281492981DCD492cc2F7c17398134e1D3B5CA1F#code). The check page and the demo below still read the previous registry (v0.6) until they are moved.
+Hosting is a retrieval route, not a source of trust. A conforming client checks retrieved materials against the registry and does not present mismatching data as verified. Offline checks establish internal consistency, not registration or current status.
 
-> ⚠️ **Alpha status:** the contract may still change between 0.x versions, which can affect early passports and accounts. For long-term use, wait for the stable release — target: **January 2027**.
-
----
-
-> ## 🙋 We're looking for people — yes, you
->
-> Here's the honest part. I'm **Andrei Chernikov** — a contemporary artist, entrepreneur, and family-history archivist. I build this project **completely alone and without a programming background: it's all vibecoding**, AI-assisted coding steered by product vision rather than an engineering degree.
->
-> That's exactly why the project needs **real people**: developers to review and harden what exists, testers to break it, designers, translators, artists and collectors to try it on real objects — and skeptics to tell us where we're wrong.
->
-> You don't need to be a blockchain expert. If this page made you curious, there is a task for you: start in [**Discussions → "We need your help!"**](https://github.com/object-digital-passport/specifications/discussions), or just open an issue.
->
-> **Object Digital Passport is for people and by people.** With a real community around it, we can make the world just a little bit harder to counterfeit.
+[Verification explained](docs/wiki/How-Verification-Works.md) · [Storage and publication](docs/wiki/Storage-and-Hosting.md)
 
 ---
 
-## Try it in 2 minutes
+**Longevity.** The registry is an immutable contract on Polygon, not an ODP-operated service. Records require no renewal and do not disappear when an app or website closes. Independent clients can use their own or third-party nodes; material hosts are replaceable. [Longevity model and its boundaries](docs/wiki/Storage-and-Hosting.md#why-a-passport-does-not-depend-on-one-service).
 
-- **Verify an object** — open the [**Verify page**](https://object-digital-passport.github.io/verify.html), enter a Passport ID or drop an `.odpass` file. No wallet, no cost.
-- **Create your first passport** — the [**Quick Start**](https://github.com/object-digital-passport/specifications/wiki/Quick-Start) walks you through it (a throwaway wallet and a few cents of POL is all it takes).
-- **Just look around** — the [**live demo**](https://object-digital-passport.github.io/) runs the full UI in your browser.
+## Architecture
 
-> The check page, the Quick Start and the demo still work on the previous registry (v0.6) and the older ones. Moving them to v0.7 is the next step.
+An immutable core sits at the centre of the current generation. Nine satellite contracts add features without the ability to rewrite the original card.
 
----
+<p align="center"><img src="docs/assets/architecture-en.svg" width="550" alt="Applications access the core and nine satellites; satellites read the core."></p>
 
-## How it works — in plain words
+- **Independence:** no administrator, owner, proxy or global pause in the core.
+- **Extensibility:** editions, statements, concerns, relations, hosting and other functions remain separate.
+- **Affordability:** no ODP fee; the network charges for processing and recording writes, while reads require no transaction.
+- **Interoperability:** ODP complements existing catalogues and standards rather than requiring their replacement.
+- **Verifiability:** checks are separate; object authenticity and issuer identity require independent evidence.
 
-When you register, you get a **public profile ID** (like `C-482-930-174-005`). You publish it, together with your wallet address, on your own website or social profile — that's how people know the ID is really you. This is not a suggestion; the whole trust model depends on it, so v0.7 requires it of every issuer.
-
-When you passport an object, you describe it the way museums and police describe objects for identification (the [Object ID](https://icom.museum/en/resources/standards-guidelines/objectid/) principle): photos, dimensions, materials, and the **distinguishing features** a forger can't easily copy — that repaired tear, that chalk mark on the stretcher. In v0.7:
-
-- a small readable **card** (title, author, short description) lives directly on-chain and never changes — the object is legible even without its file;
-- all identification facts live in one **`anchors[]`** block, fingerprinted on-chain — and a passport *won't register at all* without the hard minimum (photo + dimensions + materials + distinguishing features);
-- the passport is a **registration fact, not a diary**: the registry records who registered what, and when. Corrections, expert opinions and concerns are separate signed statements next to it — added, never rewritten;
-- a mistake can be **withdrawn only for a short time** — 72 hours for individuals, 24 for brands, experts and museums — and the issuer closes that window for good before a label goes to print;
-- you can publish a **lighter copy of the main photo** (no location data) so anyone can see it and check it against the registry, while the full-size original stays in your file;
-- a brand can cover a **whole production run** with one registration, each item carrying its own key under a scratch layer.
-
-The full description travels in a portable **`.odpass`** file that you keep and share; the blockchain stores its fingerprints. Change one comma — the fingerprint stops matching, and every verifier sees it.
-
-ODP shows **separate results**, never a single stamp of "genuine": files intact, registered in the registry, who the issuer is (compare their profile ID with what they publish themselves), whether it was withdrawn, statements from experts. A real label can be moved onto a fake object, so ODP always asks you to compare the object with its photo and description. ODP is a tool in human hands, not a magic wand: it makes forgery expensive and detectable, and it gives experts, buyers, and institutions the same tamper-proof facts to reason from.
-
-### What a check actually does
-
-```mermaid
-flowchart LR
-    ID["Passport ID<br/>(QR or typed)"] --> CHAIN["Read the registry<br/>card · hashes · status"]
-    CHAIN -->|not found| NOT(["Not an ODP passport"])
-    CHAIN --> FILES["Open the .odpass file<br/>or fetch the files"]
-    FILES -->|unavailable| LIM(["Registration is shown<br/>files are not checked"])
-    FILES --> HASH["Recompute SHA-256<br/>document · anchors · photos"]
-    HASH --> RES(["Separate results<br/>files intact · registered · issuer<br/>withdrawn? · statements"])
-```
-
-Every step is read-only and free: no wallet, no account, no permission from us. Full algorithm: [`SPEC.md` §11](SPEC.md); what apps must show: [§22.16](SPEC.md).
+[Core architecture and rules](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#8-immutable-on-chain-record) · [Satellite contracts](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#13-sdk-and-satellite-requirements)
 
 ---
 
-## Under the hood
+## Current version and development
 
-The registry has nobody in charge: no administrator, no off switch, no owner. The core only records registrations. Everything optional lives in nine **satellites** — separate contracts that read the core and can never write to it.
+<p align="center"><img src="docs/assets/roadmap-aligned-en.svg" width="550" alt="v0.7 now, v0.8, possible intermediate versions, v1.0 — 2027 goal"></p>
 
-```mermaid
-flowchart TB
-    subgraph core["Core — the passports themselves"]
-        REG["ObjectDigitalPassport<br/><i>card · hashes · withdrawal window</i>"]
-    end
-    subgraph sat["Satellites — read the core, cannot change it"]
-        ED["ODPEditionUnits<br/><i>production runs, activation</i>"]
-        PROOF["ODPPassportProofRegistry<br/><i>expert and museum statements</i>"]
-        JOUR["ODPStatementJournal<br/><i>corrections, declarations</i>"]
-        CON["ODPPassportConcerns<br/><i>concerns raised by institutions</i>"]
-        AUTH["ODPAuthorAttestation<br/><i>author key signature</i>"]
-        REL["ODPRegistryRelations<br/><i>affiliation</i>"]
-        HOST["ODPHosting<br/><i>where the files live</i>"]
-        DIR["ODPProfileDirectory<br/><i>declared domain</i>"]
-        DOC["ODPWalletDocumentAnchor<br/><i>file hash anchoring</i>"]
-    end
-    ISSUER(["Creator · Brand · Institution"]) -->|register, issue| REG
-    ISSUER -->|statements| sat
-    sat -.->|read| REG
-    VERIFIER(["Anyone verifying"]) -->|read-only| REG
-    VERIFIER -->|read-only| sat
-```
+v0.7 is deployed on Polygon mainnet. Additional intermediate versions may follow v0.8. A new generation introduces a new contract; historical records remain in their original registry. Documentation and application patches do not require a new core. The v1.0 goal is a long-term core without routine generation replacement.
 
-Registry on Polygon mainnet: [`0x3281492981DCD492cc2F7c17398134e1D3B5CA1F`](https://polygonscan.com/address/0x3281492981DCD492cc2F7c17398134e1D3B5CA1F). All ten addresses: [`docs/GUIDE.md` → Current Release](docs/GUIDE.md#current-release).
+> [!NOTE]
+> The project is in active development. Plans, features of future versions and priorities may change in response to feedback.
+
+[Release history](https://github.com/object-digital-passport/specifications/releases) · [Roadmap](https://github.com/object-digital-passport/specifications/issues/181) · [v1.0 readiness](https://github.com/object-digital-passport/specifications/issues/202) · [How versions work](docs/wiki/Versions-and-Releases.md)
 
 ---
 
-## Run it locally
+## For developers
 
-The contracts and the reference tools:
+[AI agent source map](docs/wiki/Agent-Guide.md) · [llms.txt](llms.txt) · [First local test](docs/wiki/Developer-Quick-Start.md)
+
+1. Read the English [SPEC.md](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md), which defines the normative rules.
+2. Select the generation using the [deployment manifest](https://github.com/object-digital-passport/specifications/blob/main/chain/generations.json), not a version number alone.
+3. Run the [reference example checks](https://github.com/object-digital-passport/specifications/tree/main/schema/vectors). These are ready-made data sets with known correct results, such as an object description and its expected hash. They help ensure different apps process the same data according to the same rules. One passing test does not establish full conformance.
 
 ```bash
-cd chain && npm ci && npx hardhat clean && npm run check
+cd chain
+npm ci
+npx hardhat clean
+npm run check
 ```
 
-This compiles with Solidity 0.8.20, enforces the contract size limit, checks the conformance vectors and runs the local tests. The reference website is a separate repository: [object-digital-passport.github.io](https://github.com/object-digital-passport/object-digital-passport.github.io).
+<table width="100%">
+<thead>
+<tr><th width="32%" align="left">Resource</th><th width="68%" align="left">Purpose</th></tr>
+</thead>
+<tbody>
+<tr><td><strong><a href="https://github.com/object-digital-passport/specifications/tree/main/chain">chain/</a></strong></td><td>Contracts, interfaces, tests and utilities</td></tr>
+<tr><td><strong><a href="https://github.com/object-digital-passport/specifications/tree/main/schema">schema/</a></strong></td><td>Data schemas and reference examples</td></tr>
+<tr><td><strong><a href="https://github.com/object-digital-passport/specifications/blob/main/review/v07-abi8-release/README.md">Deployment build evidence</a></strong></td><td>Approved compiler input for reproducing deployed bytecode; sourceCommit identifies the base revision and is not a substitute for the input.</td></tr>
+<tr><td><strong><a href="https://github.com/object-digital-passport/specifications/blob/main/docs/SECURITY.md">Security model</a></strong></td><td>Trust boundaries and threats</td></tr>
+<tr><td><strong><a href="https://github.com/object-digital-passport/specifications/blob/main/docs/README.md">Documentation</a></strong></td><td>Technical material and historical versions</td></tr>
+</tbody>
+</table>
 
 ---
 
-## Who is it for?
+## Contribute
 
-| Prefix | Account type | Who |
-|---|---|---|
-| **C** | Creator | Individual artists, photographers, makers — one-of-a-kind objects |
-| **B** | Brand | Studios and brands releasing products — the only type that can issue a whole production run |
-| **P** | Proof institution | Galleries, auction houses, expert bodies that publish statements about objects |
-| **M** | Museum | Museums and large collections, incl. works by deceased artists |
+> [!IMPORTANT]
+> We welcome any help at all. Whether you are a developer, researcher, artist, designer, part of an organization, or someone discovering ODP for the first time, your perspective matters. Even if you simply read the documentation and found something confusing, your feedback is valuable.
+>
+> Independent engineering review, security auditing and alternative implementations are also important. The initial implementation was AI-assisted.
 
-The type is self-declared, not accredited — anyone can pick any of them. So look for who stands behind a profile ID on the issuer's own channels: a "museum" account passporting a living artist's new work is your first red flag 🚩
+Not sure how you can help? Open [Issues](https://github.com/object-digital-passport/specifications/issues) or [Discussions](https://github.com/object-digital-passport/specifications/discussions) and simply write: “I want to help, but I don't know how.” We can find a suitable task together. Organization membership is not required.
 
----
+<p align="center"><a href="https://github.com/object-digital-passport/specifications/issues">Open tasks</a> · <a href="https://github.com/object-digital-passport/specifications/discussions">Discussions</a> · <a href="https://github.com/object-digital-passport/specifications/blob/main/docs/CONTRIBUTING.md">Contribution guide</a> · <a href="https://github.com/object-digital-passport/specifications/security/advisories/new">Report a vulnerability privately</a></p>
 
-## FAQ
-
-**Why should I bother?**
-To protect your works from counterfeits — and to build an "indestructible" catalogue of what you've made, with proof of when.
-
-**Do I need to understand crypto?**
-Only the basics: install your own wallet (ODP apps never create or hold one for you), keep its recovery phrase safe — nobody, including us, can restore it — and top it up with a little POL for network fees. Use a dedicated wallet for ODP, not the one with your savings. Checking a passport needs no wallet at all.
-
-**What if the project's website disappears?**
-Your passports survive. The registry is on a public blockchain and the code is MIT — anyone can host a verifier. That independence is the whole point.
-
-**Can I edit a passport later?**
-The card — never. That's what makes it trustworthy. A mistake can be withdrawn within 72 hours (individuals) or 24 hours (organizations), unless the issuer already marked the passport for print. After that, a correction is a new passport or a signed statement next to the old one. Nothing is rewritten.
-
-**What does it cost?**
-A small network fee in POL for each registration or passport, set by the Polygon network, not by us. Verification is free. The standard itself takes no commission — by design, forever.
-
-**Where's the technical meat?**
-Start at the [**Wiki**](https://github.com/object-digital-passport/specifications/wiki) for friendly explanations, then go normative: [`SPEC.md`](SPEC.md).
-
----
-
-## 📚 Learn more
-
-| Where | What |
-|---|---|
-| [**Wiki**](https://github.com/object-digital-passport/specifications/wiki) | Friendly guides: Quick Start, how verification works, NFC seals, Object ID, FAQ — 🇬🇧/🇷🇺 |
-| [`SPEC.md`](SPEC.md) | The full protocol specification (normative, English) |
-| [`docs/GUIDE.md`](docs/GUIDE.md) | The detailed long-form guide |
-| [`docs/releases/v0.7.md`](docs/releases/v0.7.md) | What's new in v0.7 — the release note |
-| [`CHANGELOG.md`](CHANGELOG.md) | Notable changes across protocol lines |
-| [`docs/SECURITY.md`](docs/SECURITY.md) | Threat model and security recommendations |
-| [`docs/CONTRIBUTING.md`](docs/CONTRIBUTING.md) | How to contribute |
-| [Live demo →](https://object-digital-passport.github.io/) | Try everything online (still on the v0.6 registry) |
-
-**Repository layout:** [`SPEC.md`](SPEC.md) — the standard · [`chain/`](chain/) — contracts & tests · [`schema/`](schema/) — JSON Schema & vectors · [`docs/`](docs/) — documentation · [`review/`](review/) — audit evidence and the approved release bundle. The reference website is a separate repository: [object-digital-passport.github.io](https://github.com/object-digital-passport/object-digital-passport.github.io).
-
----
-
-<p align="center">
-  <b>💬 <a href="https://github.com/object-digital-passport/specifications/discussions">Join the Discussion</a></b> — head to <b>"We need your help!"</b> and we'll find the task where you can contribute most.<br><br>
-  Thanks for reading this far. If you want to help — or know someone who might — <b>we're waiting for you!</b>
-</p>
+<p align="center">Standard and contracts: <a href="https://github.com/object-digital-passport/specifications/blob/main/LICENSE">MIT</a>. English SPEC.md is normative; translations are informative.</p>
