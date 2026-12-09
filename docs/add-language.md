@@ -29,43 +29,11 @@ Leave the rest of the prompt unchanged. You can also paste the full English page
 
 **Prefer not to choose?** Leave `PAGE = AUTO` — the AI finds the next available page.
 
-**Want to translate everything?** Set `MODE = ALL` and `PAGE = AUTO`. The AI handles the remaining in-scope documents in batches.
+**Want to translate everything?** Set `MODE = ALL` and `PAGE = AUTO`. The AI handles the remaining Specifications documentation in batches; other repositories and the website interface are separate.
 
-<details>
-<summary><strong>All Wiki pages and main documents (26)</strong></summary>
+[See all pages and documents](#all-pages-and-documents)
 
-| Page (English original) | Value after PAGE = |
-| --- | --- |
-| [Project README](../README.md) | `README.md` |
-| [Organization profile](../.github/profile/README.md) | `.github/profile/README.md` |
-| [Translator guide](add-language.md) | `docs/add-language.md` |
-| [Specification](../SPEC.md) | `SPEC.md` |
-| [Welcome to ODP](wiki/Home.md) | `docs/wiki/Home.md` |
-| [Quick Start](wiki/Quick-Start.md) | `docs/wiki/Quick-Start.md` |
-| [Prepare and issue a passport](wiki/Issue-a-Passport.md) | `docs/wiki/Issue-a-Passport.md` |
-| [How Verification Works](wiki/How-Verification-Works.md) | `docs/wiki/How-Verification-Works.md` |
-| [Storage and Hosting](wiki/Storage-and-Hosting.md) | `docs/wiki/Storage-and-Hosting.md` |
-| [Physical protection and NFC](wiki/NFC-Seals.md) | `docs/wiki/NFC-Seals.md` |
-| [Profiles and Object ID](wiki/Object-ID-Profile.md) | `docs/wiki/Object-ID-Profile.md` |
-| [Editions and activation](wiki/Editions.md) | `docs/wiki/Editions.md` |
-| [Statements and concerns](wiki/Statements-and-Concerns.md) | `docs/wiki/Statements-and-Concerns.md` |
-| [Versions and Releases](wiki/Versions-and-Releases.md) | `docs/wiki/Versions-and-Releases.md` |
-| [FAQ](wiki/FAQ.md) | `docs/wiki/FAQ.md` |
-| [Developer quick start](wiki/Developer-Quick-Start.md) | `docs/wiki/Developer-Quick-Start.md` |
-| [AI agent source map](wiki/Agent-Guide.md) | `docs/wiki/Agent-Guide.md` |
-| [I am an artist: why use ODP?](wiki/For-Artists.md) | `docs/wiki/For-Artists.md` |
-| [I am a buyer: how do I check an object?](wiki/For-Buyers.md) | `docs/wiki/For-Buyers.md` |
-| [I make products or editions](wiki/For-Brands.md) | `docs/wiki/For-Brands.md` |
-| [I work with collections or expertise](wiki/For-Museums.md) | `docs/wiki/For-Museums.md` |
-| [Plain-language glossary](wiki/Glossary.md) | `docs/wiki/Glossary.md` |
-| [ODP Roadmap](wiki/Roadmap.md) | `docs/wiki/Roadmap.md` |
-| [v0.8 — next generation](wiki/V0.8.md) | `docs/wiki/V0.8.md` |
-| [v1.0 — stable standard goals](wiki/V1.0-Goals.md) | `docs/wiki/V1.0-Goals.md` |
-| [Future research](wiki/Future-Research.md) | `docs/wiki/Future-Research.md` |
 
-For other documents and Issues, use the English source URL from the [translation scope](../.github/ISSUE_TEMPLATE/translation-language.md). The AI checks whether it is in scope.
-
-</details>
 
 You can also translate manually. The AI checks existing translations and open PRs to avoid duplication. A short page may take 15–30 minutes including review.
 
@@ -75,11 +43,121 @@ Compare it with the English original. Make sure the meaning, warnings and techni
 
 ## 3. Commit and open a pull request
 
-If your AI assistant can work with GitHub, ask it to prepare the files and commit them to your fork or contributor branch. Otherwise, [fork the repository](https://github.com/object-digital-passport/specifications/fork), add the translated files to your fork, commit them and [open a pull request](https://github.com/object-digital-passport/specifications/compare) targeting `main` in the original repository. Use the [translation PR template](../.github/PULL_REQUEST_TEMPLATE/translation.md).
+If your AI assistant can work with GitHub, ask it to prepare the files and commit them to your fork or contributor branch. Otherwise, [fork the repository](https://github.com/object-digital-passport/specifications/fork), add the translated files to your fork, commit them and [open a pull request](https://github.com/object-digital-passport/specifications/compare) targeting `main` in the original repository. On the comparison page choose **compare across forks**, then your fork and branch. Click **Create pull request**. If the template is not prefilled, copy the [translation PR template](../.github/PULL_REQUEST_TEMPLATE/translation.md) into the description.
 
-In the PR, state the language, source page(s) and review status. A maintainer checks and merges the translation after human review. No separate issue is needed before submitting a PR.
+In the PR, state the language, source page(s) and review status; use English for the title and coordination notes (AI can help). A maintainer checks and merges the translation after human review. No separate issue is needed before submitting a PR.
 
 **No Git experience?** Send the actual translated text or file in [the translation task](https://github.com/object-digital-passport/specifications/issues/116), with the language, source link and review status. We can help prepare the PR. No need to announce that you intend to translate.
+
+## All pages and documents
+
+Open a group. Copy the path or URL into `PAGE`. In `ALL` mode you do not need to choose individual pages. Links open English sources.
+
+<details>
+<summary><strong>Project and first steps (5)</strong></summary>
+
+| English original | Value after `PAGE =` |
+| --- | --- |
+| [Project README](../README.md) | `README.md` |
+| [Organization profile](../.github/profile/README.md) | `.github/profile/README.md` |
+| [Translator guide](add-language.md) | `docs/add-language.md` |
+| [Welcome to ODP](wiki/Home.md) | `docs/wiki/Home.md` |
+| [Quick Start](wiki/Quick-Start.md) | `docs/wiki/Quick-Start.md` |
+
+</details>
+
+<details>
+<summary><strong>Using a passport (5)</strong></summary>
+
+| English original | Value after `PAGE =` |
+| --- | --- |
+| [Prepare and issue a passport](wiki/Issue-a-Passport.md) | `docs/wiki/Issue-a-Passport.md` |
+| [How Verification Works](wiki/How-Verification-Works.md) | `docs/wiki/How-Verification-Works.md` |
+| [Storage and Hosting](wiki/Storage-and-Hosting.md) | `docs/wiki/Storage-and-Hosting.md` |
+| [Physical protection and NFC](wiki/NFC-Seals.md) | `docs/wiki/NFC-Seals.md` |
+| [FAQ](wiki/FAQ.md) | `docs/wiki/FAQ.md` |
+
+</details>
+
+<details>
+<summary><strong>Object descriptions and terminology (5)</strong></summary>
+
+| English original | Value after `PAGE =` |
+| --- | --- |
+| [Profiles and Object ID](wiki/Object-ID-Profile.md) | `docs/wiki/Object-ID-Profile.md` |
+| [Editions and activation](wiki/Editions.md) | `docs/wiki/Editions.md` |
+| [Statements and concerns](wiki/Statements-and-Concerns.md) | `docs/wiki/Statements-and-Concerns.md` |
+| [Plain-language glossary](wiki/Glossary.md) | `docs/wiki/Glossary.md` |
+| [Versions and Releases](wiki/Versions-and-Releases.md) | `docs/wiki/Versions-and-Releases.md` |
+
+</details>
+
+<details>
+<summary><strong>Who uses ODP (4)</strong></summary>
+
+| English original | Value after `PAGE =` |
+| --- | --- |
+| [I am an artist: why use ODP?](wiki/For-Artists.md) | `docs/wiki/For-Artists.md` |
+| [I am a buyer: how do I check an object?](wiki/For-Buyers.md) | `docs/wiki/For-Buyers.md` |
+| [I make products or editions](wiki/For-Brands.md) | `docs/wiki/For-Brands.md` |
+| [I work with collections or expertise](wiki/For-Museums.md) | `docs/wiki/For-Museums.md` |
+
+</details>
+
+<details>
+<summary><strong>Roadmap and future research (4)</strong></summary>
+
+| English original | Value after `PAGE =` |
+| --- | --- |
+| [ODP Roadmap](wiki/Roadmap.md) | `docs/wiki/Roadmap.md` |
+| [v0.8 — next generation](wiki/V0.8.md) | `docs/wiki/V0.8.md` |
+| [v1.0 — stable standard goals](wiki/V1.0-Goals.md) | `docs/wiki/V1.0-Goals.md` |
+| [Future research](wiki/Future-Research.md) | `docs/wiki/Future-Research.md` |
+
+</details>
+
+<details>
+<summary><strong>Technical documentation (5)</strong></summary>
+
+| English original | Value after `PAGE =` |
+| --- | --- |
+| [Developer quick start](wiki/Developer-Quick-Start.md) | `docs/wiki/Developer-Quick-Start.md` |
+| [AI agent source map](wiki/Agent-Guide.md) | `docs/wiki/Agent-Guide.md` |
+| [Contribution guide](CONTRIBUTING.md) | `docs/CONTRIBUTING.md` |
+| [Code of conduct](CODE_OF_CONDUCT.md) | `docs/CODE_OF_CONDUCT.md` |
+| [Security policy](SECURITY.md) | `docs/SECURITY.md` |
+
+</details>
+
+<details>
+<summary><strong>Reference documents (3)</strong></summary>
+
+| English original | Value after `PAGE =` |
+| --- | --- |
+| [Technical glossary](GLOSSARY.md) | `docs/GLOSSARY.md` |
+| [Documentation index](README.md) | `docs/README.md` |
+| [Specification (advanced)](../SPEC.md) | `SPEC.md` |
+
+</details>
+
+<details>
+<summary><strong>Planning and research Issues (4)</strong></summary>
+
+| English original | Value after `PAGE =` |
+| --- | --- |
+| [Product roadmap](https://github.com/object-digital-passport/specifications/issues/181) | `https://github.com/object-digital-passport/specifications/issues/181` |
+| [v1.0 release checklist](https://github.com/object-digital-passport/specifications/issues/202) | `https://github.com/object-digital-passport/specifications/issues/202` |
+| [NFC hardware research](https://github.com/object-digital-passport/specifications/issues/119) | `https://github.com/object-digital-passport/specifications/issues/119` |
+| [NFC security and release gates](https://github.com/object-digital-passport/specifications/issues/206) | `https://github.com/object-digital-passport/specifications/issues/206` |
+
+</details>
+
+<details>
+<summary><strong>Other repositories and website interface (separate scope)</strong></summary>
+
+Other repositories use separate PRs after scope coordination. The [public translation scope](../.github/ISSUE_TEMPLATE/translation-language.md) lists them. [Website interface translation](https://github.com/object-digital-passport/object-digital-passport.github.io/issues/8) is separate. By default ALL covers only the Specifications documentation scope.
+
+</details>
 
 <details>
 <summary><strong>Technical instructions for agents and maintainers</strong></summary>

@@ -29,43 +29,11 @@ PAGE = docs/wiki/FAQ.md
 
 **Не хотите выбирать?** Оставьте `PAGE = AUTO` — ИИ сам найдёт следующую свободную страницу.
 
-**Хотите перевести всё?** Укажите `MODE = ALL` и `PAGE = AUTO`. ИИ обработает весь оставшийся объём по частям.
+**Хотите перевести всё?** Укажите `MODE = ALL` и `PAGE = AUTO`. ИИ обработает оставшуюся документацию Specifications по частям; другие репозитории и интерфейс сайта — отдельно.
 
-<details>
-<summary><strong>Все страницы Wiki и основные документы (26)</strong></summary>
+[Посмотреть все страницы и документы](#все-страницы-и-документы)
 
-| Страница (английский оригинал) | Значение после PAGE = |
-| --- | --- |
-| [Главная страница проекта](../README.md) | `README.md` |
-| [Профиль организации](../.github/profile/README.md) | `.github/profile/README.md` |
-| [Инструкция переводчика](add-language.md) | `docs/add-language.md` |
-| [Спецификация](../SPEC.md) | `SPEC.md` |
-| [Добро пожаловать в ODP](wiki/Home.md) | `docs/wiki/Home.md` |
-| [Быстрый старт](wiki/Quick-Start.md) | `docs/wiki/Quick-Start.md` |
-| [Подготовить и выпустить паспорт](wiki/Issue-a-Passport.md) | `docs/wiki/Issue-a-Passport.md` |
-| [Как работает проверка](wiki/How-Verification-Works.md) | `docs/wiki/How-Verification-Works.md` |
-| [Хранение и публикация](wiki/Storage-and-Hosting.md) | `docs/wiki/Storage-and-Hosting.md` |
-| [Физическая защита и NFC](wiki/NFC-Seals.md) | `docs/wiki/NFC-Seals.md` |
-| [Профили и описание объекта](wiki/Object-ID-Profile.md) | `docs/wiki/Object-ID-Profile.md` |
-| [Тиражи и активация](wiki/Editions.md) | `docs/wiki/Editions.md` |
-| [Заключения и возражения](wiki/Statements-and-Concerns.md) | `docs/wiki/Statements-and-Concerns.md` |
-| [Версии и релизы](wiki/Versions-and-Releases.md) | `docs/wiki/Versions-and-Releases.md` |
-| [Вопросы и ответы](wiki/FAQ.md) | `docs/wiki/FAQ.md` |
-| [Первый тест разработчика](wiki/Developer-Quick-Start.md) | `docs/wiki/Developer-Quick-Start.md` |
-| [Карта источников для AI-агентов](wiki/Agent-Guide.md) | `docs/wiki/Agent-Guide.md` |
-| [Я художник: зачем мне ODP?](wiki/For-Artists.md) | `docs/wiki/For-Artists.md` |
-| [Я покупатель: как проверить вещь?](wiki/For-Buyers.md) | `docs/wiki/For-Buyers.md` |
-| [Я выпускаю товары или тиражи](wiki/For-Brands.md) | `docs/wiki/For-Brands.md` |
-| [Я работаю с коллекцией или экспертизой](wiki/For-Museums.md) | `docs/wiki/For-Museums.md` |
-| [Словарь простыми словами](wiki/Glossary.md) | `docs/wiki/Glossary.md` |
-| [Дорожная карта ODP](wiki/Roadmap.md) | `docs/wiki/Roadmap.md` |
-| [v0.8 — следующее поколение](wiki/V0.8.md) | `docs/wiki/V0.8.md` |
-| [v1.0 — цели стабильного стандарта](wiki/V1.0-Goals.md) | `docs/wiki/V1.0-Goals.md` |
-| [Будущие исследования](wiki/Future-Research.md) | `docs/wiki/Future-Research.md` |
 
-Для других документов и задач используйте ссылку на английский оригинал из [плана переводов](../.github/ISSUE_TEMPLATE/translation-language.md). ИИ проверит, входит ли документ в объём переводов.
-
-</details>
 
 Можно переводить вручную. ИИ проверяет существующие переводы и открытые PR, чтобы не повторять работу. Ориентир для короткой страницы — 15–30 минут с проверкой.
 
@@ -75,11 +43,121 @@ PAGE = docs/wiki/FAQ.md
 
 ## 3. Сделайте коммит и откройте Pull Request
 
-Если ваш ИИ-ассистент работает с GitHub, попросите его подготовить файлы и сделать коммит в вашем форке или рабочей ветке. Иначе [создайте форк репозитория](https://github.com/object-digital-passport/specifications/fork), добавьте в него файлы перевода, сделайте коммит и [откройте Pull Request](https://github.com/object-digital-passport/specifications/compare) в ветку `main` исходного репозитория. Используйте [шаблон PR для перевода](../.github/PULL_REQUEST_TEMPLATE/translation.md).
+Если ваш ИИ-ассистент работает с GitHub, попросите его подготовить файлы и сделать коммит в вашем форке или рабочей ветке. Иначе [создайте форк репозитория](https://github.com/object-digital-passport/specifications/fork), добавьте в него файлы перевода, сделайте коммит и [откройте Pull Request](https://github.com/object-digital-passport/specifications/compare) в ветку `main` исходного репозитория. На странице сравнения выберите **compare across forks**, затем свой форк и ветку. Нажмите **Create pull request**. Если шаблон не появился автоматически, скопируйте [шаблон PR для перевода](../.github/PULL_REQUEST_TEMPLATE/translation.md) в описание.
 
-В PR укажите язык, страницы оригинала и статус проверки. Сопровождающий проверит и примет перевод после проверки человеком. Создавать отдельную задачу перед отправкой PR не нужно.
+В PR укажите язык, страницы оригинала и статус проверки; заголовок и служебное описание — по-английски (ИИ может помочь). Сопровождающий проверит и примет перевод после проверки человеком. Создавать отдельную задачу перед отправкой PR не нужно.
 
 **Не умеете работать с Git?** Отправьте сам перевод текстом или файлом в [задачу переводчиков](https://github.com/object-digital-passport/specifications/issues/116), указав язык, ссылку на оригинал и статус проверки. Мы поможем оформить PR. Заранее сообщать о намерении переводить не нужно.
+
+## Все страницы и документы
+
+Откройте нужную группу. Скопируйте путь или ссылку в `PAGE`. Для `ALL` ничего выбирать не нужно. Ссылки ведут к английским оригиналам.
+
+<details>
+<summary><strong>Проект и первые шаги (5)</strong></summary>
+
+| Английский оригинал | Значение после `PAGE =` |
+| --- | --- |
+| [Главная страница проекта](../README.md) | `README.md` |
+| [Профиль организации](../.github/profile/README.md) | `.github/profile/README.md` |
+| [Инструкция переводчика](add-language.md) | `docs/add-language.md` |
+| [Добро пожаловать в ODP](wiki/Home.md) | `docs/wiki/Home.md` |
+| [Быстрый старт](wiki/Quick-Start.md) | `docs/wiki/Quick-Start.md` |
+
+</details>
+
+<details>
+<summary><strong>Работа с паспортом (5)</strong></summary>
+
+| Английский оригинал | Значение после `PAGE =` |
+| --- | --- |
+| [Подготовить и выпустить паспорт](wiki/Issue-a-Passport.md) | `docs/wiki/Issue-a-Passport.md` |
+| [Как работает проверка](wiki/How-Verification-Works.md) | `docs/wiki/How-Verification-Works.md` |
+| [Хранение и публикация](wiki/Storage-and-Hosting.md) | `docs/wiki/Storage-and-Hosting.md` |
+| [Физическая защита и NFC](wiki/NFC-Seals.md) | `docs/wiki/NFC-Seals.md` |
+| [Вопросы и ответы](wiki/FAQ.md) | `docs/wiki/FAQ.md` |
+
+</details>
+
+<details>
+<summary><strong>Описание объекта и термины (5)</strong></summary>
+
+| Английский оригинал | Значение после `PAGE =` |
+| --- | --- |
+| [Профили и описание объекта](wiki/Object-ID-Profile.md) | `docs/wiki/Object-ID-Profile.md` |
+| [Тиражи и активация](wiki/Editions.md) | `docs/wiki/Editions.md` |
+| [Заключения и возражения](wiki/Statements-and-Concerns.md) | `docs/wiki/Statements-and-Concerns.md` |
+| [Словарь простыми словами](wiki/Glossary.md) | `docs/wiki/Glossary.md` |
+| [Версии и релизы](wiki/Versions-and-Releases.md) | `docs/wiki/Versions-and-Releases.md` |
+
+</details>
+
+<details>
+<summary><strong>Для кого ODP (4)</strong></summary>
+
+| Английский оригинал | Значение после `PAGE =` |
+| --- | --- |
+| [Я художник: зачем мне ODP?](wiki/For-Artists.md) | `docs/wiki/For-Artists.md` |
+| [Я покупатель: как проверить вещь?](wiki/For-Buyers.md) | `docs/wiki/For-Buyers.md` |
+| [Я выпускаю товары или тиражи](wiki/For-Brands.md) | `docs/wiki/For-Brands.md` |
+| [Я работаю с коллекцией или экспертизой](wiki/For-Museums.md) | `docs/wiki/For-Museums.md` |
+
+</details>
+
+<details>
+<summary><strong>Планы и исследования (4)</strong></summary>
+
+| Английский оригинал | Значение после `PAGE =` |
+| --- | --- |
+| [Дорожная карта ODP](wiki/Roadmap.md) | `docs/wiki/Roadmap.md` |
+| [v0.8 — следующее поколение](wiki/V0.8.md) | `docs/wiki/V0.8.md` |
+| [v1.0 — цели стабильного стандарта](wiki/V1.0-Goals.md) | `docs/wiki/V1.0-Goals.md` |
+| [Будущие исследования](wiki/Future-Research.md) | `docs/wiki/Future-Research.md` |
+
+</details>
+
+<details>
+<summary><strong>Техническая документация (5)</strong></summary>
+
+| Английский оригинал | Значение после `PAGE =` |
+| --- | --- |
+| [Первый тест разработчика](wiki/Developer-Quick-Start.md) | `docs/wiki/Developer-Quick-Start.md` |
+| [Карта источников для AI-агентов](wiki/Agent-Guide.md) | `docs/wiki/Agent-Guide.md` |
+| [Руководство участника](CONTRIBUTING.md) | `docs/CONTRIBUTING.md` |
+| [Кодекс поведения](CODE_OF_CONDUCT.md) | `docs/CODE_OF_CONDUCT.md` |
+| [Безопасность](SECURITY.md) | `docs/SECURITY.md` |
+
+</details>
+
+<details>
+<summary><strong>Справочная документация (3)</strong></summary>
+
+| Английский оригинал | Значение после `PAGE =` |
+| --- | --- |
+| [Технический словарь](GLOSSARY.md) | `docs/GLOSSARY.md` |
+| [Указатель документации](README.md) | `docs/README.md` |
+| [Спецификация (сложный документ)](../SPEC.md) | `SPEC.md` |
+
+</details>
+
+<details>
+<summary><strong>Задачи по планам и исследованиям (4)</strong></summary>
+
+| Английский оригинал | Значение после `PAGE =` |
+| --- | --- |
+| [Дорожная карта проекта](https://github.com/object-digital-passport/specifications/issues/181) | `https://github.com/object-digital-passport/specifications/issues/181` |
+| [Чек-лист v1.0](https://github.com/object-digital-passport/specifications/issues/202) | `https://github.com/object-digital-passport/specifications/issues/202` |
+| [Исследование NFC-меток](https://github.com/object-digital-passport/specifications/issues/119) | `https://github.com/object-digital-passport/specifications/issues/119` |
+| [Безопасность NFC и критерии релиза](https://github.com/object-digital-passport/specifications/issues/206) | `https://github.com/object-digital-passport/specifications/issues/206` |
+
+</details>
+
+<details>
+<summary><strong>Другие репозитории и интерфейс сайта (отдельный объём)</strong></summary>
+
+Другие репозитории переводятся отдельными PR после согласования объёма. [План публичных переводов](../.github/ISSUE_TEMPLATE/translation-language.md) содержит их перечень. [Перевод интерфейса сайта](https://github.com/object-digital-passport/object-digital-passport.github.io/issues/8) — отдельная задача. ALL по умолчанию относится только к плану документации Specifications.
+
+</details>
 
 <details>
 <summary><strong>Технические инструкции для агентов и сопровождающих</strong></summary>
