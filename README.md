@@ -7,6 +7,7 @@
 <p align="center">
   <a href="https://github.com/object-digital-passport/specifications/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-24292f?style=flat-square" alt="License: MIT"></a>
   <a href="https://github.com/object-digital-passport/specifications/releases/tag/v0.7"><img src="https://img.shields.io/badge/Protocol-v0.7-0969da?style=flat-square" alt="Protocol: v0.7"></a>
+  <a href="https://github.com/object-digital-passport/specifications/releases/tag/v0.7.1"><img src="https://img.shields.io/badge/Release-v0.7.1-6746a0?style=flat-square" alt="Pre-release: v0.7.1"></a>
   <a href="https://github.com/object-digital-passport/specifications/blob/main/chain/generations.json"><img src="https://img.shields.io/badge/Network-Polygon%20Mainnet-8247e5?style=flat-square" alt="Network: Polygon Mainnet"></a>
 </p>
 
@@ -103,9 +104,9 @@ All nine contracts extend ODP without modifying the original records in the core
 
 ## Current version and development
 
-<p align="center"><img src="docs/assets/roadmap-aligned-en.svg" width="550" alt="v0.7 now, v0.8, possible intermediate versions, v1.0 — 2027 goal"></p>
+<p align="center"><img src="docs/assets/roadmap-aligned-en.svg" width="550" alt="v0.7.1 (protocol v0.7), v0.8, possible intermediate versions, v1.0 — 2027 goal"></p>
 
-v0.7 is deployed on Polygon mainnet. Additional intermediate versions may follow v0.8. A new generation introduces a new contract; historical records remain in their original registry. Documentation and application patches do not require a new core. The v1.0 goal is a long-term core without routine generation replacement.
+[v0.7.1](https://github.com/object-digital-passport/specifications/releases/tag/v0.7.1) is the current documentation and tooling pre-release (updated 9 December 2026); the deployed protocol remains v0.7. v0.7 is deployed on Polygon mainnet. Additional intermediate versions may follow v0.8. A new generation introduces a new contract; historical records remain in their original registry. Documentation and application patches do not require a new core. The v1.0 goal is a long-term core without routine generation replacement.
 
 > [!NOTE]
 > The project is in active development. Plans, features of future versions and priorities may change in response to feedback.

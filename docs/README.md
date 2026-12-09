@@ -1,4 +1,4 @@
-# Current ODP 0.7 documentation — ABI 0.7-redesign-8
+# Current ODP v0.7.1 documentation — protocol 0.7, ABI 0.7-redesign-8
 
 **🇬🇧 English** · [🇷🇺 Русский](ru/README-docs.md)
 

@@ -1,6 +1,7 @@
 {
   "formatVersion": 1,
   "publicationStatus": "published-repository-guides",
+  "documentationRelease": "v0.7.1",
   "protocolVersion": "0.7",
   "abiGeneration": "0.7-redesign-8",
   "normativeRevision": "664455e981ccbbb62859ea5f78495fee316e32b5",
