@@ -75,6 +75,7 @@ Record the fingerprint from the exact English bytes actually translated (includi
 | `docs/wiki/For-Brands.md` | ru | `docs/wiki/For-Brands-ru.md` | translated | legacy |
 | `docs/wiki/For-Museums.md` | ru | `docs/wiki/For-Museums-ru.md` | translated | legacy |
 | `docs/wiki/Glossary.md` | ru | `docs/wiki/Glossary-ru.md` | translated | legacy |
+| `docs/wiki/Glossary.md` | fr | `docs/wiki/Glossary-fr.md` | translated | 67504693976b14648f23a0af893ce330e86ff5ac802cfbc5b454e0cdbe5a3a0b |
 | `docs/wiki/Roadmap.md` | ru | `docs/wiki/Roadmap-ru.md` | translated | legacy |
 | `docs/wiki/V0.8.md` | ru | `docs/wiki/V0.8-ru.md` | translated | legacy |
 | `docs/wiki/V1.0-Goals.md` | ru | `docs/wiki/V1.0-Goals-ru.md` | translated | legacy |
