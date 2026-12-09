@@ -14,7 +14,7 @@ Paste [the entire prompt](translation-prompt.md) into your AI assistant. Change 
 | A specific document or Issue | `MODE = ONE`, `PAGE =` plus the path or URL from the catalogue below |
 | The full core Specifications plan | `MODE = ALL`, `PAGE = AUTO` |
 
-Open a category in the [translation catalogue](#translation-catalogue). Copy the value in the right column and replace `AUTO` on the `PAGE = AUTO` line. Leave the rest of the prompt unchanged. Other repositories and the website interface have separate rules explained in the catalogue.
+Open a category in the [translation catalogue](#translation-catalogue). Copy the path from the table or the selected document's URL and replace `AUTO` on the `PAGE = AUTO` line. Leave the rest of the prompt unchanged. Other repositories and the website interface have separate rules explained in the catalogue.
 
 You can also translate manually: open the English original using its link. The AI checks existing translations and open PRs to avoid duplication. A short page may take 15–30 minutes including review.
 
@@ -50,8 +50,7 @@ All choices are grouped into five collapsed categories. Open the one you need. B
 <details>
 <summary><strong>2. Wiki — all pages (22)</strong></summary>
 
-<details>
-<summary><strong>Introduction and help</strong></summary>
+**Introduction and help**
 
 | English original | Copy after `PAGE =` |
 | --- | --- |
@@ -60,10 +59,7 @@ All choices are grouped into five collapsed categories. Open the one you need. B
 | [FAQ](wiki/FAQ.md) | `docs/wiki/FAQ.md` |
 | [Plain-language glossary](wiki/Glossary.md) | `docs/wiki/Glossary.md` |
 
-</details>
-
-<details>
-<summary><strong>Passports and verification</strong></summary>
+**Passports and verification**
 
 | English original | Copy after `PAGE =` |
 | --- | --- |
@@ -72,10 +68,7 @@ All choices are grouped into five collapsed categories. Open the one you need. B
 | [Storage and Hosting](wiki/Storage-and-Hosting.md) | `docs/wiki/Storage-and-Hosting.md` |
 | [Physical protection and NFC](wiki/NFC-Seals.md) | `docs/wiki/NFC-Seals.md` |
 
-</details>
-
-<details>
-<summary><strong>Objects and profiles</strong></summary>
+**Objects and profiles**
 
 | English original | Copy after `PAGE =` |
 | --- | --- |
@@ -84,10 +77,7 @@ All choices are grouped into five collapsed categories. Open the one you need. B
 | [Statements and concerns](wiki/Statements-and-Concerns.md) | `docs/wiki/Statements-and-Concerns.md` |
 | [Versions and Releases](wiki/Versions-and-Releases.md) | `docs/wiki/Versions-and-Releases.md` |
 
-</details>
-
-<details>
-<summary><strong>For different readers</strong></summary>
+**For different readers**
 
 | English original | Copy after `PAGE =` |
 | --- | --- |
@@ -96,10 +86,7 @@ All choices are grouped into five collapsed categories. Open the one you need. B
 | [I make products or editions](wiki/For-Brands.md) | `docs/wiki/For-Brands.md` |
 | [I work with collections or expertise](wiki/For-Museums.md) | `docs/wiki/For-Museums.md` |
 
-</details>
-
-<details>
-<summary><strong>Future versions</strong></summary>
+**Future versions**
 
 | English original | Copy after `PAGE =` |
 | --- | --- |
@@ -108,10 +95,7 @@ All choices are grouped into five collapsed categories. Open the one you need. B
 | [v1.0 — stable standard goals](wiki/V1.0-Goals.md) | `docs/wiki/V1.0-Goals.md` |
 | [Future research](wiki/Future-Research.md) | `docs/wiki/Future-Research.md` |
 
-</details>
-
-<details>
-<summary><strong>For developers and agents</strong></summary>
+**For developers and agents**
 
 | English original | Copy after `PAGE =` |
 | --- | --- |
@@ -120,35 +104,23 @@ All choices are grouped into five collapsed categories. Open the one you need. B
 
 </details>
 
-</details>
-
 <details>
 <summary><strong>3. Other public repositories (7) and website interface</strong></summary>
 
-Choose a repository README and copy its full URL. Coordinate scope with maintainers for other repositories; open a PR in that repository. Swift Core is blocked until its English source is approved; Directory v0.6 is historical.
+Open a README and copy its address into `PAGE`. Coordinate scope with maintainers for other repositories; open a PR in that repository. Swift Core is blocked until its English source is approved; Directory v0.6 is historical.
 
-<details>
-<summary><strong>Project repositories</strong></summary>
+**Project repositories**
 
-| English original | Copy after `PAGE =` |
-| --- | --- |
-| [Playground](https://github.com/object-digital-passport/playground/blob/main/README.md) | `https://github.com/object-digital-passport/playground/blob/main/README.md` |
-| [Research](https://github.com/object-digital-passport/research/blob/main/README.md) | `https://github.com/object-digital-passport/research/blob/main/README.md` |
-| [Design Kit](https://github.com/object-digital-passport/design-kit/blob/main/README.md) | `https://github.com/object-digital-passport/design-kit/blob/main/README.md` |
-| [Profile Directory](https://github.com/object-digital-passport/odp-profile-directory/blob/main/README.md) | `https://github.com/object-digital-passport/odp-profile-directory/blob/main/README.md` |
+- [Playground](https://github.com/object-digital-passport/playground/blob/main/README.md)
+- [Research](https://github.com/object-digital-passport/research/blob/main/README.md)
+- [Design Kit](https://github.com/object-digital-passport/design-kit/blob/main/README.md)
+- [Profile Directory](https://github.com/object-digital-passport/odp-profile-directory/blob/main/README.md)
 
-</details>
+**Libraries and website**
 
-<details>
-<summary><strong>Libraries and website</strong></summary>
-
-| English original | Copy after `PAGE =` |
-| --- | --- |
-| [Swift Core](https://github.com/object-digital-passport/swift-core/blob/main/README.md) | `https://github.com/object-digital-passport/swift-core/blob/main/README.md` |
-| [Directory v0.6](https://github.com/object-digital-passport/odp-directory-v0.6/blob/main/README.md) | `https://github.com/object-digital-passport/odp-directory-v0.6/blob/main/README.md` |
-| [Reference website](https://github.com/object-digital-passport/object-digital-passport.github.io/blob/main/README.md) | `https://github.com/object-digital-passport/object-digital-passport.github.io/blob/main/README.md` |
-
-</details>
+- [Swift Core](https://github.com/object-digital-passport/swift-core/blob/main/README.md)
+- [Directory v0.6](https://github.com/object-digital-passport/odp-directory-v0.6/blob/main/README.md)
+- [Reference website](https://github.com/object-digital-passport/object-digital-passport.github.io/blob/main/README.md)
 
 [Website interface translation — separate issue #8](https://github.com/object-digital-passport/object-digital-passport.github.io/issues/8). This covers interface strings, not Markdown; follow that issue. Not included in ALL by default.
 
@@ -157,12 +129,12 @@ Choose a repository README and copy its full URL. Coordinate scope with maintain
 <details>
 <summary><strong>4. Important planning and research Issues (4)</strong></summary>
 
-| English original | Copy after `PAGE =` |
-| --- | --- |
-| [Product roadmap](https://github.com/object-digital-passport/specifications/issues/181) | `https://github.com/object-digital-passport/specifications/issues/181` |
-| [v1.0 readiness checklist](https://github.com/object-digital-passport/specifications/issues/202) | `https://github.com/object-digital-passport/specifications/issues/202` |
-| [NFC hardware research](https://github.com/object-digital-passport/specifications/issues/119) | `https://github.com/object-digital-passport/specifications/issues/119` |
-| [NFC security and release gates](https://github.com/object-digital-passport/specifications/issues/206) | `https://github.com/object-digital-passport/specifications/issues/206` |
+Open an Issue and copy its address into `PAGE`.
+
+- [Product roadmap](https://github.com/object-digital-passport/specifications/issues/181)
+- [v1.0 readiness checklist](https://github.com/object-digital-passport/specifications/issues/202)
+- [NFC hardware research](https://github.com/object-digital-passport/specifications/issues/119)
+- [NFC security and release gates](https://github.com/object-digital-passport/specifications/issues/206)
 
 Prepare the translation separately for review; a maintainer updates the existing Issue.
 
@@ -171,8 +143,7 @@ Prepare the translation separately for review; a maintainer updates the existing
 <details>
 <summary><strong>5. Technical and additional documentation (6 core + 19 optional)</strong></summary>
 
-<details>
-<summary><strong>Contribution and safety</strong></summary>
+**Contribution and safety**
 
 | English original | Copy after `PAGE =` |
 | --- | --- |
@@ -180,10 +151,7 @@ Prepare the translation separately for review; a maintainer updates the existing
 | [Code of conduct](CODE_OF_CONDUCT.md) | `docs/CODE_OF_CONDUCT.md` |
 | [Security policy](SECURITY.md) | `docs/SECURITY.md` |
 
-</details>
-
-<details>
-<summary><strong>Reference and standard</strong></summary>
+**Reference and standard**
 
 | English original | Copy after `PAGE =` |
 | --- | --- |
@@ -191,12 +159,9 @@ Prepare the translation separately for review; a maintainer updates the existing
 | [Documentation index](README.md) | `docs/README.md` |
 | [Specification (advanced)](../SPEC.md) | `SPEC.md` |
 
-</details>
-
 Additional documents from the translation inventory: coordinate relevance and scope before translating. Some are historical; do not present them as current specification.
 
-<details>
-<summary><strong>Additional files 1</strong></summary>
+**Additional files 1**
 
 | English original | Copy after `PAGE =` |
 | --- | --- |
@@ -206,10 +171,7 @@ Additional documents from the translation inventory: coordinate relevance and sc
 | [EDITION_ISSUER_TOOL.md](EDITION_ISSUER_TOOL.md) | `docs/EDITION_ISSUER_TOOL.md` |
 | [EDITION_UNIT_KEYS.md](EDITION_UNIT_KEYS.md) | `docs/EDITION_UNIT_KEYS.md` |
 
-</details>
-
-<details>
-<summary><strong>Additional files 2</strong></summary>
+**Additional files 2**
 
 | English original | Copy after `PAGE =` |
 | --- | --- |
@@ -219,10 +181,7 @@ Additional documents from the translation inventory: coordinate relevance and sc
 | [OBJECTID_PROFILE.md](OBJECTID_PROFILE.md) | `docs/OBJECTID_PROFILE.md` |
 | [ORG_NAMING_AND_SITE.md](ORG_NAMING_AND_SITE.md) | `docs/ORG_NAMING_AND_SITE.md` |
 
-</details>
-
-<details>
-<summary><strong>Additional files 3</strong></summary>
+**Additional files 3**
 
 | English original | Copy after `PAGE =` |
 | --- | --- |
@@ -232,10 +191,7 @@ Additional documents from the translation inventory: coordinate relevance and sc
 | [REPOSITORY_LAYOUT.md](REPOSITORY_LAYOUT.md) | `docs/REPOSITORY_LAYOUT.md` |
 | [V0.3.md](V0.3.md) | `docs/V0.3.md` |
 
-</details>
-
-<details>
-<summary><strong>Additional files 4</strong></summary>
+**Additional files 4**
 
 | English original | Copy after `PAGE =` |
 | --- | --- |
@@ -243,8 +199,6 @@ Additional documents from the translation inventory: coordinate relevance and sc
 | [V0.5.md](V0.5.md) | `docs/V0.5.md` |
 | [V0.6.md](V0.6.md) | `docs/V0.6.md` |
 | [VERSIONING_AND_RELEASES.md](VERSIONING_AND_RELEASES.md) | `docs/VERSIONING_AND_RELEASES.md` |
-
-</details>
 
 </details>
 

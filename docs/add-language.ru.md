@@ -14,7 +14,7 @@
 | Конкретный документ или задачу | `MODE = ONE`, `PAGE =` и путь или ссылка из каталога ниже |
 | Весь основной план Specifications | `MODE = ALL`, `PAGE = AUTO` |
 
-Откройте нужную категорию в [каталоге переводов](#каталог-переводов). Скопируйте значение из правой колонки и замените `AUTO` в строке `PAGE = AUTO`. Остальной промпт не меняйте. Для других репозиториев и интерфейса сайта действуют отдельные правила, указанные в каталоге.
+Откройте нужную категорию в [каталоге переводов](#каталог-переводов). Скопируйте путь из таблицы или ссылку на выбранный документ и замените `AUTO` в строке `PAGE = AUTO`. Остальной промпт не меняйте. Для других репозиториев и интерфейса сайта действуют отдельные правила, указанные в каталоге.
 
 Можно переводить вручную: откройте английский оригинал по ссылке. ИИ проверяет существующие переводы и открытые PR, чтобы не повторять работу. Ориентир для короткой страницы — 15–30 минут с проверкой.
 
@@ -50,8 +50,7 @@
 <details>
 <summary><strong>2. Wiki — все страницы (22)</strong></summary>
 
-<details>
-<summary><strong>Знакомство и помощь</strong></summary>
+**Знакомство и помощь**
 
 | Английский оригинал | Скопируйте после `PAGE =` |
 | --- | --- |
@@ -60,10 +59,7 @@
 | [Вопросы и ответы](wiki/FAQ.md) | `docs/wiki/FAQ.md` |
 | [Словарь простыми словами](wiki/Glossary.md) | `docs/wiki/Glossary.md` |
 
-</details>
-
-<details>
-<summary><strong>Паспорта и проверка</strong></summary>
+**Паспорта и проверка**
 
 | Английский оригинал | Скопируйте после `PAGE =` |
 | --- | --- |
@@ -72,10 +68,7 @@
 | [Хранение и публикация](wiki/Storage-and-Hosting.md) | `docs/wiki/Storage-and-Hosting.md` |
 | [Физическая защита и NFC](wiki/NFC-Seals.md) | `docs/wiki/NFC-Seals.md` |
 
-</details>
-
-<details>
-<summary><strong>Объекты и профили</strong></summary>
+**Объекты и профили**
 
 | Английский оригинал | Скопируйте после `PAGE =` |
 | --- | --- |
@@ -84,10 +77,7 @@
 | [Заключения и возражения](wiki/Statements-and-Concerns.md) | `docs/wiki/Statements-and-Concerns.md` |
 | [Версии и релизы](wiki/Versions-and-Releases.md) | `docs/wiki/Versions-and-Releases.md` |
 
-</details>
-
-<details>
-<summary><strong>Для разных читателей</strong></summary>
+**Для разных читателей**
 
 | Английский оригинал | Скопируйте после `PAGE =` |
 | --- | --- |
@@ -96,10 +86,7 @@
 | [Я выпускаю товары или тиражи](wiki/For-Brands.md) | `docs/wiki/For-Brands.md` |
 | [Я работаю с коллекцией или экспертизой](wiki/For-Museums.md) | `docs/wiki/For-Museums.md` |
 
-</details>
-
-<details>
-<summary><strong>Будущие версии</strong></summary>
+**Будущие версии**
 
 | Английский оригинал | Скопируйте после `PAGE =` |
 | --- | --- |
@@ -108,10 +95,7 @@
 | [v1.0 — цели стабильного стандарта](wiki/V1.0-Goals.md) | `docs/wiki/V1.0-Goals.md` |
 | [Будущие исследования](wiki/Future-Research.md) | `docs/wiki/Future-Research.md` |
 
-</details>
-
-<details>
-<summary><strong>Для разработчиков и агентов</strong></summary>
+**Для разработчиков и агентов**
 
 | Английский оригинал | Скопируйте после `PAGE =` |
 | --- | --- |
@@ -120,35 +104,23 @@
 
 </details>
 
-</details>
-
 <details>
 <summary><strong>3. Другие публичные репозитории (7) и интерфейс сайта</strong></summary>
 
-Выберите README репозитория и скопируйте полную ссылку. Для других репозиториев согласуйте объём с сопровождающим; PR отправляется в соответствующий репозиторий. Swift Core — только после утверждения английского оригинала; Directory v0.6 — исторический материал.
+Откройте нужный README и скопируйте ссылку из адресной строки в `PAGE`. Для других репозиториев согласуйте объём с сопровождающим; PR отправляется в соответствующий репозиторий. Swift Core — только после утверждения английского оригинала; Directory v0.6 — исторический материал.
 
-<details>
-<summary><strong>Репозитории проекта</strong></summary>
+**Репозитории проекта**
 
-| Английский оригинал | Скопируйте после `PAGE =` |
-| --- | --- |
-| [Playground](https://github.com/object-digital-passport/playground/blob/main/README.md) | `https://github.com/object-digital-passport/playground/blob/main/README.md` |
-| [Research](https://github.com/object-digital-passport/research/blob/main/README.md) | `https://github.com/object-digital-passport/research/blob/main/README.md` |
-| [Design Kit](https://github.com/object-digital-passport/design-kit/blob/main/README.md) | `https://github.com/object-digital-passport/design-kit/blob/main/README.md` |
-| [Profile Directory](https://github.com/object-digital-passport/odp-profile-directory/blob/main/README.md) | `https://github.com/object-digital-passport/odp-profile-directory/blob/main/README.md` |
+- [Playground](https://github.com/object-digital-passport/playground/blob/main/README.md)
+- [Research](https://github.com/object-digital-passport/research/blob/main/README.md)
+- [Design Kit](https://github.com/object-digital-passport/design-kit/blob/main/README.md)
+- [Profile Directory](https://github.com/object-digital-passport/odp-profile-directory/blob/main/README.md)
 
-</details>
+**Библиотеки и сайт**
 
-<details>
-<summary><strong>Библиотеки и сайт</strong></summary>
-
-| Английский оригинал | Скопируйте после `PAGE =` |
-| --- | --- |
-| [Swift Core](https://github.com/object-digital-passport/swift-core/blob/main/README.md) | `https://github.com/object-digital-passport/swift-core/blob/main/README.md` |
-| [Directory v0.6](https://github.com/object-digital-passport/odp-directory-v0.6/blob/main/README.md) | `https://github.com/object-digital-passport/odp-directory-v0.6/blob/main/README.md` |
-| [Эталонный сайт](https://github.com/object-digital-passport/object-digital-passport.github.io/blob/main/README.md) | `https://github.com/object-digital-passport/object-digital-passport.github.io/blob/main/README.md` |
-
-</details>
+- [Swift Core](https://github.com/object-digital-passport/swift-core/blob/main/README.md)
+- [Directory v0.6](https://github.com/object-digital-passport/odp-directory-v0.6/blob/main/README.md)
+- [Эталонный сайт](https://github.com/object-digital-passport/object-digital-passport.github.io/blob/main/README.md)
 
 [Перевод интерфейса сайта — отдельная задача #8](https://github.com/object-digital-passport/object-digital-passport.github.io/issues/8). Это перевод интерфейсных строк, не Markdown; следуйте инструкции задачи. Не включается в ALL по умолчанию.
 
@@ -157,12 +129,12 @@
 <details>
 <summary><strong>4. Важные отдельные задачи (4)</strong></summary>
 
-| Английский оригинал | Скопируйте после `PAGE =` |
-| --- | --- |
-| [Дорожная карта проекта](https://github.com/object-digital-passport/specifications/issues/181) | `https://github.com/object-digital-passport/specifications/issues/181` |
-| [Чек-лист готовности v1.0](https://github.com/object-digital-passport/specifications/issues/202) | `https://github.com/object-digital-passport/specifications/issues/202` |
-| [Исследование NFC-меток](https://github.com/object-digital-passport/specifications/issues/119) | `https://github.com/object-digital-passport/specifications/issues/119` |
-| [Безопасность NFC и критерии релиза](https://github.com/object-digital-passport/specifications/issues/206) | `https://github.com/object-digital-passport/specifications/issues/206` |
+Откройте задачу и скопируйте ссылку из адресной строки в `PAGE`.
+
+- [Дорожная карта проекта](https://github.com/object-digital-passport/specifications/issues/181)
+- [Чек-лист готовности v1.0](https://github.com/object-digital-passport/specifications/issues/202)
+- [Исследование NFC-меток](https://github.com/object-digital-passport/specifications/issues/119)
+- [Безопасность NFC и критерии релиза](https://github.com/object-digital-passport/specifications/issues/206)
 
 Перевод подготовьте отдельным текстом для проверки; публикацию в существующем Issue выполнит сопровождающий.
 
@@ -171,8 +143,7 @@
 <details>
 <summary><strong>5. Техническая и дополнительная документация (6 основных + 19 дополнительных)</strong></summary>
 
-<details>
-<summary><strong>Участие и безопасность</strong></summary>
+**Участие и безопасность**
 
 | Английский оригинал | Скопируйте после `PAGE =` |
 | --- | --- |
@@ -180,10 +151,7 @@
 | [Кодекс поведения](CODE_OF_CONDUCT.md) | `docs/CODE_OF_CONDUCT.md` |
 | [Безопасность](SECURITY.md) | `docs/SECURITY.md` |
 
-</details>
-
-<details>
-<summary><strong>Справочники и стандарт</strong></summary>
+**Справочники и стандарт**
 
 | Английский оригинал | Скопируйте после `PAGE =` |
 | --- | --- |
@@ -191,12 +159,9 @@
 | [Указатель документации](README.md) | `docs/README.md` |
 | [Спецификация (сложный документ)](../SPEC.md) | `SPEC.md` |
 
-</details>
-
 Дополнительные документы из реестра переводов: согласуйте актуальность и объём перед работой. Некоторые материалы исторические; не выдавайте их за актуальную спецификацию.
 
-<details>
-<summary><strong>Дополнительные файлы 1</strong></summary>
+**Дополнительные файлы 1**
 
 | Английский оригинал | Скопируйте после `PAGE =` |
 | --- | --- |
@@ -206,10 +171,7 @@
 | [EDITION_ISSUER_TOOL.md](EDITION_ISSUER_TOOL.md) | `docs/EDITION_ISSUER_TOOL.md` |
 | [EDITION_UNIT_KEYS.md](EDITION_UNIT_KEYS.md) | `docs/EDITION_UNIT_KEYS.md` |
 
-</details>
-
-<details>
-<summary><strong>Дополнительные файлы 2</strong></summary>
+**Дополнительные файлы 2**
 
 | Английский оригинал | Скопируйте после `PAGE =` |
 | --- | --- |
@@ -219,10 +181,7 @@
 | [OBJECTID_PROFILE.md](OBJECTID_PROFILE.md) | `docs/OBJECTID_PROFILE.md` |
 | [ORG_NAMING_AND_SITE.md](ORG_NAMING_AND_SITE.md) | `docs/ORG_NAMING_AND_SITE.md` |
 
-</details>
-
-<details>
-<summary><strong>Дополнительные файлы 3</strong></summary>
+**Дополнительные файлы 3**
 
 | Английский оригинал | Скопируйте после `PAGE =` |
 | --- | --- |
@@ -232,10 +191,7 @@
 | [REPOSITORY_LAYOUT.md](REPOSITORY_LAYOUT.md) | `docs/REPOSITORY_LAYOUT.md` |
 | [V0.3.md](V0.3.md) | `docs/V0.3.md` |
 
-</details>
-
-<details>
-<summary><strong>Дополнительные файлы 4</strong></summary>
+**Дополнительные файлы 4**
 
 | Английский оригинал | Скопируйте после `PAGE =` |
 | --- | --- |
@@ -243,8 +199,6 @@
 | [V0.5.md](V0.5.md) | `docs/V0.5.md` |
 | [V0.6.md](V0.6.md) | `docs/V0.6.md` |
 | [VERSIONING_AND_RELEASES.md](VERSIONING_AND_RELEASES.md) | `docs/VERSIONING_AND_RELEASES.md` |
-
-</details>
 
 </details>
 
