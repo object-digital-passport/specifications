@@ -1,16 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="550" height="333" viewBox="0 0 550 333" role="img" aria-labelledby="title desc">
-<title id="title">Checking materials against blockchain hashes</title><desc id="desc">The blockchain stores reference hashes. The application calculates hashes of materials from online storage or an .odpass archive and compares them with the corresponding registered hashes. A match confirms integrity of the checked data; a mismatch means the check failed.</desc>
-<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 4 L0 8Z" fill="#8061b3"/></marker></defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="715" viewBox="0 0 360 468" role="img" aria-labelledby="title desc">
+<title id="title">Hash registration and verification in ODP</title><desc id="desc">At registration, the application computes SHA-256 hashes of the canonical description and exact file bytes. Reference hashes are committed on Polygon (file hashes are also contained in committed passport data). During verification, the application recomputes hashes of available materials from a website or .odpass archive and compares them with the corresponding registered values. A match confirms integrity of the checked data; missing materials remain unchecked.</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L6 3.5 L0 7Z" fill="#8061b3"/></marker></defs>
 <g font-family="Arial, sans-serif">
-<path d="M275 69 V194" fill="none" stroke="#8061b3" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M133 158 V175 H171 V194" fill="none" stroke="#8061b3" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M417 158 V175 H379 V194" fill="none" stroke="#8061b3" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M275 251 V260 H133 V273" fill="none" stroke="#8061b3" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M275 251 V260 H417 V273" fill="none" stroke="#8061b3" stroke-width="2" marker-end="url(#arrow)"/>
-<g><rect x="10" y="8" width="530" height="61" rx="7" fill="#e2d9fa" stroke="#9272cb" stroke-width="1.5"/><text x="275" y="35" font-size="21" font-weight="600" fill="#34205e" text-anchor="middle">Polygon blockchain</text><text x="275" y="56" font-size="16.5" fill="#34205e" text-anchor="middle">Reference hashes · stored at registration</text></g>
-<g><rect x="10" y="97" width="246" height="61" rx="7" fill="#f0ebfb" stroke="#9272cb" stroke-width="1.5"/><text x="133" y="124" font-size="21" font-weight="600" fill="#34205e" text-anchor="middle">Online storage</text><text x="133" y="145" font-size="16.5" fill="#34205e" text-anchor="middle">Calculate data hashes</text></g>
-<g><rect x="294" y="97" width="246" height="61" rx="7" fill="#f0ebfb" stroke="#9272cb" stroke-width="1.5"/><text x="417" y="124" font-size="21" font-weight="600" fill="#34205e" text-anchor="middle">.odpass archive</text><text x="417" y="145" font-size="16.5" fill="#34205e" text-anchor="middle">Calculate data hashes</text></g>
-<g><rect x="10" y="194" width="530" height="57" rx="7" fill="#e2d9fa" stroke="#9272cb" stroke-width="1.5"/><text x="275" y="221" font-size="21" font-weight="600" fill="#34205e" text-anchor="middle">Compare hashes</text><text x="275" y="242" font-size="16.5" fill="#34205e" text-anchor="middle">Compare with blockchain hashes</text></g>
-<rect x="10" y="273" width="246" height="52" rx="7" fill="#e1f3e7" stroke="#6b9b7a"/><text x="133" y="293" font-size="18" font-weight="600" fill="#235637" text-anchor="middle">Match</text><text x="133" y="313" font-size="15.5" fill="#235637" text-anchor="middle">Integrity confirmed</text>
-<rect x="294" y="273" width="246" height="52" rx="7" fill="#fae8e5" stroke="#b8776d"/><text x="417" y="293" font-size="18" font-weight="600" fill="#873c33" text-anchor="middle">Mismatch</text><text x="417" y="313" font-size="15.5" fill="#873c33" text-anchor="middle">Integrity check failed</text>
+<text x="180" y="16" font-size="11" font-weight="600" text-anchor="middle" fill="#8061b3">AT REGISTRATION</text>
+<rect x="8" y="27" width="344" height="46" rx="6" fill="#f0ebfb" stroke="#9272cb"/>
+<text x="180" y="46" font-size="14" font-weight="600" text-anchor="middle" fill="#34205e">Source materials</text>
+<text x="180" y="62" font-size="11" text-anchor="middle" fill="#34205e">Description, photos, documents</text>
+<path d="M180 73 V108" fill="none" stroke="#8061b3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="190" y="94" font-size="10.5" text-anchor="start" fill="#8061b3">SHA-256</text>
+<rect x="8" y="108" width="344" height="46" rx="6" fill="#e2d9fa" stroke="#9272cb"/>
+<text x="180" y="127" font-size="14" font-weight="600" text-anchor="middle" fill="#34205e">Polygon blockchain</text>
+<text x="180" y="143" font-size="11" text-anchor="middle" fill="#34205e">Stores the calculated hashes</text>
+<path d="M8 178 H352" fill="none" stroke="#9272cb" stroke-opacity=".35" stroke-dasharray="4 4"/>
+<text x="180" y="200" font-size="11" font-weight="600" text-anchor="middle" fill="#8061b3">AT VERIFICATION</text>
+<rect x="8" y="213" width="222" height="46" rx="6" fill="#f0ebfb" stroke="#9272cb"/>
+<text x="119" y="232" font-size="13" font-weight="600" text-anchor="middle" fill="#34205e">Retrieved materials</text>
+<text x="119" y="248" font-size="11" text-anchor="middle" fill="#34205e">Website or .odpass archive</text>
+<path d="M180 154 V165 H297 V213" fill="none" stroke="#8061b3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="242" y="213" width="110" height="46" rx="6" fill="#e2d9fa" stroke="#9272cb"/>
+<text x="297" y="232" font-size="12" font-weight="600" text-anchor="middle" fill="#34205e">Reference</text>
+<text x="297" y="248" font-size="12" text-anchor="middle" fill="#34205e">hashes</text>
+<path d="M119 259 V293" fill="none" stroke="#8061b3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="130" y="280" font-size="10.5" text-anchor="start" fill="#8061b3">SHA-256</text>
+<rect x="8" y="293" width="222" height="39" rx="6" fill="#f0ebfb" stroke="#9272cb"/>
+<text x="119" y="317" font-size="13" font-weight="600" text-anchor="middle" fill="#34205e">Calculated hashes</text>
+<path d="M119 332 V354" fill="none" stroke="#8061b3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M297 259 V354" fill="none" stroke="#8061b3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="8" y="354" width="344" height="38" rx="6" fill="#e2d9fa" stroke="#9272cb"/>
+<text x="180" y="378" font-size="14" font-weight="600" text-anchor="middle" fill="#34205e">Compare hashes</text>
+<path d="M180 392 V404 H89 V416" fill="none" stroke="#8061b3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M180 404 H271 V416" fill="none" stroke="#8061b3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="8" y="416" width="162" height="44" rx="6" fill="#e1f3e7" stroke="#6b9b7a"/>
+<text x="89" y="434" font-size="13" font-weight="600" text-anchor="middle" fill="#235637">Match</text>
+<text x="89" y="449" font-size="10.5" text-anchor="middle" fill="#235637">Integrity confirmed</text>
+<rect x="190" y="416" width="162" height="44" rx="6" fill="#fae8e5" stroke="#b8776d"/>
+<text x="271" y="434" font-size="13" font-weight="600" text-anchor="middle" fill="#873c33">Mismatch</text>
+<text x="271" y="449" font-size="10.5" text-anchor="middle" fill="#873c33">Integrity check failed</text>
 </g></svg>
