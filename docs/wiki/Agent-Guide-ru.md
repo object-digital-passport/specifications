@@ -27,6 +27,12 @@
 | [Client](https://github.com/object-digital-passport/object-digital-passport.github.io) | Читать конкретную ревизию клиента |
 | [Roadmap](https://github.com/object-digital-passport/specifications/issues/181) | Планы, не доказательство реализации |
 
+## Будущие версии и исследования
+
+[Дорожная карта](Roadmap-ru.md) · [v0.8](V0.8-ru.md) · [Цели v1.0](V1.0-Goals-ru.md) · [Будущие исследования](Future-Research-ru.md)
+
+Английские Issues [#181](https://github.com/object-digital-passport/specifications/issues/181) и [#202](https://github.com/object-digital-passport/specifications/issues/202) определяют планы и критерии стабильного релиза; #206 описывает исследовательские предложения по NFC. Русский перевод справочный. Не считайте планы нормативными правилами или доказательствами реализации.
+
 ## Куда идти за конкретным ответом
 
 | Вопрос | Источник |

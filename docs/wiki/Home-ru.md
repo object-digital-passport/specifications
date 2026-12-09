@@ -59,6 +59,10 @@ ODP не берёт комиссию за использование прото�
 - [Ответы на частые вопросы](FAQ-ru.md)
 - [Почему проект пока меняет версии?](Versions-and-Releases-ru.md)
 
+## Будущее ODP
+
+[Дорожная карта ODP](Roadmap-ru.md) · [v0.8 — следующее поколение](V0.8-ru.md) · [v1.0 — цели стабильного стандарта](V1.0-Goals-ru.md) · [Будущие исследования](Future-Research-ru.md)
+
 ## Для разработчиков и AI-агентов
 
 [Первый локальный тест](Developer-Quick-Start-ru.md) · [Карта технических источников](Agent-Guide-ru.md) · [Нормативная спецификация](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md)
