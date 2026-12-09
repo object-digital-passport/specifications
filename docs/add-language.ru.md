@@ -11,10 +11,10 @@
 | Что хотите перевести | Настройки промпта |
 | --- | --- |
 | Одну страницу на выбор ИИ | `MODE = ONE`, `PAGE = AUTO` |
-| Конкретный документ или задачу | `MODE = ONE`, `PAGE =` и путь или ссылка из каталога ниже |
+| Конкретный документ или задачу | `MODE = ONE`, код из каталога в `PAGE` |
 | Весь основной план Specifications | `MODE = ALL`, `PAGE = AUTO` |
 
-Откройте нужную категорию в [каталоге переводов](#каталог-переводов). Скопируйте путь из таблицы или ссылку на выбранный документ и замените `AUTO` в строке `PAGE = AUTO`. Остальной промпт не меняйте. Для других репозиториев и интерфейса сайта действуют отдельные правила, указанные в каталоге.
+Откройте нужную категорию в [каталоге переводов](#каталог-переводов). Скопируйте короткий код из правой колонки вместо `AUTO`. Например, `PAGE = repo:research`. Остальной промпт не меняйте. Для других репозиториев и интерфейса сайта действуют отдельные правила, указанные в каталоге.
 
 Можно переводить вручную: откройте английский оригинал по ссылке. ИИ проверяет существующие переводы и открытые PR, чтобы не повторять работу. Ориентир для короткой страницы — 15–30 минут с проверкой.
 
@@ -34,16 +34,16 @@
 
 ## Каталог переводов
 
-Все варианты скрыты в пяти категориях. Откройте нужную. `ALL` по умолчанию охватывает 35 основных позиций: 3 главные страницы, 22 страницы Wiki, 4 задачи и 6 технических документов. Дополнительные материалы и другие репозитории — по согласованию.
+Откройте одну из пяти категорий. Название документа — ссылка на оригинал. Короткий код в колонке `PAGE` — готовое значение для промпта. `ALL` по умолчанию охватывает 35 основных позиций: 3 главные страницы, 22 страницы Wiki, 4 задачи и 6 технических документов. Дополнительные материалы и другие репозитории — по согласованию.
 
 <details>
 <summary><strong>1. Главные страницы (3)</strong></summary>
 
-| Английский оригинал | Скопируйте после `PAGE =` |
+| Документ | `PAGE` |
 | --- | --- |
-| [Главная страница проекта](../README.md) | `README.md` |
-| [Главная страница организации](../.github/profile/README.md) | `.github/profile/README.md` |
-| [Руководство переводчика](add-language.md) | `docs/add-language.md` |
+| [Главная страница проекта](../README.md) | `main:project` |
+| [Главная страница организации](../.github/profile/README.md) | `main:org` |
+| [Руководство переводчика](add-language.md) | `main:guide` |
 
 </details>
 
@@ -52,72 +52,72 @@
 
 **Знакомство и помощь**
 
-| Английский оригинал | Скопируйте после `PAGE =` |
+| Документ | `PAGE` |
 | --- | --- |
-| [Добро пожаловать в ODP](wiki/Home.md) | `docs/wiki/Home.md` |
-| [Быстрый старт](wiki/Quick-Start.md) | `docs/wiki/Quick-Start.md` |
-| [Вопросы и ответы](wiki/FAQ.md) | `docs/wiki/FAQ.md` |
-| [Словарь простыми словами](wiki/Glossary.md) | `docs/wiki/Glossary.md` |
+| [Добро пожаловать в ODP](wiki/Home.md) | `wiki:home` |
+| [Быстрый старт](wiki/Quick-Start.md) | `wiki:start` |
+| [Вопросы и ответы](wiki/FAQ.md) | `wiki:faq` |
+| [Словарь простыми словами](wiki/Glossary.md) | `wiki:glossary` |
 
 **Паспорта и проверка**
 
-| Английский оригинал | Скопируйте после `PAGE =` |
+| Документ | `PAGE` |
 | --- | --- |
-| [Подготовить и выпустить паспорт](wiki/Issue-a-Passport.md) | `docs/wiki/Issue-a-Passport.md` |
-| [Как работает проверка](wiki/How-Verification-Works.md) | `docs/wiki/How-Verification-Works.md` |
-| [Хранение и публикация](wiki/Storage-and-Hosting.md) | `docs/wiki/Storage-and-Hosting.md` |
-| [Физическая защита и NFC](wiki/NFC-Seals.md) | `docs/wiki/NFC-Seals.md` |
+| [Подготовить и выпустить паспорт](wiki/Issue-a-Passport.md) | `wiki:issue` |
+| [Как работает проверка](wiki/How-Verification-Works.md) | `wiki:verify` |
+| [Хранение и публикация](wiki/Storage-and-Hosting.md) | `wiki:storage` |
+| [Физическая защита и NFC](wiki/NFC-Seals.md) | `wiki:nfc` |
 
 **Объекты и профили**
 
-| Английский оригинал | Скопируйте после `PAGE =` |
+| Документ | `PAGE` |
 | --- | --- |
-| [Профили и описание объекта](wiki/Object-ID-Profile.md) | `docs/wiki/Object-ID-Profile.md` |
-| [Тиражи и активация](wiki/Editions.md) | `docs/wiki/Editions.md` |
-| [Заключения и возражения](wiki/Statements-and-Concerns.md) | `docs/wiki/Statements-and-Concerns.md` |
-| [Версии и релизы](wiki/Versions-and-Releases.md) | `docs/wiki/Versions-and-Releases.md` |
+| [Профили и описание объекта](wiki/Object-ID-Profile.md) | `wiki:profiles` |
+| [Тиражи и активация](wiki/Editions.md) | `wiki:editions` |
+| [Заключения и возражения](wiki/Statements-and-Concerns.md) | `wiki:concerns` |
+| [Версии и релизы](wiki/Versions-and-Releases.md) | `wiki:versions` |
 
 **Для разных читателей**
 
-| Английский оригинал | Скопируйте после `PAGE =` |
+| Документ | `PAGE` |
 | --- | --- |
-| [Я художник: зачем мне ODP?](wiki/For-Artists.md) | `docs/wiki/For-Artists.md` |
-| [Я покупатель: как проверить вещь?](wiki/For-Buyers.md) | `docs/wiki/For-Buyers.md` |
-| [Я выпускаю товары или тиражи](wiki/For-Brands.md) | `docs/wiki/For-Brands.md` |
-| [Я работаю с коллекцией или экспертизой](wiki/For-Museums.md) | `docs/wiki/For-Museums.md` |
+| [Я художник: зачем мне ODP?](wiki/For-Artists.md) | `wiki:artists` |
+| [Я покупатель: как проверить вещь?](wiki/For-Buyers.md) | `wiki:buyers` |
+| [Я выпускаю товары или тиражи](wiki/For-Brands.md) | `wiki:brands` |
+| [Я работаю с коллекцией или экспертизой](wiki/For-Museums.md) | `wiki:museums` |
 
 **Будущие версии**
 
-| Английский оригинал | Скопируйте после `PAGE =` |
+| Документ | `PAGE` |
 | --- | --- |
-| [Дорожная карта ODP](wiki/Roadmap.md) | `docs/wiki/Roadmap.md` |
-| [v0.8 — следующее поколение](wiki/V0.8.md) | `docs/wiki/V0.8.md` |
-| [v1.0 — цели стабильного стандарта](wiki/V1.0-Goals.md) | `docs/wiki/V1.0-Goals.md` |
-| [Будущие исследования](wiki/Future-Research.md) | `docs/wiki/Future-Research.md` |
+| [Дорожная карта ODP](wiki/Roadmap.md) | `wiki:roadmap` |
+| [v0.8 — следующее поколение](wiki/V0.8.md) | `wiki:v0.8` |
+| [v1.0 — цели стабильного стандарта](wiki/V1.0-Goals.md) | `wiki:v1.0` |
+| [Будущие исследования](wiki/Future-Research.md) | `wiki:research` |
 
 **Для разработчиков и агентов**
 
-| Английский оригинал | Скопируйте после `PAGE =` |
+| Документ | `PAGE` |
 | --- | --- |
-| [Первый тест разработчика](wiki/Developer-Quick-Start.md) | `docs/wiki/Developer-Quick-Start.md` |
-| [Карта источников для AI-агентов](wiki/Agent-Guide.md) | `docs/wiki/Agent-Guide.md` |
+| [Первый тест разработчика](wiki/Developer-Quick-Start.md) | `wiki:developer` |
+| [Карта источников для AI-агентов](wiki/Agent-Guide.md) | `wiki:agent` |
 
 </details>
 
 <details>
 <summary><strong>3. Другие публичные репозитории (7) и интерфейс сайта</strong></summary>
 
-Скопируйте ссылку из правой колонки в `PAGE`. Для других репозиториев согласуйте объём с сопровождающим; PR отправляется в соответствующий репозиторий. Swift Core — только после утверждения английского оригинала; Directory v0.6 — исторический материал.
+Скопируйте код из правой колонки в `PAGE`. Для других репозиториев согласуйте объём с сопровождающим; PR отправляется в соответствующий репозиторий. Swift Core — только после утверждения английского оригинала; Directory v0.6 — исторический материал.
 
-| Английский оригинал | Скопируйте после `PAGE =` |
+| Документ | `PAGE` |
 | --- | --- |
-| [Playground](https://github.com/object-digital-passport/playground/blob/main/README.md) | `https://github.com/object-digital-passport/playground/blob/main/README.md` |
-| [Research](https://github.com/object-digital-passport/research/blob/main/README.md) | `https://github.com/object-digital-passport/research/blob/main/README.md` |
-| [Design Kit](https://github.com/object-digital-passport/design-kit/blob/main/README.md) | `https://github.com/object-digital-passport/design-kit/blob/main/README.md` |
-| [Profile Directory](https://github.com/object-digital-passport/odp-profile-directory/blob/main/README.md) | `https://github.com/object-digital-passport/odp-profile-directory/blob/main/README.md` |
-| [Swift Core](https://github.com/object-digital-passport/swift-core/blob/main/README.md) | `https://github.com/object-digital-passport/swift-core/blob/main/README.md` |
-| [Directory v0.6](https://github.com/object-digital-passport/odp-directory-v0.6/blob/main/README.md) | `https://github.com/object-digital-passport/odp-directory-v0.6/blob/main/README.md` |
-| [Эталонный сайт](https://github.com/object-digital-passport/object-digital-passport.github.io/blob/main/README.md) | `https://github.com/object-digital-passport/object-digital-passport.github.io/blob/main/README.md` |
+| [Playground](https://github.com/object-digital-passport/playground/blob/main/README.md) | `repo:playground` |
+| [Research](https://github.com/object-digital-passport/research/blob/main/README.md) | `repo:research` |
+| [Design Kit](https://github.com/object-digital-passport/design-kit/blob/main/README.md) | `repo:design` |
+| [Profile Directory](https://github.com/object-digital-passport/odp-profile-directory/blob/main/README.md) | `repo:profiles` |
+| [Swift Core](https://github.com/object-digital-passport/swift-core/blob/main/README.md) | `repo:swift` |
+| [Directory v0.6](https://github.com/object-digital-passport/odp-directory-v0.6/blob/main/README.md) | `repo:directory` |
+| [Эталонный сайт](https://github.com/object-digital-passport/object-digital-passport.github.io/blob/main/README.md) | `repo:website` |
 
 [Перевод интерфейса сайта — отдельная задача #8](https://github.com/object-digital-passport/object-digital-passport.github.io/issues/8). Это перевод интерфейсных строк, не Markdown; следуйте инструкции задачи. Не включается в ALL по умолчанию.
 
@@ -126,14 +126,14 @@
 <details>
 <summary><strong>4. Важные отдельные задачи (4)</strong></summary>
 
-Скопируйте ссылку из правой колонки в `PAGE`.
+Скопируйте код из правой колонки в `PAGE`.
 
-| Английский оригинал | Скопируйте после `PAGE =` |
+| Документ | `PAGE` |
 | --- | --- |
-| [Дорожная карта проекта](https://github.com/object-digital-passport/specifications/issues/181) | `https://github.com/object-digital-passport/specifications/issues/181` |
-| [Чек-лист готовности v1.0](https://github.com/object-digital-passport/specifications/issues/202) | `https://github.com/object-digital-passport/specifications/issues/202` |
-| [Исследование NFC-меток](https://github.com/object-digital-passport/specifications/issues/119) | `https://github.com/object-digital-passport/specifications/issues/119` |
-| [Безопасность NFC и критерии релиза](https://github.com/object-digital-passport/specifications/issues/206) | `https://github.com/object-digital-passport/specifications/issues/206` |
+| [Дорожная карта проекта](https://github.com/object-digital-passport/specifications/issues/181) | `issue:181` |
+| [Чек-лист готовности v1.0](https://github.com/object-digital-passport/specifications/issues/202) | `issue:202` |
+| [Исследование NFC-меток](https://github.com/object-digital-passport/specifications/issues/119) | `issue:119` |
+| [Безопасность NFC и критерии релиза](https://github.com/object-digital-passport/specifications/issues/206) | `issue:206` |
 
 Перевод подготовьте отдельным текстом для проверки; публикацию в существующем Issue выполнит сопровождающий.
 
@@ -144,60 +144,60 @@
 
 **Участие и безопасность**
 
-| Английский оригинал | Скопируйте после `PAGE =` |
+| Документ | `PAGE` |
 | --- | --- |
-| [Руководство участника](CONTRIBUTING.md) | `docs/CONTRIBUTING.md` |
-| [Кодекс поведения](CODE_OF_CONDUCT.md) | `docs/CODE_OF_CONDUCT.md` |
-| [Безопасность](SECURITY.md) | `docs/SECURITY.md` |
+| [Руководство участника](CONTRIBUTING.md) | `doc:contribute` |
+| [Кодекс поведения](CODE_OF_CONDUCT.md) | `doc:conduct` |
+| [Безопасность](SECURITY.md) | `doc:security` |
 
 **Справочники и стандарт**
 
-| Английский оригинал | Скопируйте после `PAGE =` |
+| Документ | `PAGE` |
 | --- | --- |
-| [Технический словарь](GLOSSARY.md) | `docs/GLOSSARY.md` |
-| [Указатель документации](README.md) | `docs/README.md` |
-| [Спецификация (сложный документ)](../SPEC.md) | `SPEC.md` |
+| [Технический словарь](GLOSSARY.md) | `doc:glossary` |
+| [Указатель документации](README.md) | `doc:index` |
+| [Спецификация (сложный документ)](../SPEC.md) | `doc:spec` |
 
 Дополнительные документы из реестра переводов: согласуйте актуальность и объём перед работой. Некоторые материалы исторические; не выдавайте их за актуальную спецификацию.
 
 **Дополнительные файлы 1**
 
-| Английский оригинал | Скопируйте после `PAGE =` |
+| Документ | `PAGE` |
 | --- | --- |
-| [CHANGELOG.md](../CHANGELOG.md) | `CHANGELOG.md` |
-| [ANDROID_NTAG424DNA_TAGTAMPER.md](ANDROID_NTAG424DNA_TAGTAMPER.md) | `docs/ANDROID_NTAG424DNA_TAGTAMPER.md` |
-| [ANDROID_VERIFIER_MVP.md](ANDROID_VERIFIER_MVP.md) | `docs/ANDROID_VERIFIER_MVP.md` |
-| [EDITION_ISSUER_TOOL.md](EDITION_ISSUER_TOOL.md) | `docs/EDITION_ISSUER_TOOL.md` |
-| [EDITION_UNIT_KEYS.md](EDITION_UNIT_KEYS.md) | `docs/EDITION_UNIT_KEYS.md` |
+| [История изменений](../CHANGELOG.md) | `doc:changelog` |
+| [Руководство NTAG 424](ANDROID_NTAG424DNA_TAGTAMPER.md) | `doc:ntag424` |
+| [Android-верификатор](ANDROID_VERIFIER_MVP.md) | `doc:android` |
+| [Инструмент выпуска тиражей](EDITION_ISSUER_TOOL.md) | `doc:issuer` |
+| [Ключи экземпляров](EDITION_UNIT_KEYS.md) | `doc:edition` |
 
 **Дополнительные файлы 2**
 
-| Английский оригинал | Скопируйте после `PAGE =` |
+| Документ | `PAGE` |
 | --- | --- |
-| [EIP170_STRATEGY.md](EIP170_STRATEGY.md) | `docs/EIP170_STRATEGY.md` |
-| [GUIDE.md](GUIDE.md) | `docs/GUIDE.md` |
-| [ISSUER_NFC_FLOW.md](ISSUER_NFC_FLOW.md) | `docs/ISSUER_NFC_FLOW.md` |
-| [OBJECTID_PROFILE.md](OBJECTID_PROFILE.md) | `docs/OBJECTID_PROFILE.md` |
-| [ORG_NAMING_AND_SITE.md](ORG_NAMING_AND_SITE.md) | `docs/ORG_NAMING_AND_SITE.md` |
+| [Стратегия EIP-170](EIP170_STRATEGY.md) | `doc:eip170` |
+| [Историческое руководство](GUIDE.md) | `doc:guide` |
+| [Работа с NFC](ISSUER_NFC_FLOW.md) | `doc:nfc-flow` |
+| [Профиль Object ID](OBJECTID_PROFILE.md) | `doc:objectid` |
+| [Название и сайт организации](ORG_NAMING_AND_SITE.md) | `doc:org-naming` |
 
 **Дополнительные файлы 3**
 
-| Английский оригинал | Скопируйте после `PAGE =` |
+| Документ | `PAGE` |
 | --- | --- |
-| [PROTOCOL_TRACKS.md](PROTOCOL_TRACKS.md) | `docs/PROTOCOL_TRACKS.md` |
-| [RELEASE_v0.4.1.md](RELEASE_v0.4.1.md) | `docs/RELEASE_v0.4.1.md` |
-| [RELEASE_v0.6.md](RELEASE_v0.6.md) | `docs/RELEASE_v0.6.md` |
-| [REPOSITORY_LAYOUT.md](REPOSITORY_LAYOUT.md) | `docs/REPOSITORY_LAYOUT.md` |
-| [V0.3.md](V0.3.md) | `docs/V0.3.md` |
+| [Направления протокола](PROTOCOL_TRACKS.md) | `doc:tracks` |
+| [Релиз v0.4.1](RELEASE_v0.4.1.md) | `doc:v0.4.1-rel` |
+| [Релиз v0.6](RELEASE_v0.6.md) | `doc:v0.6-rel` |
+| [Структура репозитория](REPOSITORY_LAYOUT.md) | `doc:layout` |
+| [Версия v0.3](V0.3.md) | `doc:v0.3` |
 
 **Дополнительные файлы 4**
 
-| Английский оригинал | Скопируйте после `PAGE =` |
+| Документ | `PAGE` |
 | --- | --- |
-| [V0.4.md](V0.4.md) | `docs/V0.4.md` |
-| [V0.5.md](V0.5.md) | `docs/V0.5.md` |
-| [V0.6.md](V0.6.md) | `docs/V0.6.md` |
-| [VERSIONING_AND_RELEASES.md](VERSIONING_AND_RELEASES.md) | `docs/VERSIONING_AND_RELEASES.md` |
+| [Версия v0.4](V0.4.md) | `doc:v0.4` |
+| [Версия v0.5](V0.5.md) | `doc:v0.5` |
+| [Версия v0.6](V0.6.md) | `doc:v0.6` |
+| [Версии и релизы](VERSIONING_AND_RELEASES.md) | `doc:versioning` |
 
 </details>
 

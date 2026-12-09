@@ -11,10 +11,10 @@ Paste [the entire prompt](translation-prompt.md) into your AI assistant. Change 
 | What to translate | Prompt settings |
 | --- | --- |
 | One page chosen by the AI | `MODE = ONE`, `PAGE = AUTO` |
-| A specific document or Issue | `MODE = ONE`, `PAGE =` plus the path or URL from the catalogue below |
+| A specific document or Issue | `MODE = ONE`, catalogue code in `PAGE` |
 | The full core Specifications plan | `MODE = ALL`, `PAGE = AUTO` |
 
-Open a category in the [translation catalogue](#translation-catalogue). Copy the path from the table or the selected document's URL and replace `AUTO` on the `PAGE = AUTO` line. Leave the rest of the prompt unchanged. Other repositories and the website interface have separate rules explained in the catalogue.
+Open a category in the [translation catalogue](#translation-catalogue). Copy the short code from the right column in place of `AUTO`. For example, `PAGE = repo:research`. Leave the rest of the prompt unchanged. Other repositories and the website interface have separate rules explained in the catalogue.
 
 You can also translate manually: open the English original using its link. The AI checks existing translations and open PRs to avoid duplication. A short page may take 15–30 minutes including review.
 
@@ -34,16 +34,16 @@ In the PR, state the language, source page(s) and review status; use English for
 
 ## Translation catalogue
 
-All choices are grouped into five collapsed categories. Open the one you need. By default `ALL` covers 35 core items: 3 main pages, 22 Wiki pages, 4 Issues and 6 technical documents. Additional materials and other repositories require scope coordination.
+Open one of the five categories. Each document name links to the original. The short code in the `PAGE` column is the value to copy into the prompt. By default `ALL` covers 35 core items: 3 main pages, 22 Wiki pages, 4 Issues and 6 technical documents. Additional materials and other repositories require scope coordination.
 
 <details>
 <summary><strong>1. Main pages (3)</strong></summary>
 
-| English original | Copy after `PAGE =` |
+| Document | `PAGE` |
 | --- | --- |
-| [Project README](../README.md) | `README.md` |
-| [Organization profile](../.github/profile/README.md) | `.github/profile/README.md` |
-| [Translator guide](add-language.md) | `docs/add-language.md` |
+| [Project README](../README.md) | `main:project` |
+| [Organization profile](../.github/profile/README.md) | `main:org` |
+| [Translator guide](add-language.md) | `main:guide` |
 
 </details>
 
@@ -52,72 +52,72 @@ All choices are grouped into five collapsed categories. Open the one you need. B
 
 **Introduction and help**
 
-| English original | Copy after `PAGE =` |
+| Document | `PAGE` |
 | --- | --- |
-| [Welcome to ODP](wiki/Home.md) | `docs/wiki/Home.md` |
-| [Quick Start](wiki/Quick-Start.md) | `docs/wiki/Quick-Start.md` |
-| [FAQ](wiki/FAQ.md) | `docs/wiki/FAQ.md` |
-| [Plain-language glossary](wiki/Glossary.md) | `docs/wiki/Glossary.md` |
+| [Welcome to ODP](wiki/Home.md) | `wiki:home` |
+| [Quick Start](wiki/Quick-Start.md) | `wiki:start` |
+| [FAQ](wiki/FAQ.md) | `wiki:faq` |
+| [Plain-language glossary](wiki/Glossary.md) | `wiki:glossary` |
 
 **Passports and verification**
 
-| English original | Copy after `PAGE =` |
+| Document | `PAGE` |
 | --- | --- |
-| [Prepare and issue a passport](wiki/Issue-a-Passport.md) | `docs/wiki/Issue-a-Passport.md` |
-| [How Verification Works](wiki/How-Verification-Works.md) | `docs/wiki/How-Verification-Works.md` |
-| [Storage and Hosting](wiki/Storage-and-Hosting.md) | `docs/wiki/Storage-and-Hosting.md` |
-| [Physical protection and NFC](wiki/NFC-Seals.md) | `docs/wiki/NFC-Seals.md` |
+| [Prepare and issue a passport](wiki/Issue-a-Passport.md) | `wiki:issue` |
+| [How Verification Works](wiki/How-Verification-Works.md) | `wiki:verify` |
+| [Storage and Hosting](wiki/Storage-and-Hosting.md) | `wiki:storage` |
+| [Physical protection and NFC](wiki/NFC-Seals.md) | `wiki:nfc` |
 
 **Objects and profiles**
 
-| English original | Copy after `PAGE =` |
+| Document | `PAGE` |
 | --- | --- |
-| [Profiles and Object ID](wiki/Object-ID-Profile.md) | `docs/wiki/Object-ID-Profile.md` |
-| [Editions and activation](wiki/Editions.md) | `docs/wiki/Editions.md` |
-| [Statements and concerns](wiki/Statements-and-Concerns.md) | `docs/wiki/Statements-and-Concerns.md` |
-| [Versions and Releases](wiki/Versions-and-Releases.md) | `docs/wiki/Versions-and-Releases.md` |
+| [Profiles and Object ID](wiki/Object-ID-Profile.md) | `wiki:profiles` |
+| [Editions and activation](wiki/Editions.md) | `wiki:editions` |
+| [Statements and concerns](wiki/Statements-and-Concerns.md) | `wiki:concerns` |
+| [Versions and Releases](wiki/Versions-and-Releases.md) | `wiki:versions` |
 
 **For different readers**
 
-| English original | Copy after `PAGE =` |
+| Document | `PAGE` |
 | --- | --- |
-| [I am an artist: why use ODP?](wiki/For-Artists.md) | `docs/wiki/For-Artists.md` |
-| [I am a buyer: how do I check an object?](wiki/For-Buyers.md) | `docs/wiki/For-Buyers.md` |
-| [I make products or editions](wiki/For-Brands.md) | `docs/wiki/For-Brands.md` |
-| [I work with collections or expertise](wiki/For-Museums.md) | `docs/wiki/For-Museums.md` |
+| [I am an artist: why use ODP?](wiki/For-Artists.md) | `wiki:artists` |
+| [I am a buyer: how do I check an object?](wiki/For-Buyers.md) | `wiki:buyers` |
+| [I make products or editions](wiki/For-Brands.md) | `wiki:brands` |
+| [I work with collections or expertise](wiki/For-Museums.md) | `wiki:museums` |
 
 **Future versions**
 
-| English original | Copy after `PAGE =` |
+| Document | `PAGE` |
 | --- | --- |
-| [ODP Roadmap](wiki/Roadmap.md) | `docs/wiki/Roadmap.md` |
-| [v0.8 — next generation](wiki/V0.8.md) | `docs/wiki/V0.8.md` |
-| [v1.0 — stable standard goals](wiki/V1.0-Goals.md) | `docs/wiki/V1.0-Goals.md` |
-| [Future research](wiki/Future-Research.md) | `docs/wiki/Future-Research.md` |
+| [ODP Roadmap](wiki/Roadmap.md) | `wiki:roadmap` |
+| [v0.8 — next generation](wiki/V0.8.md) | `wiki:v0.8` |
+| [v1.0 — stable standard goals](wiki/V1.0-Goals.md) | `wiki:v1.0` |
+| [Future research](wiki/Future-Research.md) | `wiki:research` |
 
 **For developers and agents**
 
-| English original | Copy after `PAGE =` |
+| Document | `PAGE` |
 | --- | --- |
-| [Developer quick start](wiki/Developer-Quick-Start.md) | `docs/wiki/Developer-Quick-Start.md` |
-| [AI agent source map](wiki/Agent-Guide.md) | `docs/wiki/Agent-Guide.md` |
+| [Developer quick start](wiki/Developer-Quick-Start.md) | `wiki:developer` |
+| [AI agent source map](wiki/Agent-Guide.md) | `wiki:agent` |
 
 </details>
 
 <details>
 <summary><strong>3. Other public repositories (7) and website interface</strong></summary>
 
-Copy a URL from the right column into `PAGE`. Coordinate scope with maintainers for other repositories; open a PR in that repository. Swift Core is blocked until its English source is approved; Directory v0.6 is historical.
+Copy the code from the right column into `PAGE`. Coordinate scope with maintainers for other repositories; open a PR in that repository. Swift Core is blocked until its English source is approved; Directory v0.6 is historical.
 
-| English original | Copy after `PAGE =` |
+| Document | `PAGE` |
 | --- | --- |
-| [Playground](https://github.com/object-digital-passport/playground/blob/main/README.md) | `https://github.com/object-digital-passport/playground/blob/main/README.md` |
-| [Research](https://github.com/object-digital-passport/research/blob/main/README.md) | `https://github.com/object-digital-passport/research/blob/main/README.md` |
-| [Design Kit](https://github.com/object-digital-passport/design-kit/blob/main/README.md) | `https://github.com/object-digital-passport/design-kit/blob/main/README.md` |
-| [Profile Directory](https://github.com/object-digital-passport/odp-profile-directory/blob/main/README.md) | `https://github.com/object-digital-passport/odp-profile-directory/blob/main/README.md` |
-| [Swift Core](https://github.com/object-digital-passport/swift-core/blob/main/README.md) | `https://github.com/object-digital-passport/swift-core/blob/main/README.md` |
-| [Directory v0.6](https://github.com/object-digital-passport/odp-directory-v0.6/blob/main/README.md) | `https://github.com/object-digital-passport/odp-directory-v0.6/blob/main/README.md` |
-| [Reference website](https://github.com/object-digital-passport/object-digital-passport.github.io/blob/main/README.md) | `https://github.com/object-digital-passport/object-digital-passport.github.io/blob/main/README.md` |
+| [Playground](https://github.com/object-digital-passport/playground/blob/main/README.md) | `repo:playground` |
+| [Research](https://github.com/object-digital-passport/research/blob/main/README.md) | `repo:research` |
+| [Design Kit](https://github.com/object-digital-passport/design-kit/blob/main/README.md) | `repo:design` |
+| [Profile Directory](https://github.com/object-digital-passport/odp-profile-directory/blob/main/README.md) | `repo:profiles` |
+| [Swift Core](https://github.com/object-digital-passport/swift-core/blob/main/README.md) | `repo:swift` |
+| [Directory v0.6](https://github.com/object-digital-passport/odp-directory-v0.6/blob/main/README.md) | `repo:directory` |
+| [Reference website](https://github.com/object-digital-passport/object-digital-passport.github.io/blob/main/README.md) | `repo:website` |
 
 [Website interface translation — separate issue #8](https://github.com/object-digital-passport/object-digital-passport.github.io/issues/8). This covers interface strings, not Markdown; follow that issue. Not included in ALL by default.
 
@@ -126,14 +126,14 @@ Copy a URL from the right column into `PAGE`. Coordinate scope with maintainers 
 <details>
 <summary><strong>4. Important planning and research Issues (4)</strong></summary>
 
-Copy a URL from the right column into `PAGE`.
+Copy the code from the right column into `PAGE`.
 
-| English original | Copy after `PAGE =` |
+| Document | `PAGE` |
 | --- | --- |
-| [Product roadmap](https://github.com/object-digital-passport/specifications/issues/181) | `https://github.com/object-digital-passport/specifications/issues/181` |
-| [v1.0 readiness checklist](https://github.com/object-digital-passport/specifications/issues/202) | `https://github.com/object-digital-passport/specifications/issues/202` |
-| [NFC hardware research](https://github.com/object-digital-passport/specifications/issues/119) | `https://github.com/object-digital-passport/specifications/issues/119` |
-| [NFC security and release gates](https://github.com/object-digital-passport/specifications/issues/206) | `https://github.com/object-digital-passport/specifications/issues/206` |
+| [Product roadmap](https://github.com/object-digital-passport/specifications/issues/181) | `issue:181` |
+| [v1.0 readiness checklist](https://github.com/object-digital-passport/specifications/issues/202) | `issue:202` |
+| [NFC hardware research](https://github.com/object-digital-passport/specifications/issues/119) | `issue:119` |
+| [NFC security and release gates](https://github.com/object-digital-passport/specifications/issues/206) | `issue:206` |
 
 Prepare the translation separately for review; a maintainer updates the existing Issue.
 
@@ -144,60 +144,60 @@ Prepare the translation separately for review; a maintainer updates the existing
 
 **Contribution and safety**
 
-| English original | Copy after `PAGE =` |
+| Document | `PAGE` |
 | --- | --- |
-| [Contribution guide](CONTRIBUTING.md) | `docs/CONTRIBUTING.md` |
-| [Code of conduct](CODE_OF_CONDUCT.md) | `docs/CODE_OF_CONDUCT.md` |
-| [Security policy](SECURITY.md) | `docs/SECURITY.md` |
+| [Contribution guide](CONTRIBUTING.md) | `doc:contribute` |
+| [Code of conduct](CODE_OF_CONDUCT.md) | `doc:conduct` |
+| [Security policy](SECURITY.md) | `doc:security` |
 
 **Reference and standard**
 
-| English original | Copy after `PAGE =` |
+| Document | `PAGE` |
 | --- | --- |
-| [Technical glossary](GLOSSARY.md) | `docs/GLOSSARY.md` |
-| [Documentation index](README.md) | `docs/README.md` |
-| [Specification (advanced)](../SPEC.md) | `SPEC.md` |
+| [Technical glossary](GLOSSARY.md) | `doc:glossary` |
+| [Documentation index](README.md) | `doc:index` |
+| [Specification (advanced)](../SPEC.md) | `doc:spec` |
 
 Additional documents from the translation inventory: coordinate relevance and scope before translating. Some are historical; do not present them as current specification.
 
 **Additional files 1**
 
-| English original | Copy after `PAGE =` |
+| Document | `PAGE` |
 | --- | --- |
-| [CHANGELOG.md](../CHANGELOG.md) | `CHANGELOG.md` |
-| [ANDROID_NTAG424DNA_TAGTAMPER.md](ANDROID_NTAG424DNA_TAGTAMPER.md) | `docs/ANDROID_NTAG424DNA_TAGTAMPER.md` |
-| [ANDROID_VERIFIER_MVP.md](ANDROID_VERIFIER_MVP.md) | `docs/ANDROID_VERIFIER_MVP.md` |
-| [EDITION_ISSUER_TOOL.md](EDITION_ISSUER_TOOL.md) | `docs/EDITION_ISSUER_TOOL.md` |
-| [EDITION_UNIT_KEYS.md](EDITION_UNIT_KEYS.md) | `docs/EDITION_UNIT_KEYS.md` |
+| [Changelog](../CHANGELOG.md) | `doc:changelog` |
+| [NTAG 424 hardware guide](ANDROID_NTAG424DNA_TAGTAMPER.md) | `doc:ntag424` |
+| [Android verifier MVP](ANDROID_VERIFIER_MVP.md) | `doc:android` |
+| [Edition issuer tool](EDITION_ISSUER_TOOL.md) | `doc:issuer` |
+| [Edition unit keys](EDITION_UNIT_KEYS.md) | `doc:edition` |
 
 **Additional files 2**
 
-| English original | Copy after `PAGE =` |
+| Document | `PAGE` |
 | --- | --- |
-| [EIP170_STRATEGY.md](EIP170_STRATEGY.md) | `docs/EIP170_STRATEGY.md` |
-| [GUIDE.md](GUIDE.md) | `docs/GUIDE.md` |
-| [ISSUER_NFC_FLOW.md](ISSUER_NFC_FLOW.md) | `docs/ISSUER_NFC_FLOW.md` |
-| [OBJECTID_PROFILE.md](OBJECTID_PROFILE.md) | `docs/OBJECTID_PROFILE.md` |
-| [ORG_NAMING_AND_SITE.md](ORG_NAMING_AND_SITE.md) | `docs/ORG_NAMING_AND_SITE.md` |
+| [EIP-170 strategy](EIP170_STRATEGY.md) | `doc:eip170` |
+| [Historical guide](GUIDE.md) | `doc:guide` |
+| [Issuer NFC flow](ISSUER_NFC_FLOW.md) | `doc:nfc-flow` |
+| [Object ID profile](OBJECTID_PROFILE.md) | `doc:objectid` |
+| [Organization naming and site](ORG_NAMING_AND_SITE.md) | `doc:org-naming` |
 
 **Additional files 3**
 
-| English original | Copy after `PAGE =` |
+| Document | `PAGE` |
 | --- | --- |
-| [PROTOCOL_TRACKS.md](PROTOCOL_TRACKS.md) | `docs/PROTOCOL_TRACKS.md` |
-| [RELEASE_v0.4.1.md](RELEASE_v0.4.1.md) | `docs/RELEASE_v0.4.1.md` |
-| [RELEASE_v0.6.md](RELEASE_v0.6.md) | `docs/RELEASE_v0.6.md` |
-| [REPOSITORY_LAYOUT.md](REPOSITORY_LAYOUT.md) | `docs/REPOSITORY_LAYOUT.md` |
-| [V0.3.md](V0.3.md) | `docs/V0.3.md` |
+| [Protocol tracks](PROTOCOL_TRACKS.md) | `doc:tracks` |
+| [Release v0.4.1](RELEASE_v0.4.1.md) | `doc:v0.4.1-rel` |
+| [Release v0.6](RELEASE_v0.6.md) | `doc:v0.6-rel` |
+| [Repository layout](REPOSITORY_LAYOUT.md) | `doc:layout` |
+| [Version v0.3](V0.3.md) | `doc:v0.3` |
 
 **Additional files 4**
 
-| English original | Copy after `PAGE =` |
+| Document | `PAGE` |
 | --- | --- |
-| [V0.4.md](V0.4.md) | `docs/V0.4.md` |
-| [V0.5.md](V0.5.md) | `docs/V0.5.md` |
-| [V0.6.md](V0.6.md) | `docs/V0.6.md` |
-| [VERSIONING_AND_RELEASES.md](VERSIONING_AND_RELEASES.md) | `docs/VERSIONING_AND_RELEASES.md` |
+| [Version v0.4](V0.4.md) | `doc:v0.4` |
+| [Version v0.5](V0.5.md) | `doc:v0.5` |
+| [Version v0.6](V0.6.md) | `doc:v0.6` |
+| [Versioning and releases](VERSIONING_AND_RELEASES.md) | `doc:versioning` |
 
 </details>
 
