@@ -57,3 +57,7 @@ Treat the signed founder introduction as approved authored material, not a place
 ## Language navigation
 
 Where a document has multiple language versions, use a consistent language switcher. List English first, Russian second. The current language is bold plain text, not a link; other languages link to the corresponding document. Keep the add-language link on a separate line where present. Do not mark one language as active on a shared bilingual index. Preserve normative text and historical evidence.
+
+## Bilingual planning and single-page sources
+
+Keep English as the normative language of SPEC and the authoritative language of planning issues. Provide separate linked English and Russian pages for Wiki and ordinary documents. When a source has to remain one page (for example an Issue), keep the complete English original visible first and put the Russian translation in a collapsed `<details>` block with `<summary><strong>🇷🇺 Русский</strong></summary>`. Treat the translation as informative; never add requirements through translation. For task lists use non-interactive translated status markers or plain bullets, not a second set of GitHub checkboxes. Keep the English list as the single source of live completion status. Reconcile translations when source text or checklist status changes. Public roadmap summaries must link to the current English planning issues; do not duplicate authoritative acceptance criteria as a separately maintained checklist or confuse them with normative protocol rules.

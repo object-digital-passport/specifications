@@ -27,6 +27,13 @@
 - [Statements and concerns](Statements-and-Concerns.md)
 - [Versions and Releases](Versions-and-Releases.md)
 
+**Development and future versions**
+
+- [ODP Roadmap](Roadmap.md)
+- [v0.8 — next generation](V0.8.md)
+- [v1.0 — stable standard goals](V1.0-Goals.md)
+- [Future research](Future-Research.md)
+
 **Developers and AI agents**
 
 - [Developer quick start](Developer-Quick-Start.md)
@@ -58,6 +65,13 @@
 - [Профили и описание объекта](Object-ID-Profile-ru.md)
 - [Заключения и возражения](Statements-and-Concerns-ru.md)
 - [Версии и релизы](Versions-and-Releases-ru.md)
+
+**Развитие и будущие версии**
+
+- [Дорожная карта ODP](Roadmap-ru.md)
+- [v0.8 — следующее поколение](V0.8-ru.md)
+- [v1.0 — цели стабильного стандарта](V1.0-Goals-ru.md)
+- [Будущие исследования](Future-Research-ru.md)
 
 **Разработчики и AI-агенты**
 

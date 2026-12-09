@@ -27,6 +27,12 @@ This page routes researchers, developers and AI agents to evidence. It defines n
 | [Client](https://github.com/object-digital-passport/object-digital-passport.github.io) | Inspect exact client revision for shipped behavior. |
 | [Roadmap](https://github.com/object-digital-passport/specifications/issues/181) | Plans, not proof of implementation. |
 
+## Future versions and research
+
+[Roadmap](Roadmap.md) · [v0.8](V0.8.md) · [v1.0 goals](V1.0-Goals.md) · [Future research](Future-Research.md)
+
+English Issues [#181](https://github.com/object-digital-passport/specifications/issues/181) and [#202](https://github.com/object-digital-passport/specifications/issues/202) govern planning and stable-release criteria; #206 describes NFC research proposals. Russian translations are informative. Do not treat plans as normative rules or implementation evidence.
+
 ## Route specific questions
 
 | Question | Source |
