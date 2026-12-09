@@ -1,6 +1,6 @@
 # Storage and Hosting
 
-[Русский](Storage-and-Hosting-ru.md) · [Home](Home.md)
+**🇬🇧 English** · [🇷🇺 Русский](Storage-and-Hosting-ru.md) · [Home](Home.md)
 
 You may have a passport number, a photo on a website, and original documents on your computer. ODP does not require one company to store all of these. What matters is finding the original record and checking preserved files.
 

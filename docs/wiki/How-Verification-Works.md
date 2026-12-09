@@ -1,6 +1,6 @@
 # How Verification Works
 
-[Русский](How-Verification-Works-ru.md) · [Home](Home.md)
+**🇬🇧 English** · [🇷🇺 Русский](How-Verification-Works-ru.md) · [Home](Home.md)
 
 Suppose someone sends you a photograph of a painting and its passport. You need to answer two different questions: does this photo match the registered materials, and is the object in front of you the same painting? Digital checks can help with the first; the second requires examining the object.
 

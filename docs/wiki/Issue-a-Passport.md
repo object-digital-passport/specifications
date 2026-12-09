@@ -1,6 +1,6 @@
 # Prepare and issue a passport
 
-[Русский](Issue-a-Passport-ru.md) · [Home](Home.md)
+**🇬🇧 English** · [🇷🇺 Русский](Issue-a-Passport-ru.md) · [Home](Home.md)
 
 If you want information about your work or product to survive and be checkable independently of your website, register your profile once, then issue a passport for the object. You will need a wallet, an application that lets you authorize writes to the network.
 

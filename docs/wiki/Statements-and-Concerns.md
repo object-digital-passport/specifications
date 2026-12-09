@@ -1,6 +1,6 @@
 # Statements and concerns
 
-[Русский](Statements-and-Concerns-ru.md) · [Home](Home.md)
+**🇬🇧 English** · [🇷🇺 Русский](Statements-and-Concerns-ru.md) · [Home](Home.md)
 
 Imagine a museum receives a painting, and later examination reveals information absent from the original description. ODP lets a new statement exist beside the original record rather than replacing it.
 

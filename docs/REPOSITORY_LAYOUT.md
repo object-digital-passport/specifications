@@ -1,5 +1,7 @@
 # Repository layout
 
+**🇬🇧 English** · [🇷🇺 Русский](ru/REPOSITORY_LAYOUT.md)
+
 This repository is **the protocol**: the specification, the contracts that implement it, and
 the schema and vectors that make it checkable. The reference website is a separate repository.
 

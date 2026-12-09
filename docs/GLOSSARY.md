@@ -1,5 +1,7 @@
 # Glossary — ODP 0.7, ABI `0.7-redesign-8`
 
+**🇬🇧 English** · [🇷🇺 Русский](ru/GLOSSARY.md)
+
 Informative. [SPEC.md](../SPEC.md) is normative; where this page and SPEC disagree, SPEC wins.
 Terms from v0.6 guides and from the sealed ABI6 audit package are marked where they no longer apply.
 Nothing here asserts that a generation is deployed or that any check is implemented in a client.

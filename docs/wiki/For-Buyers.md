@@ -1,6 +1,6 @@
 # I am a buyer: how do I check an object?
 
-[Русский](For-Buyers-ru.md) · [Home](Home.md)
+**🇬🇧 English** · [🇷🇺 Русский](For-Buyers-ru.md) · [Home](Home.md)
 
 Imagine seeing collectible sneakers or a painting with an ODP QR code. You want to understand what is known about the object before paying.
 

@@ -1,6 +1,6 @@
 # Physical protection and NFC
 
-[Русский](NFC-Seals-ru.md) · [Home](Home.md)
+**🇬🇧 English** · [🇷🇺 Русский](NFC-Seals-ru.md) · [Home](Home.md)
 
 Imagine a QR sticker on a painting or box. Someone can photograph it and print a copy. That is why combining identification methods is useful rather than relying on a sticker alone.
 

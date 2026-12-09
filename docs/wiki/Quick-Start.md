@@ -1,6 +1,6 @@
 # Quick Start
 
-[Русский](Quick-Start-ru.md) · [Home](Home.md)
+**🇬🇧 English** · [🇷🇺 Русский](Quick-Start-ru.md) · [Home](Home.md)
 
 Someone gave you a digital passport number, for example with a purchase or an artwork. Reading it is rather like opening a public product information card. You do not need to create a profile or understand cryptocurrency.
 

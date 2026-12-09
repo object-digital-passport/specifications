@@ -1,6 +1,6 @@
 # I am an artist: why use ODP?
 
-[Русский](For-Artists-ru.md) · [Home](Home.md)
+**🇬🇧 English** · [🇷🇺 Русский](For-Artists-ru.md) · [Home](Home.md)
 
 You finish a painting, a series of photographs or a digital work. Years later it might be sold, gifted or acquired by a collection. You want information about it to survive.
 

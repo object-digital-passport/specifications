@@ -1,5 +1,7 @@
 # Кодекс поведения участника (Contributor Covenant)
 
+[🇬🇧 English](../CODE_OF_CONDUCT.md) · **🇷🇺 Русский**
+
 *Перевод для удобства; при расхождениях ориентир — английский оригинал в [`../../../docs/CODE_OF_CONDUCT.md`](../../docs/CODE_OF_CONDUCT.md).*
 
 ## Наши обязательства

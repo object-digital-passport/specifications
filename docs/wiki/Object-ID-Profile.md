@@ -1,6 +1,6 @@
 # Profiles and Object ID
 
-[Русский](Object-ID-Profile-ru.md) · [Home](Home.md)
+**🇬🇧 English** · [🇷🇺 Русский](Object-ID-Profile-ru.md) · [Home](Home.md)
 
 When an artist, shop or museum creates a passport, readers need to distinguish the person or organization registering information from the described object. That is why profiles and passports have separate identifiers.
 
