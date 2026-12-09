@@ -1,6 +1,6 @@
 # ODP translation prompt
 
-Copy the code block into your AI assistant. Change the language on line 1. Leave ONE and AUTO for one available page, enter a source path for a particular page, or choose ALL for the entire agreed scope. Public repository access or source files are enough; no private credentials are required.
+Copy the whole code block into your AI assistant. Replace French with your language. For one page, leave MODE = ONE. For all agreed documents, change it to MODE = ALL. Leave PAGE = AUTO unless choosing a particular page. Public source files are enough; no private credentials are required.
 
 ```text
 TARGET_LANGUAGE = French (fr)
