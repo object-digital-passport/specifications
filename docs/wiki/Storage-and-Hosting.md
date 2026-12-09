@@ -6,7 +6,7 @@ You may have a passport number, a photo on a website, and original documents on 
 
 Think of a passport as a public registry card with supporting materials that can be stored separately.
 
-<p align="center"><img src="../assets/hash-verification-en.svg" width="550" alt="Polygon stores reference hashes. The application calculates hashes of data from online storage or .odpass and compares them with the corresponding registered hashes. A match confirms the checked data's integrity; a mismatch fails the check."></p>
+<p align="center"><img src="../assets/hash-verification-en.svg" width="550" alt="At registration the same prepared materials are hashed for Polygon and preserved in .odpass, completed after confirmation with the receipt and service files. Verification compares recomputed hashes with registered commitments; missing materials remain unchecked."></p>
 
 **The central principle of ODP:** it does not matter whether materials come from a website or an `.odpass` archive. The application recalculates hashes of the description and available committed files and compares them with the corresponding hashes on the blockchain. A match confirms integrity of the checked data; a mismatch fails the check. Missing materials remain unchecked.
 
@@ -19,6 +19,20 @@ In v0.7 the decision to publish a lighter photo copy is made before minting; its
 A conforming client checks hashes before using fetched materials, treats hosting addresses as untrusted and handles files safely. An unavailable host means no online copy found, not a change in registry status.
 
 Keep independent backups. A hash is not a backup and cannot reconstruct a file.
+
+## Inside an .odpass archive
+
+Before registration, the application prepares the full canonical description and original files and calculates their SHA-256 hashes. After confirmation, it adds the registration receipt and manifest to complete the archive without changing the prepared description or original files. The archive is a portable ZIP container, not a file stored on the blockchain.
+
+| File or folder | Contents |
+| --- | --- |
+| `passport.json` | Full canonical description, identification anchors and file hashes. Its `passportId` remains `null`. |
+| `generation.json` | Network, generation and contract identities. |
+| `receipt.json` | Assigned passport ID and registration transaction details. |
+| `manifest.json` | Payload paths, SHA-256 hashes and byte lengths. |
+| `files/` | Required original files, named by their SHA-256 hex digest; includes the committed preview if present and the address list for editions. |
+
+The archive is not a wallet backup. A hash cannot restore a lost file. The ZIP itself is not the registered description hash, and a receipt alone does not prove registration. [Exact format: SPEC §15](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#15-odpass-bundle) · [Bundle schemas and layout](https://github.com/object-digital-passport/specifications/tree/main/schema/bundle-0.7).
 
 ## Why a passport does not depend on one service
 
