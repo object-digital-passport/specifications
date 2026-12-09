@@ -1,54 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="550" height="895" viewBox="0 0 360 586" role="img" aria-labelledby="title desc">
-<title id="title">Hash registration and verification in ODP</title><desc id="desc">At registration, the same materials are preserved and hashed. After transaction confirmation the receipt and service files complete the .odpass archive. During verification hashes of available materials are recomputed and compared with registered commitments. Missing materials remain unchecked.</desc>
-<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L6 3.5 L0 7Z" fill="#8061b3"/></marker></defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="773" viewBox="0 0 340 478" role="img" aria-labelledby="title desc">
+<title id="title">Passport registration and verification</title><desc id="desc">At registration, the prepared description and files are hashed, the card and hashes are registered on Polygon, and the same materials are preserved in .odpass, with the receipt added after confirmation. When opening a passport by ID or archive, the application retrieves registered commitments from Polygon and available materials from the archive or website, recalculates their hashes and compares them with the corresponding registered commitments. Missing materials remain unchecked.</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L6 3.5L0 7Z" fill="#8061b3"/></marker></defs>
 <g font-family="Arial, sans-serif">
-<text x="180" y="16" font-size="11" font-weight="600" text-anchor="middle" fill="#8061b3">AT REGISTRATION</text>
-<rect x="8" y="27" width="344" height="46" rx="6" fill="#f0ebfb" stroke="#9272cb"/>
-<text x="180" y="46" font-size="14" font-weight="600" text-anchor="middle" fill="#34205e">Source materials</text>
-<text x="180" y="62" font-size="11" text-anchor="middle" fill="#34205e">Description, photos, documents</text>
-<path d="M180 73 V84 H89 V108" fill="none" stroke="#8061b3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M180 84 H271 V108" fill="none" stroke="#8061b3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<text x="89" y="101" font-size="10.5" text-anchor="middle" fill="#8061b3">SHA-256</text>
-<text x="271" y="101" font-size="10.5" text-anchor="middle" fill="#8061b3">Preserve originals</text>
-<rect x="8" y="108" width="162" height="56" rx="6" fill="#e2d9fa" stroke="#9272cb"/>
-<text x="89" y="126" font-size="14" font-weight="600" text-anchor="middle" fill="#34205e">Polygon</text>
-<text x="89" y="142" font-size="11" text-anchor="middle" fill="#34205e">Card and reference</text>
-<text x="89" y="155" font-size="11" text-anchor="middle" fill="#34205e">hashes registered</text>
-<rect x="190" y="108" width="162" height="56" rx="6" fill="#f0ebfb" stroke="#9272cb"/>
-<text x="271" y="126" font-size="13" font-weight="600" text-anchor="middle" fill="#34205e">Same materials</text>
-<text x="271" y="142" font-size="11" text-anchor="middle" fill="#34205e">Unchanged description</text>
-<text x="271" y="155" font-size="11" text-anchor="middle" fill="#34205e">and original files</text>
-<path d="M89 164 V190 H180 V208" fill="none" stroke="#8061b3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M271 164 V190 H180" fill="none" stroke="#8061b3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="180" y="181" font-size="10.5" text-anchor="middle" fill="#8061b3">After confirmation: receipt</text>
-<rect x="8" y="208" width="344" height="51" rx="6" fill="#f0ebfb" stroke="#9272cb"/>
-<text x="180" y="227" font-size="14" font-weight="600" text-anchor="middle" fill="#34205e">.odpass archive</text>
-<text x="180" y="242" font-size="11" text-anchor="middle" fill="#34205e">Materials + service files</text>
-<text x="180" y="254" font-size="10" text-anchor="middle" fill="#34205e">Keep or share the archive</text>
-<g transform="translate(0 104)">
-<path d="M8 178 H352" fill="none" stroke="#9272cb" stroke-opacity=".35" stroke-dasharray="4 4"/>
-<text x="180" y="200" font-size="11" font-weight="600" text-anchor="middle" fill="#8061b3">AT VERIFICATION</text>
-<rect x="8" y="213" width="222" height="46" rx="6" fill="#f0ebfb" stroke="#9272cb"/>
-<text x="119" y="232" font-size="13" font-weight="600" text-anchor="middle" fill="#34205e">Retrieved materials</text>
-<text x="119" y="248" font-size="11" text-anchor="middle" fill="#34205e">Website or .odpass archive</text>
-<rect x="242" y="213" width="110" height="46" rx="6" fill="#e2d9fa" stroke="#9272cb"/>
-<text x="297" y="232" font-size="12" font-weight="600" text-anchor="middle" fill="#34205e">Reference</text>
-<text x="297" y="248" font-size="12" text-anchor="middle" fill="#34205e">hashes</text>
-<path d="M119 259 V293" fill="none" stroke="#8061b3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<text x="130" y="280" font-size="10.5" text-anchor="start" fill="#8061b3">SHA-256</text>
-<rect x="8" y="293" width="222" height="39" rx="6" fill="#f0ebfb" stroke="#9272cb"/>
-<text x="119" y="317" font-size="13" font-weight="600" text-anchor="middle" fill="#34205e">Calculated hashes</text>
-<path d="M119 332 V354" fill="none" stroke="#8061b3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M297 259 V354" fill="none" stroke="#8061b3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<rect x="8" y="354" width="344" height="38" rx="6" fill="#e2d9fa" stroke="#9272cb"/>
-<text x="180" y="378" font-size="14" font-weight="600" text-anchor="middle" fill="#34205e">Compare hashes</text>
-<path d="M180 392 V404 H89 V416" fill="none" stroke="#8061b3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M180 404 H271 V416" fill="none" stroke="#8061b3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<rect x="8" y="416" width="162" height="44" rx="6" fill="#e1f3e7" stroke="#6b9b7a"/>
-<text x="89" y="434" font-size="13" font-weight="600" text-anchor="middle" fill="#235637">Match</text>
-<text x="89" y="449" font-size="10.5" text-anchor="middle" fill="#235637">Integrity confirmed</text>
-<rect x="190" y="416" width="162" height="44" rx="6" fill="#fae8e5" stroke="#b8776d"/>
-<text x="271" y="434" font-size="13" font-weight="600" text-anchor="middle" fill="#873c33">Mismatch</text>
-<text x="271" y="449" font-size="10.5" text-anchor="middle" fill="#873c33">Integrity check failed</text>
-<text x="180" y="475" font-size="10" text-anchor="middle" fill="#8061b3">Missing materials remain unchecked</text>
-</g></g></svg>
+<text x="170" y="16" font-size="11" font-weight="600" text-anchor="middle" fill="#8061b3">PASSPORT REGISTRATION</text>
+<rect x="8" y="28" width="324" height="44" rx="6" fill="#f0ebfb" stroke="#9272cb"/>
+<text x="170" y="46" font-size="13" font-weight="600" text-anchor="middle" fill="#34205e">Object description and files</text>
+<text x="170" y="61" font-size="11" text-anchor="middle" fill="#34205e">Source materials</text>
+<path d="M170 72 V85 H84 V112" stroke="#8061b3" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M170 85 H256 V112" stroke="#8061b3" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="84" y="103" font-size="11" text-anchor="middle" fill="#8061b3">Calculate hashes</text>
+<text x="256" y="103" font-size="11" text-anchor="middle" fill="#8061b3">Preserve materials</text>
+<rect x="8" y="112" width="152" height="60" rx="6" fill="#e2d9fa" stroke="#9272cb"/>
+<text x="84" y="131" font-size="14" font-weight="600" text-anchor="middle" fill="#34205e">Polygon</text>
+<text x="84" y="147" font-size="11" text-anchor="middle" fill="#34205e">Passport ID, card</text>
+<text x="84" y="160" font-size="11" text-anchor="middle" fill="#34205e">and hashes</text>
+<rect x="180" y="112" width="152" height="60" rx="6" fill="#f0ebfb" stroke="#9272cb"/>
+<text x="256" y="131" font-size="14" font-weight="600" text-anchor="middle" fill="#34205e">.odpass</text>
+<text x="256" y="147" font-size="11" text-anchor="middle" fill="#34205e">Description, files</text>
+<text x="256" y="160" font-size="11" text-anchor="middle" fill="#34205e">and receipt</text>
+<path d="M8 190 H332" stroke="#9272cb" stroke-opacity=".5" stroke-dasharray="4 4"/>
+<text x="170" y="210" font-size="11" font-weight="600" text-anchor="middle" fill="#8061b3">PASSPORT VERIFICATION</text>
+<rect x="8" y="222" width="324" height="36" rx="6" fill="none" stroke="#9272cb"/>
+<text x="170" y="244" font-size="13" font-weight="600" text-anchor="middle" fill="#8061b3">Open a passport by ID or archive</text>
+<path d="M170 258 V271 H84 V290" stroke="#8061b3" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M170 271 H256 V290" stroke="#8061b3" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="8" y="290" width="152" height="58" rx="6" fill="#e2d9fa" stroke="#9272cb"/>
+<text x="84" y="307" font-size="11" font-weight="600" text-anchor="middle" fill="#34205e">Read from Polygon</text>
+<text x="84" y="322" font-size="11" text-anchor="middle" fill="#34205e">Registered</text>
+<text x="84" y="336" font-size="11" text-anchor="middle" fill="#34205e">passport hashes</text>
+<rect x="180" y="290" width="152" height="58" rx="6" fill="#f0ebfb" stroke="#9272cb"/>
+<text x="256" y="307" font-size="11" font-weight="600" text-anchor="middle" fill="#34205e">Retrieve materials</text>
+<text x="256" y="322" font-size="11" text-anchor="middle" fill="#34205e">From archive or website</text>
+<text x="256" y="336" font-size="11" text-anchor="middle" fill="#34205e">Recalculate their hashes</text>
+<path d="M84 348 V368" stroke="#8061b3" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M256 348 V368" stroke="#8061b3" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="8" y="368" width="324" height="37" rx="6" fill="#e2d9fa" stroke="#9272cb"/>
+<text x="170" y="383" font-size="11" font-weight="600" text-anchor="middle" fill="#34205e">Application compares</text>
+<text x="170" y="397" font-size="11" text-anchor="middle" fill="#34205e">Registered and recalculated hashes</text>
+<path d="M170 405 V415 H84 V425" stroke="#8061b3" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M170 415 H256 V425" stroke="#8061b3" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="8" y="425" width="152" height="25" rx="6" fill="#e1f3e7" stroke="#6b9b7a"/>
+<text x="84" y="441" font-size="11" font-weight="600" text-anchor="middle" fill="#235637">Match</text>
+<rect x="180" y="425" width="152" height="25" rx="6" fill="#fae8e5" stroke="#b8776d"/>
+<text x="256" y="441" font-size="11" font-weight="600" text-anchor="middle" fill="#873c33">Mismatch</text>
+<text x="170" y="468" font-size="10" text-anchor="middle" fill="#8061b3">Missing materials remain unchecked</text>
+</g></svg>
