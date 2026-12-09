@@ -41,7 +41,9 @@ We separate the standard from any particular service: developers can build their
 
 An artist, brand, professional or museum describes an object. At registration the registry assigns a passport ID and stores a short card, issuer information, date and digital fingerprints (hashes) of the data.
 
-<p align="center"><img src="docs/assets/hash-verification-en.svg" width="550" alt="Polygon stores reference hashes. The application calculates hashes of data from online storage or .odpass and compares them with the corresponding registered hashes. A match confirms the checked data's integrity; a mismatch fails the check."></p>
+<p align="center"><img src="docs/assets/hash-verification-en.svg" width="550" alt="At registration, the same materials are hashed for Polygon and preserved in .odpass, completed with the receipt after confirmation. Verification compares recomputed hashes with registered commitments."></p>
+
+Before registration, the application hashes the prepared description and files. After confirmation, it completes the `.odpass` archive with the same materials, the receipt and service files. [What is inside the archive?](docs/wiki/Storage-and-Hosting.md#inside-an-odpass-archive)
 
 **The central principle of ODP:** it does not matter whether materials come from a website or an `.odpass` archive. The application recalculates hashes of the description and available committed files and compares them with the corresponding hashes on the blockchain. A match confirms integrity of the checked data; a mismatch fails the check. Missing materials remain unchecked.
 

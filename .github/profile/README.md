@@ -174,7 +174,9 @@ The public registry holds a short object card, registration date, issuer identif
 
 Detailed descriptions, photographs and other materials can be kept separately, on independent hosting or in a portable `.odpass` archive. The archive provides a way to preserve and hand over the full description and original materials yourself. It is not required to read the public card.
 
-<p align="center"><img src="https://github.com/object-digital-passport/specifications/blob/main/docs/assets/hash-verification-en.svg" width="550" alt="Polygon stores reference hashes. The application calculates hashes of data from online storage or .odpass and compares them with the corresponding registered hashes. A match confirms the checked data's integrity; a mismatch fails the check."></p>
+<p align="center"><img src="https://github.com/object-digital-passport/specifications/blob/main/docs/assets/hash-verification-en.svg" width="550" alt="At registration, the same materials are hashed for Polygon and preserved in .odpass, completed with the receipt after confirmation. Verification compares recomputed hashes with registered commitments."></p>
+
+Before registration, the application hashes the prepared description and files. After confirmation, it completes the `.odpass` archive with the same materials, the receipt and service files. [What is inside the archive?](https://github.com/object-digital-passport/specifications/blob/main/docs/wiki/Storage-and-Hosting.md#inside-an-odpass-archive)
 
 **The central principle of ODP:** it does not matter whether materials come from a website or an `.odpass` archive. The application recalculates hashes of the description and available committed files and compares them with the corresponding hashes on the blockchain. A match confirms integrity of the checked data; a mismatch fails the check. Missing materials remain unchecked.
 
