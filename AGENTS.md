@@ -17,6 +17,10 @@ English SPEC is normative; translations and Wiki are informative. v0.7 ABI 0.7-r
 
 Keep approved source/build evidence, schemas, manifests and vectors unchanged during editorial work. Do not rewrite founder-approved text without approval. Never add editorial commentary, fact-check annotations, disclaimers attributed to the founder, or new first-person assertions to or alongside the signed founder text without explicit approval. Raise factual concerns privately in the review and request approval for any substantive correction before publication. Keep internal review, migration and publication notes out of reader-facing pages. Preserve factual technical limitations and user safety guidance in their appropriate documentation sections. Do not merge, deploy, sign, broadcast, publish to the live Wiki or change main without separate explicit authorization. Never request wallet secrets. Test vectors contain public test secrets only.
 
+## Translation contributions
+
+Use [translator guide](docs/add-language.md), [AI prompt](docs/translation-prompt.md) and [translation register](docs/TRANSLATIONS.md). Register every new locale and exact source fingerprint, preserve identifiers and author voice, keep English authoritative, and never mark human review complete on behalf of AI. Run `node --test tools/check-translations.test.mjs` and `node tools/check-translations.mjs --all` for translation changes.
+
 ## Local checks
 
 Node.js >=22.10; run from chain/:

@@ -117,8 +117,12 @@ jobs:
           node-version: 22
       # Full parity doubles the surface where a translation can quietly fall behind.
       # docs/TRANSLATIONS.md records what is translated; this enforces that record.
-      - name: Check docs/ru against docs/TRANSLATIONS.md
+      - name: Test multilingual translation checker
+        run: node --test tools/check-translations.test.mjs
+      - name: Check all registered translation locales
         run: node tools/check-translations.mjs --all
+      - name: Check Wiki catalogue and language navigation
+        run: node docs/check-wiki.mjs
 
   spec-site:
     name: spec site builds
