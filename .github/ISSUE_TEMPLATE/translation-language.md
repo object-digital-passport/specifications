@@ -11,15 +11,39 @@ labels: []
 
 [Translator guide](https://github.com/object-digital-passport/specifications/blob/main/docs/add-language.md) · [AI translation prompt](https://github.com/object-digital-passport/specifications/blob/main/docs/translation-prompt.md)
 
-Track progress in this single issue. Check an item only when its reviewed translation is published. Add source revision, target path, stage and PR link in the progress table; reopen an item if its source changes and the translation needs updating. Agree on the actual scope with a maintainer; one small contribution is welcome.
+## Start here
 
-## 1 — Entry pages
+1. Comment with the page you want to take, or say you want to translate all remaining agreed documents. Check claims and open PRs first.
+2. Use the AI prompt in ONE or ALL mode, or translate manually. Start with one short reader page if you are unsure.
+3. Post the translated Markdown here (source link/revision and review status), or open a PR. A maintainer can handle the technical steps.
+
+**Next available page:** check the progress table and expand the first relevant group. If uncertain, ask here; no need to translate the whole project.
+
+## Progress
+
+| Document / batch | English source revision | Target path | Stage | Reviewer / PR |
+| --- | --- | --- | --- | --- |
+| | | | Not started | |
+
+Stages: Not started → In progress → Draft ready → Human review → Published. Needs update is used when the English source changes. The checkbox list tracks publication, not AI output.
+
+Do not mark AI drafts as reviewed. Maintainers or agents prepare file registration, navigation and checks; volunteers can post translated Markdown in this issue instead of a PR. Record actual automated check results and human review before publication. Register accepted Specifications files and exact English source fingerprints in docs/TRANSLATIONS.md.
+
+## Full translation checklist
+
+Expand the groups below. Check an item only after human review and publication. Reopen it if the source changes and needs review.
+
+<details>
+<summary><strong>1 — Entry pages</strong></summary>
 
 - [ ] Organization profile (`specifications/.github/profile/README.md`; live copy maintained separately)
 - [ ] Specifications `README.md`
 - [ ] `docs/add-language.md`
 
-## 2 — Reader Wiki
+</details>
+
+<details>
+<summary><strong>2 — Reader Wiki</strong></summary>
 
 - [ ] `docs/wiki/Home.md`
 - [ ] `docs/wiki/Quick-Start.md`
@@ -38,7 +62,10 @@ Track progress in this single issue. Check an item only when its reviewed transl
 - [ ] `docs/wiki/For-Museums.md`
 - [ ] `docs/wiki/Glossary.md`
 
-## 3 — Future versions and planning
+</details>
+
+<details>
+<summary><strong>3 — Future versions and planning</strong></summary>
 
 - [ ] `docs/wiki/Roadmap.md`
 - [ ] `docs/wiki/V0.8.md`
@@ -49,7 +76,10 @@ Track progress in this single issue. Check an item only when its reviewed transl
 - [ ] Hardware research Issue #119 (collapsed translation; English tasks remain authoritative)
 - [ ] NFC research and release-gate Issue #206 (collapsed translation; English tasks remain authoritative)
 
-## 4 — Technical guides
+</details>
+
+<details>
+<summary><strong>4 — Technical guides</strong></summary>
 
 - [ ] `docs/wiki/Developer-Quick-Start.md`
 - [ ] `docs/wiki/Agent-Guide.md`
@@ -60,7 +90,10 @@ Track progress in this single issue. Check an item only when its reviewed transl
 - [ ] `docs/README.md`
 - [ ] `SPEC.md` (informative translation; English remains normative)
 
-## 5 — Further material
+</details>
+
+<details>
+<summary><strong>5 — Further material</strong></summary>
 
 Coordinate the following public repository entry pages with maintainers; start with one README. These are optional scope items, not a requirement for every contributor. Record the source repository and commit, target path, review status and PR in this language's tracker. Do not duplicate translation trackers, and do not add private-repository details here.
 
@@ -75,20 +108,12 @@ Coordinate the following public repository entry pages with maintainers; start w
 
 Specifications' file register covers this repository only. Track other repositories in the progress table and use their own review and publication processes. For translated Issues record the English source snapshot, review and publication date. Keep the live English task checkboxes as the only interactive completion controls. Separate GitHub Wiki publication is a maintainer task; repository Wiki checks do not confirm a live Wiki sync.
 
-## Progress
-
-| Document / batch | English source revision | Target path | Stage | Reviewer / PR |
-| --- | --- | --- | --- | --- |
-| | | | Not started | |
-
-Stages: Not started → In progress → Draft ready → Human review → Published. Needs update is used when the English source changes. The checkbox list tracks publication, not AI output.
-
-Do not mark AI drafts as reviewed. Link actual automated check results and human review in the PR. Register each accepted file and exact English source fingerprint in docs/TRANSLATIONS.md. The checker supports additional canonical locales without code changes.
+</details>
 
 <details>
 <summary><strong>🇷🇺 Русский — как пользоваться</strong></summary>
 
-Одна задача на язык. Отмечайте пункт только после проверки человеком и публикации перевода. В таблице фиксируйте документ, редакцию английского оригинала, путь перевода, текущий этап и ссылку на PR или проверяющего. При изменении оригинала снимите отметку с затронутого пункта, если требуется обновление. Начинать можно с одной страницы.
+Выберите одну страницу (ONE) или весь согласованный объём (ALL) в промпте. Напишите, что берёте в работу. Готовый перевод можно прикрепить к комментарию без Git. Одна задача на язык. Отмечайте пункт только после проверки человеком и публикации перевода. В таблице фиксируйте документ, редакцию английского оригинала, путь перевода, текущий этап и ссылку на PR или проверяющего. При изменении оригинала снимите отметку с затронутого пункта, если требуется обновление. Начинать можно с одной страницы.
 
 Этапы: не начато → в работе → черновик готов → проверка человеком → опубликовано. Отдельный этап «требуется обновление» используется при изменении оригинала.
 

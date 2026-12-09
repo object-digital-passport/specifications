@@ -2,7 +2,7 @@
 
 English SPEC is normative. Other languages are informative; English planning issues control their requirements.
 
-This is the file inventory for all documentation languages in Specifications. The checker reads the table below. Each translated document has one row per locale, not one column per language. Add another row to register a new locale; no script changes are needed. Use a canonical BCP 47 locale (for example fr, pt-BR, zh-Hans or ar).
+This is the technical file inventory for all documentation languages in Specifications. Translators can start with the [short guide](add-language.md) and post a draft in their language issue; agents and maintainers handle this table and source fingerprints. The checker reads the table below. Each translated document has one row per locale, not one column per language. Add another row to register a new locale; no script changes are needed. Use a canonical BCP 47 locale (for example fr, pt-BR, zh-Hans or ar).
 
 ## Status and source revisions
 
