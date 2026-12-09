@@ -6,14 +6,68 @@
 
 ## 1. Переведите
 
-Вставьте весь промпт в ИИ-ассистент и замените язык в примере на свой.
+Вставьте [весь промпт](translation-prompt.md) в ИИ-ассистент. Измените язык в первой строке.
 
-| Настройка | Что переводить |
+**Хотите одну страницу?** Выберите её в таблице. Ссылки открывают английские оригиналы.
+
+| Страница | Скопируйте эту строку в промпт |
 | --- | --- |
-| `MODE = ONE` | Одну страницу. Оставьте `PAGE = AUTO` или укажите страницу. |
-| `MODE = ALL` | Всю оставшуюся документацию в рамках плана, с возможностью продолжить по частям. |
+| [Добро пожаловать в ODP](wiki/Home.md) | `PAGE = docs/wiki/Home.md` |
+| [Быстрый старт](wiki/Quick-Start.md) | `PAGE = docs/wiki/Quick-Start.md` |
+| [Вопросы и ответы](wiki/FAQ.md) | `PAGE = docs/wiki/FAQ.md` |
+| [Я художник: зачем мне ODP?](wiki/For-Artists.md) | `PAGE = docs/wiki/For-Artists.md` |
 
-Можно переводить вручную. Начните с короткой страницы в [Wiki для читателей](wiki/Home.md). Проверьте существующие переводы и открытые PR; ИИ сделает это за вас. Ориентир для короткой страницы — 15–30 минут с проверкой.
+Например, для перевода FAQ на испанский замените первые три строки промпта на:
+
+```text
+TARGET_LANGUAGE = Spanish
+MODE = ONE
+PAGE = docs/wiki/FAQ.md
+```
+
+Остальной промпт оставьте без изменений. Можно также вставить полную ссылку на английскую страницу после `PAGE =`.
+
+**Не хотите выбирать?** Оставьте `PAGE = AUTO` — ИИ сам найдёт следующую свободную страницу.
+
+**Хотите перевести всё?** Укажите `MODE = ALL` и `PAGE = AUTO`. ИИ обработает весь оставшийся объём по частям.
+
+<details>
+<summary><strong>Все страницы Wiki и основные документы (26)</strong></summary>
+
+| Страница (английский оригинал) | Значение после PAGE = |
+| --- | --- |
+| [Главная страница проекта](../README.md) | `README.md` |
+| [Профиль организации](../.github/profile/README.md) | `.github/profile/README.md` |
+| [Инструкция переводчика](add-language.md) | `docs/add-language.md` |
+| [Спецификация](../SPEC.md) | `SPEC.md` |
+| [Добро пожаловать в ODP](wiki/Home.md) | `docs/wiki/Home.md` |
+| [Быстрый старт](wiki/Quick-Start.md) | `docs/wiki/Quick-Start.md` |
+| [Подготовить и выпустить паспорт](wiki/Issue-a-Passport.md) | `docs/wiki/Issue-a-Passport.md` |
+| [Как работает проверка](wiki/How-Verification-Works.md) | `docs/wiki/How-Verification-Works.md` |
+| [Хранение и публикация](wiki/Storage-and-Hosting.md) | `docs/wiki/Storage-and-Hosting.md` |
+| [Физическая защита и NFC](wiki/NFC-Seals.md) | `docs/wiki/NFC-Seals.md` |
+| [Профили и описание объекта](wiki/Object-ID-Profile.md) | `docs/wiki/Object-ID-Profile.md` |
+| [Тиражи и активация](wiki/Editions.md) | `docs/wiki/Editions.md` |
+| [Заключения и возражения](wiki/Statements-and-Concerns.md) | `docs/wiki/Statements-and-Concerns.md` |
+| [Версии и релизы](wiki/Versions-and-Releases.md) | `docs/wiki/Versions-and-Releases.md` |
+| [Вопросы и ответы](wiki/FAQ.md) | `docs/wiki/FAQ.md` |
+| [Первый тест разработчика](wiki/Developer-Quick-Start.md) | `docs/wiki/Developer-Quick-Start.md` |
+| [Карта источников для AI-агентов](wiki/Agent-Guide.md) | `docs/wiki/Agent-Guide.md` |
+| [Я художник: зачем мне ODP?](wiki/For-Artists.md) | `docs/wiki/For-Artists.md` |
+| [Я покупатель: как проверить вещь?](wiki/For-Buyers.md) | `docs/wiki/For-Buyers.md` |
+| [Я выпускаю товары или тиражи](wiki/For-Brands.md) | `docs/wiki/For-Brands.md` |
+| [Я работаю с коллекцией или экспертизой](wiki/For-Museums.md) | `docs/wiki/For-Museums.md` |
+| [Словарь простыми словами](wiki/Glossary.md) | `docs/wiki/Glossary.md` |
+| [Дорожная карта ODP](wiki/Roadmap.md) | `docs/wiki/Roadmap.md` |
+| [v0.8 — следующее поколение](wiki/V0.8.md) | `docs/wiki/V0.8.md` |
+| [v1.0 — цели стабильного стандарта](wiki/V1.0-Goals.md) | `docs/wiki/V1.0-Goals.md` |
+| [Будущие исследования](wiki/Future-Research.md) | `docs/wiki/Future-Research.md` |
+
+Для других документов и задач используйте ссылку на английский оригинал из [плана переводов](../.github/ISSUE_TEMPLATE/translation-language.md). ИИ проверит, входит ли документ в объём переводов.
+
+</details>
+
+Можно переводить вручную. ИИ проверяет существующие переводы и открытые PR, чтобы не повторять работу. Ориентир для короткой страницы — 15–30 минут с проверкой.
 
 ## 2. Проверьте перевод
 

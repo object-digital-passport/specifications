@@ -6,14 +6,68 @@
 
 ## 1. Translate
 
-Paste the entire prompt into your AI assistant and replace the example language with yours.
+Paste [the entire prompt](translation-prompt.md) into your AI assistant. Change the language on the first line.
 
-| Setting | What to translate |
+**Want one page?** Choose it below. Links open the English originals.
+
+| Page | Copy this line into the prompt |
 | --- | --- |
-| `MODE = ONE` | One page. Leave `PAGE = AUTO` or specify a page. |
-| `MODE = ALL` | All remaining in-scope documentation, in resumable batches. |
+| [Welcome to ODP](wiki/Home.md) | `PAGE = docs/wiki/Home.md` |
+| [Quick Start](wiki/Quick-Start.md) | `PAGE = docs/wiki/Quick-Start.md` |
+| [FAQ](wiki/FAQ.md) | `PAGE = docs/wiki/FAQ.md` |
+| [I am an artist: why use ODP?](wiki/For-Artists.md) | `PAGE = docs/wiki/For-Artists.md` |
 
-You can also translate manually. Start with a short page in [the reader Wiki](wiki/Home.md). Check existing translations and open PRs first; the AI does this for you. A short page may take 15–30 minutes including review.
+For example, to translate the FAQ into Spanish, replace the first three lines of the prompt with:
+
+```text
+TARGET_LANGUAGE = Spanish
+MODE = ONE
+PAGE = docs/wiki/FAQ.md
+```
+
+Leave the rest of the prompt unchanged. You can also paste the full English page URL after `PAGE =`.
+
+**Prefer not to choose?** Leave `PAGE = AUTO` — the AI finds the next available page.
+
+**Want to translate everything?** Set `MODE = ALL` and `PAGE = AUTO`. The AI handles the remaining in-scope documents in batches.
+
+<details>
+<summary><strong>All Wiki pages and main documents (26)</strong></summary>
+
+| Page (English original) | Value after PAGE = |
+| --- | --- |
+| [Project README](../README.md) | `README.md` |
+| [Organization profile](../.github/profile/README.md) | `.github/profile/README.md` |
+| [Translator guide](add-language.md) | `docs/add-language.md` |
+| [Specification](../SPEC.md) | `SPEC.md` |
+| [Welcome to ODP](wiki/Home.md) | `docs/wiki/Home.md` |
+| [Quick Start](wiki/Quick-Start.md) | `docs/wiki/Quick-Start.md` |
+| [Prepare and issue a passport](wiki/Issue-a-Passport.md) | `docs/wiki/Issue-a-Passport.md` |
+| [How Verification Works](wiki/How-Verification-Works.md) | `docs/wiki/How-Verification-Works.md` |
+| [Storage and Hosting](wiki/Storage-and-Hosting.md) | `docs/wiki/Storage-and-Hosting.md` |
+| [Physical protection and NFC](wiki/NFC-Seals.md) | `docs/wiki/NFC-Seals.md` |
+| [Profiles and Object ID](wiki/Object-ID-Profile.md) | `docs/wiki/Object-ID-Profile.md` |
+| [Editions and activation](wiki/Editions.md) | `docs/wiki/Editions.md` |
+| [Statements and concerns](wiki/Statements-and-Concerns.md) | `docs/wiki/Statements-and-Concerns.md` |
+| [Versions and Releases](wiki/Versions-and-Releases.md) | `docs/wiki/Versions-and-Releases.md` |
+| [FAQ](wiki/FAQ.md) | `docs/wiki/FAQ.md` |
+| [Developer quick start](wiki/Developer-Quick-Start.md) | `docs/wiki/Developer-Quick-Start.md` |
+| [AI agent source map](wiki/Agent-Guide.md) | `docs/wiki/Agent-Guide.md` |
+| [I am an artist: why use ODP?](wiki/For-Artists.md) | `docs/wiki/For-Artists.md` |
+| [I am a buyer: how do I check an object?](wiki/For-Buyers.md) | `docs/wiki/For-Buyers.md` |
+| [I make products or editions](wiki/For-Brands.md) | `docs/wiki/For-Brands.md` |
+| [I work with collections or expertise](wiki/For-Museums.md) | `docs/wiki/For-Museums.md` |
+| [Plain-language glossary](wiki/Glossary.md) | `docs/wiki/Glossary.md` |
+| [ODP Roadmap](wiki/Roadmap.md) | `docs/wiki/Roadmap.md` |
+| [v0.8 — next generation](wiki/V0.8.md) | `docs/wiki/V0.8.md` |
+| [v1.0 — stable standard goals](wiki/V1.0-Goals.md) | `docs/wiki/V1.0-Goals.md` |
+| [Future research](wiki/Future-Research.md) | `docs/wiki/Future-Research.md` |
+
+For other documents and Issues, use the English source URL from the [translation scope](../.github/ISSUE_TEMPLATE/translation-language.md). The AI checks whether it is in scope.
+
+</details>
+
+You can also translate manually. The AI checks existing translations and open PRs to avoid duplication. A short page may take 15–30 minutes including review.
 
 ## 2. Check the translation
 
