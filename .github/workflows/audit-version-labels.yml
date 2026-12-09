@@ -1,0 +1,29 @@
+name: Audit version labels (read only)
+on:
+  push:
+    branches:
+      - audit/version-labels-20261209
+    paths:
+      - .github/workflows/audit-version-labels.yml
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Scan tracked text in public repositories
+        shell: bash
+        run: |
+          set -euo pipefail
+          tmp="$(mktemp -d)"
+          trap 'rm -rf "$tmp"' EXIT
+          for repo in specifications object-digital-passport.github.io .github swift-core odp-profile-directory odp-directory-v0.6 design-kit research playground; do
+            echo "REPO $repo"
+            if ! git clone --quiet --depth 1 "https://github.com/object-digital-passport/$repo.git" "$tmp/$repo"; then
+              echo "SCAN FAILED $repo"
+              continue
+            fi
+            git -C "$tmp/$repo" rev-parse HEAD
+            git -C "$tmp/$repo" grep -n -I -i -E '0[.]7-redesign-[0-9]+|abi[ _-]?[678]([^[:alnum:]]|$)|redesigned generation' -- . ':!*.lock' ':!package-lock.json' ':!*.svg' | cut -d: -f1-2 | sort -u || true
+            echo "END $repo"
+          done
