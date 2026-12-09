@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://github.com/object-digital-passport/specifications/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-24292f?style=flat-square" alt="License: MIT"></a>
   <a href="https://github.com/object-digital-passport/specifications/releases/tag/v0.7"><img src="https://img.shields.io/badge/Protocol-v0.7-0969da?style=flat-square" alt="Protocol: v0.7"></a>
-  <a href="https://github.com/object-digital-passport/specifications/releases/tag/v0.7.1"><img src="https://img.shields.io/badge/Release-v0.7.1-6746a0?style=flat-square" alt="Pre-release: v0.7.1"></a>
+  <a href="https://github.com/object-digital-passport/specifications/releases/tag/v0.7.1"><img src="https://img.shields.io/badge/Release-v0.7.1-6746a0?style=flat-square" alt="Release: v0.7.1"></a>
   <a href="https://github.com/object-digital-passport/specifications/blob/main/chain/generations.json"><img src="https://img.shields.io/badge/Network-Polygon%20Mainnet-8247e5?style=flat-square" alt="Network: Polygon Mainnet"></a>
   <a href="https://github.com/object-digital-passport/specifications/blob/main/SPEC.md"><img src="https://img.shields.io/badge/Standard-Open-555555?style=flat-square" alt="Standard: Open"></a>
 </p>
@@ -241,7 +241,7 @@ ODP is developed in the open. Records are already registered on Polygon mainnet,
 
 ### How releases work
 
-[v0.7.1](https://github.com/object-digital-passport/specifications/releases/tag/v0.7.1) is the current documentation and tooling pre-release (updated 9 December 2026); the deployed protocol remains v0.7.
+[v0.7.1](https://github.com/object-digital-passport/specifications/releases/tag/v0.7.1) is the current documentation and tooling release (9 December 2026); the deployed protocol remains v0.7.
 
 Before the stable release, we develop the protocol through generations. Additional intermediate versions may follow v0.8, depending on results and feedback. Changes to core rules require a new contract; profiles and passports of the new generation are registered anew, while historical records remain in their original registry. Documentation and application updates, such as v0.7.1, do not require a new core contract.
 

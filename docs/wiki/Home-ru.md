@@ -71,4 +71,4 @@ ODP не берёт комиссию за использование прото�
 
 ---
 
-Предпрелиз документации [v0.7.1](https://github.com/object-digital-passport/specifications/releases/tag/v0.7.1); протокол v0.7. Проект развивается; не все описанные возможности доступны в каждом приложении. [Точные правила стандарта](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#1-overview).
+Релиз документации [v0.7.1](https://github.com/object-digital-passport/specifications/releases/tag/v0.7.1); протокол v0.7. Проект развивается; не все описанные возможности доступны в каждом приложении. [Точные правила стандарта](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#1-overview).

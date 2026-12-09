@@ -8,7 +8,7 @@ ODP is in active development. The public roadmap describes the direction of the 
 
 | Stage | Direction |
 | --- | --- |
-| [v0.7.1](https://github.com/object-digital-passport/specifications/releases/tag/v0.7.1) | Current documentation and tooling pre-release; protocol v0.7 is deployed on Polygon mainnet. Conformance and independent audit remain open. |
+| [v0.7.1](https://github.com/object-digital-passport/specifications/releases/tag/v0.7.1) | Current documentation and tooling release; protocol v0.7 is deployed on Polygon mainnet. Conformance and independent audit remain open. |
 | [v0.8](V0.8.md) | Prototype object history, product identifiers, camera-compatible links and physical identifier research. |
 | Intermediate versions | May be needed depending on testing and feedback. |
 | [v1.0](V1.0-Goals.md) | Aim for a stable, long-term immutable core in 2027; release depends on meeting the criteria in [#202](https://github.com/object-digital-passport/specifications/issues/202). |

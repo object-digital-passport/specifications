@@ -71,4 +71,4 @@ Human explanations and technical rules are different layers of the same document
 
 ---
 
-Documentation pre-release [v0.7.1](https://github.com/object-digital-passport/specifications/releases/tag/v0.7.1); protocol v0.7. The project is in development; not every described capability is available in every application. [Exact protocol rules](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#1-overview).
+Documentation release [v0.7.1](https://github.com/object-digital-passport/specifications/releases/tag/v0.7.1); protocol v0.7. The project is in development; not every described capability is available in every application. [Exact protocol rules](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#1-overview).

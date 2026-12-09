@@ -4,6 +4,8 @@
 
 **Type:** reference · **Version:** v0.7 · **Status:** informative
 
+Current documentation release: [v0.7.1](https://github.com/object-digital-passport/specifications/releases/tag/v0.7.1); normative protocol remains v0.7.
+
 This page routes researchers, developers and AI agents to evidence. It defines no new protocol rule and authorizes no transaction.
 
 ## Classify the question first
