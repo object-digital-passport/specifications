@@ -1,11 +1,11 @@
 ## Start here
 
 - Language / locale:
-- Language task (Issue link):
+- Language task (Issue link, optional):
 - Source page(s) and exact revision:
 - What is ready for review?
 
-One page or a full agreed batch is welcome. If you do not know the technical details below, ask a maintainer to help.
+One page or a full in-scope batch is welcome. No Issue is required. If you do not know the technical details below, ask a maintainer to help.
 
 ## Human review — required before merge
 
@@ -36,6 +36,6 @@ One page or a full agreed batch is welcome. If you do not know the technical det
 
 ## Checks and notes
 
-<!-- Commands/results, unverified checks, translator questions and follow-up. Link the tracker after merge. -->
+<!-- Commands/results, unverified checks, translator questions and follow-up. Link the tracker after merge if one exists; otherwise maintainers can create one. -->
 
 </details>
