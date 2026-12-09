@@ -1,22 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="550" height="715" viewBox="0 0 360 468" role="img" aria-labelledby="title desc">
-<title id="title">Регистрация и проверка хешей в ODP</title><desc id="desc">При регистрации приложение вычисляет SHA-256 хеши канонического описания и точных байтов файлов. Эталонные хеши фиксируются в Polygon (хеши файлов также содержатся в зафиксированных данных паспорта). При проверке приложение заново вычисляет хеши доступных материалов с сайта или из архива .odpass и сравнивает с соответствующими зарегистрированными значениями. Совпадение подтверждает целостность проверенных данных; отсутствующие материалы остаются непроверенными.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="895" viewBox="0 0 360 586" role="img" aria-labelledby="title desc">
+<title id="title">Регистрация и проверка хешей в ODP</title><desc id="desc">При регистрации одни и те же материалы сохраняют и хешируют. После подтверждения транзакции добавляют квитанцию и служебные файлы в архив .odpass. При проверке заново вычисляют хеши доступных материалов и сравнивают с зарегистрированными значениями. Отсутствующие материалы не проверены.</desc>
 <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L6 3.5 L0 7Z" fill="#8061b3"/></marker></defs>
 <g font-family="Arial, sans-serif">
 <text x="180" y="16" font-size="11" font-weight="600" text-anchor="middle" fill="#8061b3">ПРИ РЕГИСТРАЦИИ</text>
 <rect x="8" y="27" width="344" height="46" rx="6" fill="#f0ebfb" stroke="#9272cb"/>
 <text x="180" y="46" font-size="14" font-weight="600" text-anchor="middle" fill="#34205e">Исходные материалы</text>
 <text x="180" y="62" font-size="11" text-anchor="middle" fill="#34205e">Описание, фотографии, документы</text>
-<path d="M180 73 V108" fill="none" stroke="#8061b3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<text x="190" y="94" font-size="10.5" text-anchor="start" fill="#8061b3">SHA-256</text>
-<rect x="8" y="108" width="344" height="46" rx="6" fill="#e2d9fa" stroke="#9272cb"/>
-<text x="180" y="127" font-size="14" font-weight="600" text-anchor="middle" fill="#34205e">Блокчейн Polygon</text>
-<text x="180" y="143" font-size="11" text-anchor="middle" fill="#34205e">Сохраняет вычисленные хеши</text>
+<path d="M180 73 V84 H89 V108" fill="none" stroke="#8061b3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M180 84 H271 V108" fill="none" stroke="#8061b3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="89" y="101" font-size="10.5" text-anchor="middle" fill="#8061b3">SHA-256</text>
+<text x="271" y="101" font-size="10.5" text-anchor="middle" fill="#8061b3">Сохранение файлов</text>
+<rect x="8" y="108" width="162" height="56" rx="6" fill="#e2d9fa" stroke="#9272cb"/>
+<text x="89" y="126" font-size="14" font-weight="600" text-anchor="middle" fill="#34205e">Polygon</text>
+<text x="89" y="142" font-size="11" text-anchor="middle" fill="#34205e">Карточка и эталонные</text>
+<text x="89" y="155" font-size="11" text-anchor="middle" fill="#34205e">хеши зарегистрированы</text>
+<rect x="190" y="108" width="162" height="56" rx="6" fill="#f0ebfb" stroke="#9272cb"/>
+<text x="271" y="126" font-size="13" font-weight="600" text-anchor="middle" fill="#34205e">Те же материалы</text>
+<text x="271" y="142" font-size="11" text-anchor="middle" fill="#34205e">Неизменённое описание</text>
+<text x="271" y="155" font-size="11" text-anchor="middle" fill="#34205e">и оригинальные файлы</text>
+<path d="M89 164 V190 H180 V208" fill="none" stroke="#8061b3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M271 164 V190 H180" fill="none" stroke="#8061b3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="181" font-size="10.5" text-anchor="middle" fill="#8061b3">После подтверждения: квитанция</text>
+<rect x="8" y="208" width="344" height="51" rx="6" fill="#f0ebfb" stroke="#9272cb"/>
+<text x="180" y="227" font-size="14" font-weight="600" text-anchor="middle" fill="#34205e">Архив .odpass</text>
+<text x="180" y="242" font-size="11" text-anchor="middle" fill="#34205e">Материалы + служебные файлы</text>
+<text x="180" y="254" font-size="10" text-anchor="middle" fill="#34205e">Для хранения и передачи</text>
+<g transform="translate(0 104)">
 <path d="M8 178 H352" fill="none" stroke="#9272cb" stroke-opacity=".35" stroke-dasharray="4 4"/>
 <text x="180" y="200" font-size="11" font-weight="600" text-anchor="middle" fill="#8061b3">ПРИ ПРОВЕРКЕ</text>
 <rect x="8" y="213" width="222" height="46" rx="6" fill="#f0ebfb" stroke="#9272cb"/>
 <text x="119" y="232" font-size="13" font-weight="600" text-anchor="middle" fill="#34205e">Полученные материалы</text>
 <text x="119" y="248" font-size="11" text-anchor="middle" fill="#34205e">Сайт или архив .odpass</text>
-<path d="M180 154 V165 H297 V213" fill="none" stroke="#8061b3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
 <rect x="242" y="213" width="110" height="46" rx="6" fill="#e2d9fa" stroke="#9272cb"/>
 <text x="297" y="232" font-size="12" font-weight="600" text-anchor="middle" fill="#34205e">Эталонные</text>
 <text x="297" y="248" font-size="12" text-anchor="middle" fill="#34205e">хеши</text>
@@ -36,4 +50,5 @@
 <rect x="190" y="416" width="162" height="44" rx="6" fill="#fae8e5" stroke="#b8776d"/>
 <text x="271" y="434" font-size="13" font-weight="600" text-anchor="middle" fill="#873c33">Не совпадают</text>
 <text x="271" y="449" font-size="10.5" text-anchor="middle" fill="#873c33">Сверка не пройдена</text>
-</g></svg>
+<text x="180" y="475" font-size="10" text-anchor="middle" fill="#8061b3">Отсутствующие материалы не проверены</text>
+</g></g></svg>
