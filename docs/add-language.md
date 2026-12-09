@@ -107,20 +107,17 @@ All choices are grouped into five collapsed categories. Open the one you need. B
 <details>
 <summary><strong>3. Other public repositories (7) and website interface</strong></summary>
 
-Open a README and copy its address into `PAGE`. Coordinate scope with maintainers for other repositories; open a PR in that repository. Swift Core is blocked until its English source is approved; Directory v0.6 is historical.
+Copy a URL from the right column into `PAGE`. Coordinate scope with maintainers for other repositories; open a PR in that repository. Swift Core is blocked until its English source is approved; Directory v0.6 is historical.
 
-**Project repositories**
-
-- [Playground](https://github.com/object-digital-passport/playground/blob/main/README.md)
-- [Research](https://github.com/object-digital-passport/research/blob/main/README.md)
-- [Design Kit](https://github.com/object-digital-passport/design-kit/blob/main/README.md)
-- [Profile Directory](https://github.com/object-digital-passport/odp-profile-directory/blob/main/README.md)
-
-**Libraries and website**
-
-- [Swift Core](https://github.com/object-digital-passport/swift-core/blob/main/README.md)
-- [Directory v0.6](https://github.com/object-digital-passport/odp-directory-v0.6/blob/main/README.md)
-- [Reference website](https://github.com/object-digital-passport/object-digital-passport.github.io/blob/main/README.md)
+| English original | Copy after `PAGE =` |
+| --- | --- |
+| [Playground](https://github.com/object-digital-passport/playground/blob/main/README.md) | `https://github.com/object-digital-passport/playground/blob/main/README.md` |
+| [Research](https://github.com/object-digital-passport/research/blob/main/README.md) | `https://github.com/object-digital-passport/research/blob/main/README.md` |
+| [Design Kit](https://github.com/object-digital-passport/design-kit/blob/main/README.md) | `https://github.com/object-digital-passport/design-kit/blob/main/README.md` |
+| [Profile Directory](https://github.com/object-digital-passport/odp-profile-directory/blob/main/README.md) | `https://github.com/object-digital-passport/odp-profile-directory/blob/main/README.md` |
+| [Swift Core](https://github.com/object-digital-passport/swift-core/blob/main/README.md) | `https://github.com/object-digital-passport/swift-core/blob/main/README.md` |
+| [Directory v0.6](https://github.com/object-digital-passport/odp-directory-v0.6/blob/main/README.md) | `https://github.com/object-digital-passport/odp-directory-v0.6/blob/main/README.md` |
+| [Reference website](https://github.com/object-digital-passport/object-digital-passport.github.io/blob/main/README.md) | `https://github.com/object-digital-passport/object-digital-passport.github.io/blob/main/README.md` |
 
 [Website interface translation — separate issue #8](https://github.com/object-digital-passport/object-digital-passport.github.io/issues/8). This covers interface strings, not Markdown; follow that issue. Not included in ALL by default.
 
@@ -129,12 +126,14 @@ Open a README and copy its address into `PAGE`. Coordinate scope with maintainer
 <details>
 <summary><strong>4. Important planning and research Issues (4)</strong></summary>
 
-Open an Issue and copy its address into `PAGE`.
+Copy a URL from the right column into `PAGE`.
 
-- [Product roadmap](https://github.com/object-digital-passport/specifications/issues/181)
-- [v1.0 readiness checklist](https://github.com/object-digital-passport/specifications/issues/202)
-- [NFC hardware research](https://github.com/object-digital-passport/specifications/issues/119)
-- [NFC security and release gates](https://github.com/object-digital-passport/specifications/issues/206)
+| English original | Copy after `PAGE =` |
+| --- | --- |
+| [Product roadmap](https://github.com/object-digital-passport/specifications/issues/181) | `https://github.com/object-digital-passport/specifications/issues/181` |
+| [v1.0 readiness checklist](https://github.com/object-digital-passport/specifications/issues/202) | `https://github.com/object-digital-passport/specifications/issues/202` |
+| [NFC hardware research](https://github.com/object-digital-passport/specifications/issues/119) | `https://github.com/object-digital-passport/specifications/issues/119` |
+| [NFC security and release gates](https://github.com/object-digital-passport/specifications/issues/206) | `https://github.com/object-digital-passport/specifications/issues/206` |
 
 Prepare the translation separately for review; a maintainer updates the existing Issue.
 

@@ -107,20 +107,17 @@
 <details>
 <summary><strong>3. Другие публичные репозитории (7) и интерфейс сайта</strong></summary>
 
-Откройте нужный README и скопируйте ссылку из адресной строки в `PAGE`. Для других репозиториев согласуйте объём с сопровождающим; PR отправляется в соответствующий репозиторий. Swift Core — только после утверждения английского оригинала; Directory v0.6 — исторический материал.
+Скопируйте ссылку из правой колонки в `PAGE`. Для других репозиториев согласуйте объём с сопровождающим; PR отправляется в соответствующий репозиторий. Swift Core — только после утверждения английского оригинала; Directory v0.6 — исторический материал.
 
-**Репозитории проекта**
-
-- [Playground](https://github.com/object-digital-passport/playground/blob/main/README.md)
-- [Research](https://github.com/object-digital-passport/research/blob/main/README.md)
-- [Design Kit](https://github.com/object-digital-passport/design-kit/blob/main/README.md)
-- [Profile Directory](https://github.com/object-digital-passport/odp-profile-directory/blob/main/README.md)
-
-**Библиотеки и сайт**
-
-- [Swift Core](https://github.com/object-digital-passport/swift-core/blob/main/README.md)
-- [Directory v0.6](https://github.com/object-digital-passport/odp-directory-v0.6/blob/main/README.md)
-- [Эталонный сайт](https://github.com/object-digital-passport/object-digital-passport.github.io/blob/main/README.md)
+| Английский оригинал | Скопируйте после `PAGE =` |
+| --- | --- |
+| [Playground](https://github.com/object-digital-passport/playground/blob/main/README.md) | `https://github.com/object-digital-passport/playground/blob/main/README.md` |
+| [Research](https://github.com/object-digital-passport/research/blob/main/README.md) | `https://github.com/object-digital-passport/research/blob/main/README.md` |
+| [Design Kit](https://github.com/object-digital-passport/design-kit/blob/main/README.md) | `https://github.com/object-digital-passport/design-kit/blob/main/README.md` |
+| [Profile Directory](https://github.com/object-digital-passport/odp-profile-directory/blob/main/README.md) | `https://github.com/object-digital-passport/odp-profile-directory/blob/main/README.md` |
+| [Swift Core](https://github.com/object-digital-passport/swift-core/blob/main/README.md) | `https://github.com/object-digital-passport/swift-core/blob/main/README.md` |
+| [Directory v0.6](https://github.com/object-digital-passport/odp-directory-v0.6/blob/main/README.md) | `https://github.com/object-digital-passport/odp-directory-v0.6/blob/main/README.md` |
+| [Эталонный сайт](https://github.com/object-digital-passport/object-digital-passport.github.io/blob/main/README.md) | `https://github.com/object-digital-passport/object-digital-passport.github.io/blob/main/README.md` |
 
 [Перевод интерфейса сайта — отдельная задача #8](https://github.com/object-digital-passport/object-digital-passport.github.io/issues/8). Это перевод интерфейсных строк, не Markdown; следуйте инструкции задачи. Не включается в ALL по умолчанию.
 
@@ -129,12 +126,14 @@
 <details>
 <summary><strong>4. Важные отдельные задачи (4)</strong></summary>
 
-Откройте задачу и скопируйте ссылку из адресной строки в `PAGE`.
+Скопируйте ссылку из правой колонки в `PAGE`.
 
-- [Дорожная карта проекта](https://github.com/object-digital-passport/specifications/issues/181)
-- [Чек-лист готовности v1.0](https://github.com/object-digital-passport/specifications/issues/202)
-- [Исследование NFC-меток](https://github.com/object-digital-passport/specifications/issues/119)
-- [Безопасность NFC и критерии релиза](https://github.com/object-digital-passport/specifications/issues/206)
+| Английский оригинал | Скопируйте после `PAGE =` |
+| --- | --- |
+| [Дорожная карта проекта](https://github.com/object-digital-passport/specifications/issues/181) | `https://github.com/object-digital-passport/specifications/issues/181` |
+| [Чек-лист готовности v1.0](https://github.com/object-digital-passport/specifications/issues/202) | `https://github.com/object-digital-passport/specifications/issues/202` |
+| [Исследование NFC-меток](https://github.com/object-digital-passport/specifications/issues/119) | `https://github.com/object-digital-passport/specifications/issues/119` |
+| [Безопасность NFC и критерии релиза](https://github.com/object-digital-passport/specifications/issues/206) | `https://github.com/object-digital-passport/specifications/issues/206` |
 
 Перевод подготовьте отдельным текстом для проверки; публикацию в существующем Issue выполнит сопровождающий.
 
