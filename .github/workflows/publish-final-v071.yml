@@ -1,0 +1,54 @@
+name: Finalize approved v0.7.1 release
+on:
+  push:
+    branches:
+      - release/publish-final-v0.7.1-20261209
+    paths:
+      - .github/workflows/publish-final-v071.yml
+permissions:
+  contents: write
+concurrency:
+  group: publish-final-v071-20261209
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.repository == 'object-digital-passport/specifications'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: object-digital-passport/specifications
+      TARGET: 3866560b9b2456fc2ca87dbb6936bca179468060
+      OLD: 63ca67604c48ca0033d77354ab791e736f3b08e3
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: 3866560b9b2456fc2ca87dbb6936bca179468060
+          fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - name: Validate approved documentation release
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$TARGET"
+          test "$(git rev-parse HEAD^{tree})" = "2abe4bcdaf0c3a36215603f3fa3c98fee1eb9304"
+          git merge-base --is-ancestor "$OLD" "$TARGET"
+          test -z "$(git diff --name-only "$OLD" "$TARGET" -- SPEC.md docs/ru/SPEC.md chain schema)"
+          node chain/tools/lint_release_notes.mjs
+          test "$(gh api "repos/$GH_REPO/git/ref/tags/v0.7.1" --jq .object.sha)" = "$OLD"
+          test "$(gh release view v0.7.1 --json isPrerelease,isDraft --jq '.isPrerelease and (.isDraft | not)')" = true
+          test "$(gh release view v0.8 --json isPrerelease --jq .isPrerelease)" = true
+      - name: Finalize only v0.7.1
+        shell: bash
+        run: |
+          set -euo pipefail
+          git push --force-with-lease="refs/tags/v0.7.1:$OLD" origin "$TARGET:refs/tags/v0.7.1"
+          test "$(gh api "repos/$GH_REPO/git/ref/tags/v0.7.1" --jq .object.sha)" = "$TARGET"
+          gh release edit v0.7.1 --prerelease=false --latest --notes-file docs/releases/v0.7.1.md
+          node chain/tools/check_published_releases.mjs
+          test "$(gh release view v0.7.1 --json isPrerelease,isDraft --jq '(.isPrerelease | not) and (.isDraft | not)')" = true
+          test "$(gh api "repos/$GH_REPO/releases/latest" --jq .tag_name)" = v0.7.1
+          test "$(gh release view v0.8 --json isPrerelease --jq .isPrerelease)" = true
+          test "$(gh api "repos/$GH_REPO/git/ref/tags/v0.7.1" --jq .object.sha)" = "$TARGET"
+          echo "Verified regular latest release v0.7.1 at $TARGET"
