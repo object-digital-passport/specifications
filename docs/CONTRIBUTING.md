@@ -40,7 +40,7 @@ Names that a machine reads are never translated: `dataHash`, `anchorsHash`, `pas
 `unitKey`, `anchorTypesMask`, `.odpass`, and the `ODP-…` / `C-…` / `B-…` / `P-…` / `M-…` formats.
 A translated identifier is a file that stops validating.
 
-Translations into **other** languages are welcome and are tracked separately — see the open issues.
+Translations into any language are welcome. [Start translating one page or the full documentation](add-language.md). No issue or advance comment is required for translation PRs.
 
 ## Where to start
 Most documentation tasks need nothing installed. For the rest:
@@ -56,10 +56,10 @@ node chain/tools/lint_release_notes.mjs
 
 ## Before a pull request
 
-- The change matches the **Done when** list in the issue.
+- If there is an issue, the change matches its **Done when** list.
 - The checks above pass.
 - The pull request contains only what the issue asked for — no drive-by reformatting.
-- The description says `Fixes #123`.
+- If the change closes an existing issue, use `Fixes #123`; a translation without an issue only needs its description and source link.
 
 `main` takes pull requests only, and CI must be green. Details in [`.github/BRANCH_PROTECTION.md`](../.github/BRANCH_PROTECTION.md).
 
