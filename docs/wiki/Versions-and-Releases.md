@@ -8,7 +8,7 @@ Before a stable release ODP develops through generations. Each new core generati
 
 <p align="center"><img src="../assets/roadmap-aligned-en.svg" width="550" alt="v0.7.1 (protocol v0.7), v0.8, possible intermediate versions, v1.0 — 2027 goal"></p>
 
-v0.7 was deployed on Polygon mainnet on 25 September 2026. Other intermediate versions may follow v0.8; plans will evolve in response to feedback. [v0.7.1](https://github.com/object-digital-passport/specifications/releases/tag/v0.7.1) is the current documentation and tooling pre-release (updated 9 December 2026); the deployed protocol remains v0.7. This update does not change the core address. v0.8 is not deployed.
+v0.7 was deployed on Polygon mainnet on 25 September 2026. Other intermediate versions may follow v0.8; plans will evolve in response to feedback. [v0.7.1](https://github.com/object-digital-passport/specifications/releases/tag/v0.7.1) is the current documentation and tooling release (9 December 2026); the deployed protocol remains v0.7. This update does not change the core address. v0.8 is not deployed.
 
 Testing starts in isolated environments; prepared generations are also evaluated under real mainnet conditions. This does not replace a security audit. The v1.0 goal in 2027 is a long-term immutable core without routine replacement. Already deployed cores are immutable.
 
