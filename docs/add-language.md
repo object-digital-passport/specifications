@@ -2,11 +2,25 @@
 
 **🇬🇧 English** · [🇷🇺 Русский](add-language.ru.md)
 
-**Start with [your language's task](https://github.com/object-digital-passport/specifications/issues?q=is%3Aissue+is%3Aopen+translation).** No programming or blockchain experience is needed for reader-facing pages.
+**[Find your language](https://github.com/object-digital-passport/specifications/issues/116).** No programming or blockchain experience is needed for reader-facing pages.
 
 ## 1. Choose your language
 
-Find an existing language task. If there isn't one, [request a new language](https://github.com/object-digital-passport/specifications/issues/new?template=translation-language.md). Sign in to GitHub to comment. Say which page or group you want to work on so we can avoid duplicate work.
+Sign in to GitHub (or create a free account). Open the [list of translation tasks](https://github.com/object-digital-passport/specifications/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+translation).
+
+- **Your language is listed:** open its issue (a GitHub task), for example [French #220](https://github.com/object-digital-passport/specifications/issues/220) or [Russian #118](https://github.com/object-digital-passport/specifications/issues/118). Write a comment saying what you want to translate. Click **Comment**.
+- **Your language is not listed:** open [request a language #116](https://github.com/object-digital-passport/specifications/issues/116). Scroll to the comment field, write the message below and click **Comment**. A maintainer will create the language task and share its link. You can start drafting in the meantime.
+
+Example comment (replace Spanish with your language):
+
+```text
+I can translate ODP into Spanish.
+I want to translate one page.
+```
+
+To translate everything, replace the second line with: `I want to translate all remaining agreed documents.`
+
+You do not need to create an issue, choose a template or know your language code. If you prefer to create your own language task, see the optional instructions below.
 
 ## 2. Translate
 
@@ -29,6 +43,16 @@ For ONE, start with a short reader page; allow roughly 15–30 minutes for a fir
 A maintainer can help prepare the files, navigation and checks. No organization membership is required. A page is complete when reviewed and published; you do not need to finish the whole language.
 
 <details>
+<summary><strong>Optional: create a language task yourself</strong></summary>
+
+1. Check the [task list](https://github.com/object-digital-passport/specifications/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+translation) for your language.
+2. Open the [Translation — language tracker template](https://github.com/object-digital-passport/specifications/issues/new?template=translation-language.md). GitHub pre-fills the issue body.
+3. In **Title**, replace the example with your language, e.g. `[translation] Español / Spanish (es)`. In the **Language / locale** section, write the language name (the code is optional; a maintainer can add it). Leave the rest of the checklist unchanged.
+4. Click **Create** or **Submit new issue**, depending on the GitHub interface. Keep the link to your new issue.
+
+</details>
+
+<details>
 <summary><strong>Technical instructions for agents and maintainers</strong></summary>
 
 ### Scope and progress
@@ -47,4 +71,4 @@ Stages: Not started → In progress → Draft ready → Human review → Publish
 
 </details>
 
-**Next:** [choose your language task](https://github.com/object-digital-passport/specifications/issues?q=is%3Aissue+is%3Aopen+translation).
+**Next:** [open the translation task list](https://github.com/object-digital-passport/specifications/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+translation).

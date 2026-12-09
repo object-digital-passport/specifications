@@ -2,11 +2,25 @@
 
 [🇬🇧 English](add-language.md) · **🇷🇺 Русский**
 
-**Начните с [задачи для своего языка](https://github.com/object-digital-passport/specifications/issues?q=is%3Aissue+is%3Aopen+translation).** Для перевода страниц для обычных читателей не нужно знать программирование или блокчейн.
+**[Найдите свой язык](https://github.com/object-digital-passport/specifications/issues/116).** Для перевода страниц для обычных читателей не нужно знать программирование или блокчейн.
 
 ## 1. Выберите язык
 
-Найдите существующую задачу для языка. Если её нет, [предложите новый язык](https://github.com/object-digital-passport/specifications/issues/new?template=translation-language.md). Войдите в GitHub, чтобы оставить комментарий. Напишите, какую страницу или группу документов хотите взять, чтобы не дублировать чужую работу.
+Войдите в GitHub (или создайте бесплатный аккаунт). Откройте [список задач по переводам](https://github.com/object-digital-passport/specifications/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+translation).
+
+- **Ваш язык есть в списке:** откройте его Issue (задачу GitHub), например [французский #220](https://github.com/object-digital-passport/specifications/issues/220) или [русский #118](https://github.com/object-digital-passport/specifications/issues/118). Напишите в комментарии, что хотите перевести. Нажмите **Comment**.
+- **Вашего языка нет:** откройте [запрос нового языка #116](https://github.com/object-digital-passport/specifications/issues/116). Пролистайте до поля комментария, вставьте сообщение ниже и нажмите **Comment**. Сопровождающий создаст задачу для языка и пришлёт ссылку. Пока можно начать готовить перевод.
+
+Пример комментария (замените Spanish на свой язык):
+
+```text
+I can translate ODP into Spanish.
+I want to translate one page.
+```
+
+Если хотите перевести всё, замените вторую строку на: `I want to translate all remaining agreed documents.`
+
+Создавать Issue, выбирать шаблон или знать код языка необязательно. Если хотите создать задачу самостоятельно, ниже есть отдельная инструкция.
 
 ## 2. Переведите
 
@@ -29,6 +43,16 @@
 Сопровождающий поможет подготовить файлы, навигацию и проверки. Вступать в организацию не нужно. Страница считается готовой после проверки и публикации; переводить весь язык необязательно.
 
 <details>
+<summary><strong>Дополнительно: создать задачу самостоятельно</strong></summary>
+
+1. Проверьте, нет ли вашего языка в [списке задач](https://github.com/object-digital-passport/specifications/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+translation).
+2. Откройте [готовый шаблон Translation — language tracker](https://github.com/object-digital-passport/specifications/issues/new?template=translation-language.md). GitHub автоматически подставит текст задачи.
+3. В поле **Title** напишите, например, `[translation] Español / Spanish (es)`, заменив язык на свой. В разделе **Language / locale** напишите название языка (код необязателен, его может добавить сопровождающий). Остальной чек-лист оставьте без изменений.
+4. Нажмите **Create** или **Submit new issue** (в зависимости от интерфейса GitHub). Сохраните ссылку на задачу.
+
+</details>
+
+<details>
 <summary><strong>Технические инструкции для агентов и сопровождающих</strong></summary>
 
 ### Объём и прогресс
@@ -47,4 +71,4 @@
 
 </details>
 
-**Следующий шаг:** [выберите задачу своего языка](https://github.com/object-digital-passport/specifications/issues?q=is%3Aissue+is%3Aopen+translation).
+**Следующий шаг:** [откройте список задач по переводам](https://github.com/object-digital-passport/specifications/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+translation).

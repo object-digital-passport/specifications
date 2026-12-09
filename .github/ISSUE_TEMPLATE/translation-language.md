@@ -7,7 +7,9 @@ labels: []
 
 ## Language / locale
 
-<!-- Native name, English name, BCP 47 locale. Check for an existing tracker first. -->
+**Language:** <!-- Replace with your language name, e.g. Español / Spanish. Locale code (es) is optional; a maintainer can add it. -->
+
+<!-- Keep the checklist below. Change the issue title to [translation] followed by your language name. Check existing language tasks first. -->
 
 [Translator guide](https://github.com/object-digital-passport/specifications/blob/main/docs/add-language.md) · [AI translation prompt](https://github.com/object-digital-passport/specifications/blob/main/docs/translation-prompt.md)
 
