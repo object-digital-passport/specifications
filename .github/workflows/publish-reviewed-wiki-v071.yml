@@ -1,0 +1,77 @@
+name: Publish reviewed v0.7.1 documentation and Wiki
+on:
+  push:
+    branches:
+      - docs/publish-wiki-v071-20261209
+    paths:
+      - .github/workflows/publish-reviewed-wiki-v071.yml
+permissions:
+  contents: write
+concurrency:
+  group: wiki-publication
+  cancel-in-progress: false
+jobs:
+  wiki:
+    if: github.repository == 'object-digital-passport/specifications'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TARGET: 63ca67604c48ca0033d77354ab791e736f3b08e3
+      APPROVED_WIKI: c25a3dad7c284e58b6ddff2757be31a489c32da0
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: 63ca67604c48ca0033d77354ab791e736f3b08e3
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - name: Validate source and publish reviewed Wiki migration
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$TARGET"
+          test "$(git rev-parse HEAD^{tree})" = "2c5cc043ba4f1f7b7978887b5c5849f86439ddea"
+          node --test docs/scripts/sync-wiki.test.mjs
+          auth="$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          echo "::add-mask::$auth"
+          export GIT_CONFIG_COUNT=1
+          export GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
+          export GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $auth"
+          unset GH_TOKEN auth
+          bash docs/scripts/update-wiki-nav.sh apply "$APPROVED_WIKI" "$TARGET"
+          tmp="$(mktemp -d)"
+          trap 'rm -rf "$tmp"' EXIT
+          git clone --quiet https://github.com/object-digital-passport/specifications.wiki.git "$tmp/wiki"
+          node -e 'const fs=require("fs"),path=require("path"),crypto=require("crypto");const root=process.argv[1],target=process.argv[2];const m=JSON.parse(fs.readFileSync(path.join(root,".odp-wiki-sync.json")));if(m.source!==target||Object.keys(m.files).length!==47)throw Error("Unexpected Wiki manifest");for(const [name,hash] of Object.entries(m.files)){if(crypto.createHash("sha256").update(fs.readFileSync(path.join(root,name))).digest("hex")!==hash)throw Error("Wiki mismatch: "+name)};for(const name of ["Publishing-Your-Profile-ID.md","Publishing-Your-Profile-ID-ru.md"])if(!fs.existsSync(path.join(root,name)))throw Error("Missing preserved page: "+name);console.log("Verified remote Wiki: 47 managed files and two preserved pages")' "$tmp/wiki" "$TARGET"
+          git -C "$tmp/wiki" rev-parse HEAD
+  snapshot:
+    if: github.repository == 'object-digital-passport/specifications'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: object-digital-passport/specifications
+      TARGET: 63ca67604c48ca0033d77354ab791e736f3b08e3
+      OLD: 2b0ba5cdde441069f31119f43b9b519b3408b6a0
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: 63ca67604c48ca0033d77354ab791e736f3b08e3
+          fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - name: Publish presentation corrections in existing pre-release
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD^{tree})" = "2c5cc043ba4f1f7b7978887b5c5849f86439ddea"
+          git merge-base --is-ancestor "$OLD" "$TARGET"
+          test -z "$(git diff --name-only "$OLD" "$TARGET" -- SPEC.md docs/ru/SPEC.md chain schema)"
+          node chain/tools/lint_release_notes.mjs
+          node chain/tools/check_published_releases.mjs
+          test "$(gh api "repos/$GH_REPO/git/ref/tags/v0.7.1" --jq .object.sha)" = "$OLD"
+          test "$(gh release view v0.7.1 --json isPrerelease,isDraft --jq '.isPrerelease and (.isDraft | not)')" = true
+          git push --force-with-lease="refs/tags/v0.7.1:$OLD" origin "$TARGET:refs/tags/v0.7.1"
+          test "$(gh api "repos/$GH_REPO/git/ref/tags/v0.7.1" --jq .object.sha)" = "$TARGET"
+          echo "Verified updated pre-release tag: $TARGET"
