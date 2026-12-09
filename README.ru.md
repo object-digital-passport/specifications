@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/object-digital-passport/specifications/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-24292f?style=flat-square" alt="License: MIT"></a>
   <a href="https://github.com/object-digital-passport/specifications/releases/tag/v0.7"><img src="https://img.shields.io/badge/Protocol-v0.7-0969da?style=flat-square" alt="Protocol: v0.7"></a>
-  <a href="https://github.com/object-digital-passport/specifications/releases/tag/v0.7.1"><img src="https://img.shields.io/badge/Release-v0.7.1-6746a0?style=flat-square" alt="Pre-release: v0.7.1"></a>
+  <a href="https://github.com/object-digital-passport/specifications/releases/tag/v0.7.1"><img src="https://img.shields.io/badge/Release-v0.7.1-6746a0?style=flat-square" alt="Release: v0.7.1"></a>
   <a href="https://github.com/object-digital-passport/specifications/blob/main/chain/generations.json"><img src="https://img.shields.io/badge/Network-Polygon%20Mainnet-8247e5?style=flat-square" alt="Network: Polygon Mainnet"></a>
 </p>
 
@@ -106,7 +106,7 @@
 
 <p align="center"><img src="docs/assets/roadmap-aligned-ru.svg" width="550" alt="v0.7.1 (протокол v0.7), v0.8, возможные промежуточные версии, v1.0 — цель 2027"></p>
 
-[v0.7.1](https://github.com/object-digital-passport/specifications/releases/tag/v0.7.1) — актуальный предпрелиз документации и инструментов (обновлён 9 декабря 2026 года); развёрнутый протокол остаётся v0.7. v0.7 развёрнута в основной сети Polygon. После v0.8 возможны промежуточные версии. При смене поколения появляется новый контракт; старые записи остаются в исходном реестре. Патчи документации и приложений не требуют нового ядра. Цель v1.0 — долгосрочное ядро без плановой смены поколений.
+[v0.7.1](https://github.com/object-digital-passport/specifications/releases/tag/v0.7.1) — актуальный релиз документации и инструментов (9 декабря 2026 года); развёрнутый протокол остаётся v0.7. v0.7 развёрнута в основной сети Polygon. После v0.8 возможны промежуточные версии. При смене поколения появляется новый контракт; старые записи остаются в исходном реестре. Патчи документации и приложений не требуют нового ядра. Цель v1.0 — долгосрочное ядро без плановой смены поколений.
 
 > [!NOTE]
 > Проект находится в активной разработке. Планы, функции будущих версий и приоритеты могут меняться в зависимости от обратной связи.

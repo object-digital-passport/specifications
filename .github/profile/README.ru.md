@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://github.com/object-digital-passport/specifications/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-24292f?style=flat-square" alt="License: MIT"></a>
   <a href="https://github.com/object-digital-passport/specifications/releases/tag/v0.7"><img src="https://img.shields.io/badge/Protocol-v0.7-0969da?style=flat-square" alt="Protocol: v0.7"></a>
-  <a href="https://github.com/object-digital-passport/specifications/releases/tag/v0.7.1"><img src="https://img.shields.io/badge/Release-v0.7.1-6746a0?style=flat-square" alt="Pre-release: v0.7.1"></a>
+  <a href="https://github.com/object-digital-passport/specifications/releases/tag/v0.7.1"><img src="https://img.shields.io/badge/Release-v0.7.1-6746a0?style=flat-square" alt="Release: v0.7.1"></a>
   <a href="https://github.com/object-digital-passport/specifications/blob/main/chain/generations.json"><img src="https://img.shields.io/badge/Network-Polygon%20Mainnet-8247e5?style=flat-square" alt="Network: Polygon Mainnet"></a>
   <a href="https://github.com/object-digital-passport/specifications/blob/main/SPEC.md"><img src="https://img.shields.io/badge/Standard-Open-555555?style=flat-square" alt="Standard: Open"></a>
 </p>
@@ -240,7 +240,7 @@ ODP развивается открыто. Мы уже регистрируем 
 
 ### Как выходят новые версии
 
-[v0.7.1](https://github.com/object-digital-passport/specifications/releases/tag/v0.7.1) — актуальный предпрелиз документации и инструментов (обновлён 9 декабря 2026 года); развёрнутый протокол остаётся v0.7.
+[v0.7.1](https://github.com/object-digital-passport/specifications/releases/tag/v0.7.1) — актуальный релиз документации и инструментов (9 декабря 2026 года); развёрнутый протокол остаётся v0.7.
 
 До стабильного релиза мы развиваем протокол по поколениям. После v0.8 могут появиться дополнительные промежуточные версии — их необходимость определим по результатам работы и обратной связи. При изменении правил ядра развёртывается новый контракт; профили и паспорта нового поколения регистрируются заново, а старые записи остаются в исходном реестре. Исправления документации и приложений, например v0.7.1, не требуют нового контракта.
 
