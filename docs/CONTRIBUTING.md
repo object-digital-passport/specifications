@@ -16,6 +16,26 @@ Thanks for looking. A first contribution does not have to be big.
 
 **You do not need permission to start.** A short "taking this" comment only helps avoid two people doing the same work. If you stop, say so — that is normal and nobody minds.
 
+## Roadmap and working groups
+
+The [public Product Roadmap](https://github.com/object-digital-passport/specifications/issues/181) explains where the standard is going. The [organization Project](https://github.com/orgs/object-digital-passport/projects/3) tracks individual tasks. The [v1.0 readiness checklist](https://github.com/object-digital-passport/specifications/issues/202) is maintained separately; roadmap items are not automatically release requirements.
+
+Contributions are coordinated through five working groups:
+
+| Working group | Focus |
+|---|---|
+| Protocol | Standard, architecture and interoperability |
+| Engineering | Applications, libraries, SDKs and integrations |
+| Design | UX/UI, visual and physical design |
+| Language | Translation and terminology |
+| R&D | Research, security investigation, hardware and emerging use cases |
+
+You do not need organization membership or team membership to contribute to a public repository. Choose an open issue or start a discussion; if you are unsure which group fits, ask in the issue. Working-group membership is not authority to approve changes to the standard.
+
+Maintainers use the Project's `Working group`, `Area`, `Priority` and `Status` fields to coordinate work. The `roadmap` label selectively adds open issues from this repository to the Project; other repositories are not automatically imported by this rule. Closing an issue moves its card to Done; reopening moves it to Backlog. Issues closed as Not planned are not completed work and should be archived rather than counted as delivered.
+
+An issue is assigned to an individual when they take responsibility. Submit changes through a pull request and follow the relevant review and CI requirements. Do not request repository write access merely to make a public contribution.
+
 ## Run what you need
 
 ### Documentation is translated into Russian, and CI enforces it
