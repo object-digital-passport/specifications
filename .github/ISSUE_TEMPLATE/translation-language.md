@@ -15,9 +15,11 @@ labels: []
 
 ## Start here
 
-1. Comment with the page you want to take, or say you want to translate all remaining agreed documents. Check claims and open PRs first.
-2. Use the AI prompt in ONE or ALL mode, or translate manually. Start with one short reader page if you are unsure.
-3. Post the translated Markdown here (source link/revision and review status), or open a PR. A maintainer can handle the technical steps.
+1. Use the AI prompt in ONE or ALL mode, or translate manually. Check existing translations and open PRs first.
+2. Review the translation against the English original.
+3. Commit to your fork or contributor branch and open a PR. If you do not use Git, post the actual translated Markdown here with the source link/revision and review status.
+
+No advance comment, permission or tracker creation is required. This issue is for coordination and progress, not an entry gate.
 
 **Next available page:** check the progress table and expand the first relevant group. If uncertain, ask here; no need to translate the whole project.
 

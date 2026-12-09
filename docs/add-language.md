@@ -2,68 +2,37 @@
 
 **🇬🇧 English** · [🇷🇺 Русский](add-language.ru.md)
 
-Help translate one page or the entire documentation. No programming experience needed.
+**[Copy the AI translation prompt](translation-prompt.md) and start translating.** No permission, advance comment or language issue is required.
 
-## 1. Tell us your language (2 minutes)
+## 1. Translate
 
-Choose where to leave a comment:
+Paste the entire prompt into your AI assistant and replace the example language with yours.
 
-| Language | Open the task |
+| Setting | What to translate |
 | --- | --- |
-| Français / French | [French translation](https://github.com/object-digital-passport/specifications/issues/220) |
-| Русский / Russian | [Russian translation review](https://github.com/object-digital-passport/specifications/issues/118) |
-| Any other language | [Request your language](https://github.com/object-digital-passport/specifications/issues/116) |
+| `MODE = ONE` | One page. Leave `PAGE = AUTO` or specify a page. |
+| `MODE = ALL` | All remaining in-scope documentation, in resumable batches. |
 
-Sign in to GitHub. On that page, scroll to the comment field, paste this message, replace Spanish with your language, and click **Comment**.
+You can also translate manually. Start with a short page in [the reader Wiki](wiki/Home.md). Check existing translations and open PRs first; the AI does this for you. A short page may take 15–30 minutes including review.
 
-```text
-I can translate ODP into Spanish.
-```
+## 2. Check the translation
 
-For a new language, a maintainer will help create or find its task. No template or language code needed.
+Compare it with the English original. Make sure the meaning, warnings and technical terms are preserved. AI output is a draft until a fluent human reviews it.
 
-## 2. Translate one page or everything
+## 3. Commit and open a pull request
 
-[Open the AI prompt](translation-prompt.md). Copy the entire code block into your AI assistant.
+If your AI assistant can work with GitHub, ask it to prepare the files and commit them to your fork or contributor branch. Otherwise, [fork the repository](https://github.com/object-digital-passport/specifications/fork), add the translated files to your fork, commit them and [open a pull request](https://github.com/object-digital-passport/specifications/compare) targeting `main` in the original repository. Use the [translation PR template](../.github/PULL_REQUEST_TEMPLATE/translation.md).
 
-Change the language and choose:
+In the PR, state the language, source page(s) and review status. A maintainer checks and merges the translation after human review. No separate issue is needed before submitting a PR.
 
-| Setting | Result |
-| --- | --- |
-| `MODE = ONE` | One page (about 15–30 minutes including review). |
-| `MODE = ALL` | All agreed unfinished documents, in resumable batches. |
-
-Leave `PAGE = AUTO` unless you want a specific page. You can also translate manually. Tell the people in your language task which work you are taking so nobody duplicates it.
-
-## 3. Send your translation
-
-Compare the draft with the English original. Post the translated text or file in the same language task from step 1. Include the source link and say whether you have reviewed it.
-
-A maintainer handles the technical steps. You can send an unreviewed draft for help; label it as such. A fluent human must review it before publication.
-
-<details>
-<summary><strong>If you already use Git</strong></summary>
-
-[Open a pull request](https://github.com/object-digital-passport/specifications/compare) from your fork or branch using the [translation PR template](../.github/PULL_REQUEST_TEMPLATE/translation.md). Otherwise just use the comment route in step 3.
-
-</details>
-
-<details>
-<summary><strong>Optional: create a language task yourself</strong></summary>
-
-1. Check the [task list](https://github.com/object-digital-passport/specifications/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+translation) for your language.
-2. Open the [Translation — language tracker template](https://github.com/object-digital-passport/specifications/issues/new?template=translation-language.md). GitHub pre-fills the issue body.
-3. In **Title**, replace the example with your language, e.g. `[translation] Español / Spanish (es)`. In the **Language / locale** section, write the language name (the code is optional; a maintainer can add it). Leave the rest of the checklist unchanged.
-4. Click **Create** or **Submit new issue**, depending on the GitHub interface. Keep the link to your new issue.
-
-</details>
+**No Git experience?** Send the actual translated text or file in [the translation task](https://github.com/object-digital-passport/specifications/issues/116), with the language, source link and review status. We can help prepare the PR. No need to announce that you intend to translate.
 
 <details>
 <summary><strong>Technical instructions for agents and maintainers</strong></summary>
 
 ### Scope and progress
 
-One tracking issue per language. Choose the next unclaimed item, or agree a full scope with a maintainer. The tracker groups entry pages, reader Wiki, future versions/research, technical guides and other public repositories. Other repositories and the [website interface](https://github.com/object-digital-passport/object-digital-passport.github.io/issues/8) have separate publication workflows. A full batch must not silently expand into private or unapproved material.
+Tracking issues are maintained for each language when needed; contributors may start and submit PRs without one. Check existing work and follow the public translation scope. The tracker groups entry pages, reader Wiki, future versions/research, technical guides and other public repositories. Other repositories and the [website interface](https://github.com/object-digital-passport/object-digital-passport.github.io/issues/8) have separate publication workflows. A full batch must not silently expand into private or unapproved material.
 
 Stages: Not started → In progress → Draft ready → Human review → Published. Use Needs update if the English source changes. Check off only reviewed, published items.
 
