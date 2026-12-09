@@ -1,0 +1,67 @@
+name: Synchronize GitHub Wiki
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/wiki/**'
+      - 'docs/wiki-catalogue.json'
+      - 'docs/assets/**'
+      - 'docs/scripts/sync-wiki.mjs'
+      - 'docs/scripts/update-wiki-nav.sh'
+      - '.github/workflows/wiki.yml'
+  workflow_dispatch:
+    inputs:
+      approved_wiki_head:
+        description: 'Exact Wiki HEAD from reviewed preview (empty = preview)'
+        type: string
+        required: false
+      approved_source:
+        description: 'Exact source SHA from reviewed preview'
+        type: string
+        required: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: wiki-publication
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.repository == 'object-digital-passport/specifications' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Validate Wiki publication code
+        run: node --test docs/scripts/sync-wiki.test.mjs
+      - name: Preview or publish approved Wiki source
+        env:
+          GH_TOKEN: ${{ github.token }}
+          APPROVED_WIKI: ${{ inputs.approved_wiki_head }}
+          APPROVED_SOURCE: ${{ inputs.approved_source }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          set -euo pipefail
+          auth="$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          echo "::add-mask::$auth"
+          export GIT_CONFIG_COUNT=1
+          export GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
+          export GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $auth"
+          unset GH_TOKEN auth
+          if [[ "$EVENT" == push ]]; then
+            bash docs/scripts/update-wiki-nav.sh auto
+          elif [[ -z "$APPROVED_WIKI" && -z "$APPROVED_SOURCE" ]]; then
+            bash docs/scripts/update-wiki-nav.sh plan
+          else
+            bash docs/scripts/update-wiki-nav.sh apply "$APPROVED_WIKI" "$APPROVED_SOURCE"
+          fi
