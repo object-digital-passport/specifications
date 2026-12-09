@@ -15,7 +15,7 @@ the edition fixture byte-for-byte. `tools/canonical.mjs` is the serializer; do n
 JSON.stringify (integer-like keys reorder). SPEC.md §10 and §20 define all byte formats.
 
 
-`operations-redesign-8.json` is the current operation-digest fixture. ABI `0.7-redesign-8` inserted
+`operations-redesign-8.json` is the current operation-digest fixture. The deployed v0.7 interface inserted
 `previewHash` after `imageHash` in the mint tuple, so the mint digest changed: `mint` has a zero copy,
 `mintPreview` a nonzero one. Its statement/proof entries are byte-identical to `operations-redesign-5.json`,
 which is retained unchanged as provenance; its mint entry encodes the redesign-7 tuple and no longer matches
