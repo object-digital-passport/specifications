@@ -41,7 +41,7 @@ needs to be told "no".
 The header block is **fixed line for line** — copy it from an existing note rather than
 retyping it. Line 3 is one source line however long it runs; wrapping it in one file and not
 another produces a diff that looks like an edit and is not one. Both links on line 5 are the
-canonical ones, and when the site moves they move in all eight notes together.
+canonical ones, and when the site moves they move in all notes together.
 
 **The standfirst is optional, and its shape is not.** If a note needs a sentence before the
 sections — this version was never released, this one is a pre-release, this one went live on a
@@ -56,9 +56,9 @@ title, five `##` for the sections, and no other heading anywhere in the note.
 ```markdown
 # ODP vX.Y — <plain-language subtitle, six words at most>
 
-ODP is a free, open digital passport for real objects — art, limited runs, archives — that anyone can verify. Forever.
+ODP is an open standard for verifiable records about objects. Anyone with the original registry and relevant materials can check what was registered. ODP charges no protocol fee.
 
-**New here?** [What this is](https://…) · [Verify something — free, no wallet](https://…)
+**New here?** [What this is](https://…) · [Check v0.7 — no wallet](https://…) · [Earlier generations](https://…)
 
 **Optional standfirst.** One paragraph, bold opening clause, or leave it out entirely.
 
