@@ -45,6 +45,6 @@ Use the [Wiki catalogue](wiki-catalogue.json) and translation register to choose
 - [ ] A human fluent in the target language has reviewed the translation against the English original.
 - [ ] Unresolved questions are reported separately and the PR is ready for maintainer review.
 
-The checklist above is a guide; record real progress in the tracking Issue and PR. The current automated translation register/checker is Russian-specific. Additional locales require a compatible registration/checker update agreed with the maintainer before merging; do not bypass checks.
+The checklist above is a guide; record real progress in the tracking Issue and PR. New locales use the same [translation register](TRANSLATIONS.md). Add the locale, translated file and fingerprint of the English source; follow the existing naming rules. Run the translation and Wiki checks before submitting a PR. No new checker code is needed.
 
 The comparison form does not create a PR automatically: you need an actual branch with changes. You can start with one file; there is no obligation to translate the entire project.

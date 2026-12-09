@@ -70,7 +70,7 @@ Track progress in this single issue. Check an item only when its reviewed transl
 
 Stages: Not started → In progress → Draft ready → Human review → Published. Needs update is used when the English source changes. The checkbox list tracks publication, not AI output.
 
-Do not mark AI drafts as reviewed. Link actual automated check results and human review in the PR. Additional locale registration and checker support require maintainer agreement.
+Do not mark AI drafts as reviewed. Link actual automated check results and human review in the PR. Register each accepted file and exact English source fingerprint in docs/TRANSLATIONS.md. The checker supports additional canonical locales without code changes.
 
 <details>
 <summary><strong>🇷🇺 Русский — как пользоваться</strong></summary>
