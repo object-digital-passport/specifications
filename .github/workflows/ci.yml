@@ -123,6 +123,8 @@ jobs:
         run: node tools/check-translations.mjs --all
       - name: Check Wiki catalogue and language navigation
         run: node docs/check-wiki.mjs
+      - name: Test Wiki snapshot and publication guards
+        run: node --test docs/scripts/sync-wiki.test.mjs
 
   spec-site:
     name: spec site builds
