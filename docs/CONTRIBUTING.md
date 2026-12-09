@@ -1,5 +1,7 @@
 # Contributing
 
+**🇬🇧 English** · [🇷🇺 Русский](ru/CONTRIBUTING.md)
+
 Thanks for looking. A first contribution does not have to be big.
 
 **This repository is the standard** — `SPEC.md`, the contracts, the schema, the vectors. The reference website is [a separate repository](https://github.com/object-digital-passport/object-digital-passport.github.io) with its own issues. A useful test: if a different implementation would have to change too, it belongs here; if the website could fix it alone and stay conformant, it belongs there.
