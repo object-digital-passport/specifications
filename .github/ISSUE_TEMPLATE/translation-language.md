@@ -21,7 +21,7 @@ labels: []
 
 No advance comment, permission or tracker creation is required. This issue is for coordination and progress, not an entry gate.
 
-**Next available page:** check the progress table and expand the first relevant group. If uncertain, ask here; no need to translate the whole project.
+**Choose a page:** expand a group below and open an English source link. Copy its path or URL into PAGE in the AI prompt, or translate manually. The progress table shows existing work.
 
 ## Progress
 
@@ -40,59 +40,59 @@ Expand the groups below. Check an item only after human review and publication. 
 <details>
 <summary><strong>1 — Entry pages</strong></summary>
 
-- [ ] Organization profile (`specifications/.github/profile/README.md`; live copy maintained separately)
-- [ ] Specifications `README.md`
-- [ ] `docs/add-language.md`
+- [ ] [Organization profile](https://github.com/object-digital-passport/specifications/blob/main/.github/profile/README.md) (`.github/profile/README.md`; live copy maintained separately)
+- [ ] [Specifications README](https://github.com/object-digital-passport/specifications/blob/main/README.md) (`README.md`)
+- [ ] [`docs/add-language.md`](https://github.com/object-digital-passport/specifications/blob/main/docs/add-language.md)
 
 </details>
 
 <details>
 <summary><strong>2 — Reader Wiki</strong></summary>
 
-- [ ] `docs/wiki/Home.md`
-- [ ] `docs/wiki/Quick-Start.md`
-- [ ] `docs/wiki/Issue-a-Passport.md`
-- [ ] `docs/wiki/How-Verification-Works.md`
-- [ ] `docs/wiki/Storage-and-Hosting.md`
-- [ ] `docs/wiki/NFC-Seals.md`
-- [ ] `docs/wiki/Object-ID-Profile.md`
-- [ ] `docs/wiki/Editions.md`
-- [ ] `docs/wiki/Statements-and-Concerns.md`
-- [ ] `docs/wiki/Versions-and-Releases.md`
-- [ ] `docs/wiki/FAQ.md`
-- [ ] `docs/wiki/For-Artists.md`
-- [ ] `docs/wiki/For-Buyers.md`
-- [ ] `docs/wiki/For-Brands.md`
-- [ ] `docs/wiki/For-Museums.md`
-- [ ] `docs/wiki/Glossary.md`
+- [ ] [`docs/wiki/Home.md`](https://github.com/object-digital-passport/specifications/blob/main/docs/wiki/Home.md)
+- [ ] [`docs/wiki/Quick-Start.md`](https://github.com/object-digital-passport/specifications/blob/main/docs/wiki/Quick-Start.md)
+- [ ] [`docs/wiki/Issue-a-Passport.md`](https://github.com/object-digital-passport/specifications/blob/main/docs/wiki/Issue-a-Passport.md)
+- [ ] [`docs/wiki/How-Verification-Works.md`](https://github.com/object-digital-passport/specifications/blob/main/docs/wiki/How-Verification-Works.md)
+- [ ] [`docs/wiki/Storage-and-Hosting.md`](https://github.com/object-digital-passport/specifications/blob/main/docs/wiki/Storage-and-Hosting.md)
+- [ ] [`docs/wiki/NFC-Seals.md`](https://github.com/object-digital-passport/specifications/blob/main/docs/wiki/NFC-Seals.md)
+- [ ] [`docs/wiki/Object-ID-Profile.md`](https://github.com/object-digital-passport/specifications/blob/main/docs/wiki/Object-ID-Profile.md)
+- [ ] [`docs/wiki/Editions.md`](https://github.com/object-digital-passport/specifications/blob/main/docs/wiki/Editions.md)
+- [ ] [`docs/wiki/Statements-and-Concerns.md`](https://github.com/object-digital-passport/specifications/blob/main/docs/wiki/Statements-and-Concerns.md)
+- [ ] [`docs/wiki/Versions-and-Releases.md`](https://github.com/object-digital-passport/specifications/blob/main/docs/wiki/Versions-and-Releases.md)
+- [ ] [`docs/wiki/FAQ.md`](https://github.com/object-digital-passport/specifications/blob/main/docs/wiki/FAQ.md)
+- [ ] [`docs/wiki/For-Artists.md`](https://github.com/object-digital-passport/specifications/blob/main/docs/wiki/For-Artists.md)
+- [ ] [`docs/wiki/For-Buyers.md`](https://github.com/object-digital-passport/specifications/blob/main/docs/wiki/For-Buyers.md)
+- [ ] [`docs/wiki/For-Brands.md`](https://github.com/object-digital-passport/specifications/blob/main/docs/wiki/For-Brands.md)
+- [ ] [`docs/wiki/For-Museums.md`](https://github.com/object-digital-passport/specifications/blob/main/docs/wiki/For-Museums.md)
+- [ ] [`docs/wiki/Glossary.md`](https://github.com/object-digital-passport/specifications/blob/main/docs/wiki/Glossary.md)
 
 </details>
 
 <details>
 <summary><strong>3 — Future versions and planning</strong></summary>
 
-- [ ] `docs/wiki/Roadmap.md`
-- [ ] `docs/wiki/V0.8.md`
-- [ ] `docs/wiki/V1.0-Goals.md`
-- [ ] `docs/wiki/Future-Research.md`
-- [ ] Roadmap Issue #181 (collapsed translation; maintainer publication)
-- [ ] v1.0 checklist Issue #202 (collapsed translation; no duplicate interactive checkboxes)
-- [ ] Hardware research Issue #119 (collapsed translation; English tasks remain authoritative)
-- [ ] NFC research and release-gate Issue #206 (collapsed translation; English tasks remain authoritative)
+- [ ] [`docs/wiki/Roadmap.md`](https://github.com/object-digital-passport/specifications/blob/main/docs/wiki/Roadmap.md)
+- [ ] [`docs/wiki/V0.8.md`](https://github.com/object-digital-passport/specifications/blob/main/docs/wiki/V0.8.md)
+- [ ] [`docs/wiki/V1.0-Goals.md`](https://github.com/object-digital-passport/specifications/blob/main/docs/wiki/V1.0-Goals.md)
+- [ ] [`docs/wiki/Future-Research.md`](https://github.com/object-digital-passport/specifications/blob/main/docs/wiki/Future-Research.md)
+- [ ] [Roadmap Issue #181](https://github.com/object-digital-passport/specifications/issues/181) (collapsed translation; maintainer publication)
+- [ ] [v1.0 checklist Issue #202](https://github.com/object-digital-passport/specifications/issues/202) (collapsed translation; no duplicate interactive checkboxes)
+- [ ] [Hardware research Issue #119](https://github.com/object-digital-passport/specifications/issues/119) (collapsed translation; English tasks remain authoritative)
+- [ ] [NFC research and release-gate Issue #206](https://github.com/object-digital-passport/specifications/issues/206) (collapsed translation; English tasks remain authoritative)
 
 </details>
 
 <details>
 <summary><strong>4 — Technical guides</strong></summary>
 
-- [ ] `docs/wiki/Developer-Quick-Start.md`
-- [ ] `docs/wiki/Agent-Guide.md`
-- [ ] `docs/CONTRIBUTING.md`
-- [ ] `docs/CODE_OF_CONDUCT.md`
-- [ ] `docs/SECURITY.md`
-- [ ] `docs/GLOSSARY.md`
-- [ ] `docs/README.md`
-- [ ] `SPEC.md` (informative translation; English remains normative)
+- [ ] [`docs/wiki/Developer-Quick-Start.md`](https://github.com/object-digital-passport/specifications/blob/main/docs/wiki/Developer-Quick-Start.md)
+- [ ] [`docs/wiki/Agent-Guide.md`](https://github.com/object-digital-passport/specifications/blob/main/docs/wiki/Agent-Guide.md)
+- [ ] [`docs/CONTRIBUTING.md`](https://github.com/object-digital-passport/specifications/blob/main/docs/CONTRIBUTING.md)
+- [ ] [`docs/CODE_OF_CONDUCT.md`](https://github.com/object-digital-passport/specifications/blob/main/docs/CODE_OF_CONDUCT.md)
+- [ ] [`docs/SECURITY.md`](https://github.com/object-digital-passport/specifications/blob/main/docs/SECURITY.md)
+- [ ] [`docs/GLOSSARY.md`](https://github.com/object-digital-passport/specifications/blob/main/docs/GLOSSARY.md)
+- [ ] [`docs/README.md`](https://github.com/object-digital-passport/specifications/blob/main/docs/README.md)
+- [ ] [`SPEC.md`](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md) (informative translation; English remains normative)
 
 </details>
 
