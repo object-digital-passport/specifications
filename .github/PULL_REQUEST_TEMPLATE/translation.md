@@ -1,25 +1,35 @@
 ## Language / locale
 
-<!-- Language name and BCP 47 code, e.g. Français / fr. -->
+<!-- Native language name and BCP 47 code. -->
 
-## Translation scope
+## Translation tracking issue
 
-- [ ] Organization profile
-- [ ] Specifications README
-- [ ] Other documentation (specify)
+<!-- Link to the existing language tracker, or explain if not yet created. -->
 
-## Source revision
+## Translation scope and source revisions
 
-<!-- Link to the exact English source commit. -->
+| English source path / Issue | Exact source commit / Issue revision | Translation path |
+| --- | --- | --- |
+| | | |
 
-## Review checklist
+## Preparation checklist
 
-- [ ] Meaning, technical limitations and version status preserved.
-- [ ] Links and language navigation checked.
-- [ ] Markdown and SVG render correctly.
-- [ ] No changes to normative protocol rules, contracts or deployments.
-- [ ] Human language review completed or requested.
+- [ ] Complete translation of the agreed scope, preserving meaning and author voice.
+- [ ] Technical limitations, warnings, requirements, identifiers, code and version status preserved.
+- [ ] Language navigation, links, Markdown, SVG labels and accessibility text checked.
+- [ ] Translation registration / catalogue changes included or maintainer follow-up identified.
+- [ ] Automated checks actually run are reported below; unrun checks identified.
+- [ ] No changes to normative protocol rules, contracts, schemas or deployments; no unauthorized editorial additions.
 
-## Notes for reviewers
+## Human review — required before merge
 
-<!-- Remaining terminology or translation questions. -->
+- [ ] A fluent human reviewer compared the translation with the exact English source.
+- [ ] Terminology, naturalness, omissions and unintended additions reviewed.
+- [ ] Rendering checked, including mobile and light/dark where applicable.
+- [ ] Unresolved concerns resolved or explicitly reported to the maintainer.
+
+<!-- AI must leave these human-review boxes unchecked. -->
+
+## Checks and notes
+
+<!-- Commands/results, unverified checks, translator questions and follow-up. Link the tracker after merge. -->

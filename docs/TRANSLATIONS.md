@@ -96,6 +96,7 @@ promoted to hard.
 | `.github/profile/README.md` | `.github/profile/README.ru.md` | translated |
 | `docs/add-language.md` | `docs/add-language.ru.md` | translated |
 | `AGENTS.md` | — | none: canonical machine-facing repository instructions; bilingual Agent Guide provides reader-facing navigation |
+| `docs/translation-prompt.md` | — | none: shared English AI prompt with a configurable target locale |
 | `docs/documentation-rules.md` | — | none: internal editorial maintenance rules, not a public tutorial |
 | `docs/reader-tests.md` | — | none: internal editorial acceptance-test checklist |
 | `docs/wiki/README.md` | — | none: bilingual index in one file |
