@@ -1,6 +1,6 @@
 # 🌐 Add a language
 
-[Русский](add-language.ru.md)
+**🇬🇧 English** · [🇷🇺 Русский](add-language.ru.md)
 
 1. Fork the repository or create your own branch.
 2. Translate the approved English profile or README, preserving its meaning, links, diagrams, and status of implementation. Use a language suffix such as `README.fr.md`. Coordinate the target file with the maintainer; do not overwrite another contributor's translation.
