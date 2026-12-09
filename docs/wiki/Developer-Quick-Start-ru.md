@@ -1,6 +1,6 @@
 # Первый тест разработчика
 
-[English](Developer-Quick-Start.md) · [Главная](Home-ru.md)
+[🇬🇧 English](Developer-Quick-Start.md) · **🇷🇺 Русский** · [Главная](Home-ru.md)
 
 **Тип:** Учебный пример · **Версия:** v0.7 · **Статус:** пояснение стандарта
 

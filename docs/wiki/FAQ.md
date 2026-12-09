@@ -1,6 +1,6 @@
 # FAQ
 
-[Русский](FAQ-ru.md) · [Home](Home.md)
+**🇬🇧 English** · [🇷🇺 Русский](FAQ-ru.md) · [Home](Home.md)
 
 **Do I need a wallet?** Not to read or check. Profile registration and issuance require a wallet transaction.
 

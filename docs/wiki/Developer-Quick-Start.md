@@ -1,6 +1,6 @@
 # Developer quick start
 
-[Русский](Developer-Quick-Start-ru.md) · [Home](Home.md)
+**🇬🇧 English** · [🇷🇺 Русский](Developer-Quick-Start-ru.md) · [Home](Home.md)
 
 **Type:** tutorial · **Version:** v0.7 · **Status:** informative
 

@@ -1,6 +1,6 @@
 # Versions and Releases
 
-[Русский](Versions-and-Releases-ru.md) · [Home](Home.md)
+**🇬🇧 English** · [🇷🇺 Русский](Versions-and-Releases-ru.md) · [Home](Home.md)
 
 ODP is still developing. If you create a passport today, you may wonder what happens when the next version comes out. A new generation does not rewrite your old record: it remains in the registry where it was created.
 
