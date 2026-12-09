@@ -42,6 +42,15 @@ Published repository guides; normative rules remain in SPEC.md. Normative revisi
 - [Versions and Releases](docs/wiki/Versions-and-Releases.md): Generation identity, immutable deployments, roadmap and release policy.
 - [Developer quick start](docs/wiki/Developer-Quick-Start.md): Pinned offline vector tutorial with prerequisites and exit criterion.
 
+## Future versions and research (planning, not normative)
+
+- [ODP Roadmap](docs/wiki/Roadmap.md): Current planning overview and source of roadmap decisions.
+- [v0.8 — next generation](docs/wiki/V0.8.md): Proposal preview and prototype work; not deployed.
+- [v1.0 — stable standard goals](docs/wiki/V1.0-Goals.md): Overview of the 13 required directions and recommended interoperability; #202 controls acceptance.
+- [Future research](docs/wiki/Future-Research.md): Cryptographic agility, NFC hardware and future physical identifier research.
+- [v1.0 acceptance criteria](https://github.com/object-digital-passport/specifications/issues/202): English planning source; Russian translation is informative.
+- [NFC research plan](https://github.com/object-digital-passport/specifications/issues/206): Proposal and prototype gates; not deployed capabilities.
+
 ## Optional
 
 - [FAQ](docs/wiki/FAQ.md): Common questions.

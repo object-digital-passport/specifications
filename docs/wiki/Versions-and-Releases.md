@@ -20,6 +20,11 @@ Unfamiliar terms? [Plain-language glossary](Glossary.md).
 
 ## Related pages
 
+- [ODP Roadmap](Roadmap.md)
+- [v0.8 — next generation](V0.8.md)
+- [v1.0 — stable standard goals](V1.0-Goals.md)
+- [Future research](Future-Research.md)
+
 - [AI agent source map](Agent-Guide.md)
 - [Developer quick start](Developer-Quick-Start.md)
 

@@ -329,6 +329,98 @@
         "general",
         "agent"
       ]
+    },
+    {
+      "id": "Roadmap",
+      "type": "explanation",
+      "description": "Current planning overview and source of roadmap decisions.",
+      "files": {
+        "en": "wiki/Roadmap.md",
+        "ru": "wiki/Roadmap-ru.md"
+      },
+      "titles": {
+        "en": "ODP Roadmap",
+        "ru": "Дорожная карта ODP"
+      },
+      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#14-versioning",
+      "audience": [
+        "general",
+        "agent"
+      ],
+      "status": "planning-informative",
+      "planningSources": [
+        "https://github.com/object-digital-passport/specifications/issues/181",
+        "https://github.com/object-digital-passport/specifications/issues/202"
+      ]
+    },
+    {
+      "id": "V0.8",
+      "type": "explanation",
+      "description": "Proposal preview and prototype work; not deployed.",
+      "files": {
+        "en": "wiki/V0.8.md",
+        "ru": "wiki/V0.8-ru.md"
+      },
+      "titles": {
+        "en": "v0.8 — next generation",
+        "ru": "v0.8 — следующее поколение"
+      },
+      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#14-versioning",
+      "audience": [
+        "general",
+        "agent"
+      ],
+      "status": "planning-informative",
+      "planningSources": [
+        "https://github.com/object-digital-passport/specifications/issues/181",
+        "https://github.com/object-digital-passport/specifications/issues/206"
+      ]
+    },
+    {
+      "id": "V1.0-Goals",
+      "type": "explanation",
+      "description": "Overview of the 13 required directions and recommended interoperability; #202 controls acceptance.",
+      "files": {
+        "en": "wiki/V1.0-Goals.md",
+        "ru": "wiki/V1.0-Goals-ru.md"
+      },
+      "titles": {
+        "en": "v1.0 — stable standard goals",
+        "ru": "v1.0 — цели стабильного стандарта"
+      },
+      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#14-versioning",
+      "audience": [
+        "general",
+        "agent"
+      ],
+      "status": "planning-informative",
+      "planningSources": [
+        "https://github.com/object-digital-passport/specifications/issues/202"
+      ]
+    },
+    {
+      "id": "Future-Research",
+      "type": "explanation",
+      "description": "Cryptographic agility, NFC hardware and future physical identifier research.",
+      "files": {
+        "en": "wiki/Future-Research.md",
+        "ru": "wiki/Future-Research-ru.md"
+      },
+      "titles": {
+        "en": "Future research",
+        "ru": "Будущие исследования"
+      },
+      "normative": "https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#14-versioning",
+      "audience": [
+        "general",
+        "agent"
+      ],
+      "status": "planning-informative",
+      "planningSources": [
+        "https://github.com/object-digital-passport/specifications/issues/119",
+        "https://github.com/object-digital-passport/specifications/issues/206",
+        "https://github.com/object-digital-passport/specifications/issues/202"
+      ]
     }
   ]
 }

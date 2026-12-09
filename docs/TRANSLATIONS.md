@@ -89,6 +89,10 @@ promoted to hard.
 | `docs/wiki/For-Brands.md` | `docs/wiki/For-Brands-ru.md` | translated |
 | `docs/wiki/For-Museums.md` | `docs/wiki/For-Museums-ru.md` | translated |
 | `docs/wiki/Glossary.md` | `docs/wiki/Glossary-ru.md` | translated |
+| `docs/wiki/Roadmap.md` | `docs/wiki/Roadmap-ru.md` | translated |
+| `docs/wiki/V0.8.md` | `docs/wiki/V0.8-ru.md` | translated |
+| `docs/wiki/V1.0-Goals.md` | `docs/wiki/V1.0-Goals-ru.md` | translated |
+| `docs/wiki/Future-Research.md` | `docs/wiki/Future-Research-ru.md` | translated |
 | `.github/profile/README.md` | `.github/profile/README.ru.md` | translated |
 | `docs/add-language.md` | `docs/add-language.ru.md` | translated |
 | `AGENTS.md` | — | none: canonical machine-facing repository instructions; bilingual Agent Guide provides reader-facing navigation |

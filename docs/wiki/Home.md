@@ -59,6 +59,10 @@ ODP charges no protocol fee. Reading requires no paid transaction. Creating a pa
 - [Frequently asked questions](FAQ.md)
 - [Why are project versions still changing?](Versions-and-Releases.md)
 
+## The future of ODP
+
+[ODP Roadmap](Roadmap.md) · [v0.8 — next generation](V0.8.md) · [v1.0 — stable standard goals](V1.0-Goals.md) · [Future research](Future-Research.md)
+
 ## For developers and AI agents
 
 [First local test](Developer-Quick-Start.md) · [Technical source map](Agent-Guide.md) · [Normative specification](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md)
