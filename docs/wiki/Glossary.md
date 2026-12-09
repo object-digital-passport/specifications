@@ -1,6 +1,6 @@
 # Plain-language glossary
 
-[Русский](Glossary-ru.md) · [Home](Home.md)
+**🇬🇧 English** · [🇷🇺 Русский](Glossary-ru.md) · [Home](Home.md)
 
 You do not need programming knowledge to read a passport. Here are the words you may encounter.
 

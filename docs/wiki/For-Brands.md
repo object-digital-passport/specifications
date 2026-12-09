@@ -1,6 +1,6 @@
 # I make products or editions
 
-[Русский](For-Brands-ru.md) · [Home](Home.md)
+**🇬🇧 English** · [🇷🇺 Русский](For-Brands-ru.md) · [Home](Home.md)
 
 You make shirts, designer objects or a limited sneaker release. What happens to product information if your online shop changes or closes in ten years?
 

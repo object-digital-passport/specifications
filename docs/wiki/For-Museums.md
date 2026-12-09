@@ -1,6 +1,6 @@
 # I work with collections or expertise
 
-[Русский](For-Museums-ru.md) · [Home](Home.md)
+**🇬🇧 English** · [🇷🇺 Русский](For-Museums-ru.md) · [Home](Home.md)
 
 A work enters a collection. It may arrive with an artist's passport, photographs and documents, or just the object itself. Years later, new research appears and the museum may change its collection system.
 

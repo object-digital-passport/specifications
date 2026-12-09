@@ -1,6 +1,6 @@
 # AI agent source map
 
-[Русский](Agent-Guide-ru.md) · [Home](Home.md)
+**🇬🇧 English** · [🇷🇺 Русский](Agent-Guide-ru.md) · [Home](Home.md)
 
 **Type:** reference · **Version:** v0.7 · **Status:** informative
 
