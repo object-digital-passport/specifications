@@ -1,5 +1,7 @@
 # Security model — redesigned 0.7, ABI `0.7-redesign-8`
 
+**🇬🇧 English** · [🇷🇺 Русский](ru/SECURITY.md)
+
 Normative behavior: [SPEC](../SPEC.md). Terms: [glossary](GLOSSARY.md). Release evidence: [sealed `0.7-redesign-6` checks](../review/audit-handoff-abi6/TESTS_AND_ANALYSIS.md), which do not cover the current sources.
 The earlier security guide is archived under `review/astra/legacy-docs/docs/SECURITY.md`.
 

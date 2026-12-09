@@ -1,5 +1,7 @@
 # ODP 0.7 implementation boundaries — ABI 0.7-redesign-8
 
+**🇬🇧 English** · [🇷🇺 Русский](ru/PROTOCOL_TRACKS.md)
+
 Informative; [English SPEC](../SPEC.md) is normative. The older Track A/B descriptions are superseded;
 their snapshot remains in [the sealed source](../review/audit-handoff-abi6/SOURCE/docs/PROTOCOL_TRACKS.md).
 

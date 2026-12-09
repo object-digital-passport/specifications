@@ -53,3 +53,7 @@ Welcome feedback from anyone, including first-time readers with no technical ski
 ## Author approval and public copy
 
 Treat the signed founder introduction as approved authored material, not a place for agent commentary. Preserve the approved wording and faithful translations. Do not append fact-check notes, editorial qualifications, new personal claims, or statements in the founder's voice without explicit approval. Report factual concerns to the founder separately, with evidence and proposed changes; seek approval before publishing any substantive correction. Keep migration, publication, review and testing-process notes in maintainer documentation, PR descriptions or review reports, not public onboarding text. This does not authorize removal of accurate protocol limitations or safety instructions. Before publication, inspect both languages of all affected reader-facing pages for unauthorized additions, internal annotations, and consistency with the approved content.
+
+## Language navigation
+
+Where a document has multiple language versions, use a consistent language switcher. List English first, Russian second. The current language is bold plain text, not a link; other languages link to the corresponding document. Keep the add-language link on a separate line where present. Do not mark one language as active on a shared bilingual index. Preserve normative text and historical evidence.

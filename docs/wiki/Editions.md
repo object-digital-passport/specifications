@@ -1,6 +1,6 @@
 # Editions and activation
 
-[Русский](Editions-ru.md) · [Home](Home.md)
+**🇬🇧 English** · [🇷🇺 Русский](Editions-ru.md) · [Home](Home.md)
 
 Imagine a run of 500 identical shirts. There is no need to issue 500 separate passports: one passport describes the run, while a number and concealed code distinguish individual units.
 

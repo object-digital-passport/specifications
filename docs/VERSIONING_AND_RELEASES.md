@@ -1,5 +1,7 @@
 # Versioning and releases
 
+**🇬🇧 English** · [🇷🇺 Русский](ru/VERSIONING_AND_RELEASES.md)
+
 *How a release **note** is written — sections, jargon rules, publishing commands — is [`.github/RELEASE_TEMPLATE.md`](../.github/RELEASE_TEMPLATE.md). This page is about tags and branches.*
 
 *Author: Andrei Chernikov*

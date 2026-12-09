@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/object-digital-passport/specifications/blob/main/.github/profile/README.md">🇬🇧 English</a> &nbsp;·&nbsp;
+  <strong>🇬🇧 English</strong> &nbsp;·&nbsp;
   <a href="https://github.com/object-digital-passport/specifications/blob/main/.github/profile/README.ru.md">🇷🇺 Русский</a><br>
   <a href="https://github.com/object-digital-passport/specifications/blob/main/docs/add-language.md"><strong>＋ Want to add a language?</strong></a>
 </p>

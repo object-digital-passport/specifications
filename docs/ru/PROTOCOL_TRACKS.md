@@ -1,5 +1,7 @@
 # Границы реализации ODP 0.7 — ABI 0.7-redesign-8
 
+[🇬🇧 English](../PROTOCOL_TRACKS.md) · **🇷🇺 Русский**
+
 Нормативна [английская SPEC](../../SPEC.md); [английская версия](../PROTOCOL_TRACKS.md).
 Прежние Track A/B заменены; снимок сохранён в [аудиторском SOURCE](../../review/audit-handoff-abi6/SOURCE/docs/ru/PROTOCOL_TRACKS.md).
 

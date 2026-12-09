@@ -1,5 +1,7 @@
 # Runtime size — redesigned 0.7
 
+**🇬🇧 English** · [🇷🇺 Русский](ru/EIP170_STRATEGY.md)
+
 The core uses internal/inlined `ODPPassportLib` functions. There is no separately deployed library or link
 reference. Satellites have independent runtime limits. `npm run compile` fails if any deployable runtime
 exceeds 24576 bytes or has external library links; local EDR also enforces the limit.
