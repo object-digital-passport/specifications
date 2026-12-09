@@ -16,7 +16,7 @@ and a separately authorized wallet flow. Obtain the assigned passport ID from re
 create a separate receipt.json, and leave passport.json unchanged. No real wallet integration or ZIP parser
 is claimed by these offline modules. See SPEC.md for the client obligations and deployment generation pins.
 
-## Mint operation identity (ABI 0.7-redesign-8)
+## Mint operation identity (v0.7)
 
 The second core mint argument is a nonzero bytes32 operationId, not a principal string. Persist an operation
 ID, exact prepared inputs and chain/registry/issuer before sending. Retry that same operation; query
@@ -76,7 +76,7 @@ Run the already installed local dependencies with `node tools/check-vectors.mjs`
 `node --test tools/test/*.test.mjs` from `chain/`. Installing dependencies needs network access and is not
 part of the currently authorized offline documentation task.
 
-## Public preview copy (ABI 0.7-redesign-8)
+## Public preview copy (v0.7)
 
 The mint tuple is `core, dataHash, imageHash, previewHash, fileHash, anchorsHash, anchorTypesMask, editionCommitment`.
 `previewHash` is SHA-256 of the exact bytes of the public lightweight copy of the primary photo (JPEG, at most
@@ -89,7 +89,7 @@ only next to a `photo` with `role: "primary"`, and different from the primary ha
 `validateBundleEntries` requires the copy payload and rejects it above 1048576 bytes; it does not decode JPEG
 or inspect metadata. `schema/examples/0.7/physical-preview.json` and `schema/vectors/physical-preview.*` are the reference case.
 
-## ABI7 issuance roles and print finalization
+## v0.7 issuance roles and print finalization
 
 `prepareIssuance(document,{issuer,issuerType,addressListBytes})` requires a C/B/P/M issuer type read from the pinned registry. Non-unique models and unit anchor bits require B. The helper validates supplied context; only the contract authenticates the caller. `preparePassport` remains a generic integrity/serialization helper, not a complete issuance preflight. The CLI accepts `prepare FILE ISSUER ISSUER_TYPE [ADDRESS_LIST]`.
 

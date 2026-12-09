@@ -1,4 +1,4 @@
-> **Historical / superseded for ABI `0.7-redesign-8`.** This optional draft is not an implemented ABI6 theft/status feature. Any added JSON fields must satisfy the current schema; no mutable object-event API exists in core. Current rules: [SPEC](../SPEC.md), [glossary](GLOSSARY.md). No wallet or external-network actions are authorized by this page.
+> **Historical / superseded by v0.7.** This optional draft is not an implemented theft/status feature. Any added JSON fields must satisfy the current schema; no mutable object-event API exists in core. Current rules: [SPEC](../SPEC.md), [glossary](GLOSSARY.md). No wallet or external-network actions are authorized by this page.
 
 # ODP Object ID Compatibility Profile · v0.5 draft
 
