@@ -21,7 +21,7 @@ labels: []
 
 No advance comment, permission or tracker creation is required. This issue is for coordination and progress, not an entry gate.
 
-**Choose a page:** expand a group below and open an English source link. Copy its path or URL into PAGE in the AI prompt, or translate manually. The progress table shows existing work.
+**Choose a page:** open the [translation catalogue](https://github.com/object-digital-passport/specifications/blob/main/docs/add-language.md#translation-catalogue) or expand a group below and open an English source link. Copy its path or URL into PAGE in the AI prompt, or translate manually. The progress table shows existing work.
 
 ## Progress
 
@@ -101,13 +101,13 @@ Expand the groups below. Check an item only after human review and publication. 
 
 Coordinate the following public repository entry pages with maintainers; start with one README. These are optional scope items, not a requirement for every contributor. Record the source repository and commit, target path, review status and PR in this language's tracker. Do not duplicate translation trackers, and do not add private-repository details here.
 
-- [ ] [Playground](https://github.com/object-digital-passport/playground) — README
-- [ ] [Research](https://github.com/object-digital-passport/research) — README
-- [ ] [Swift Core](https://github.com/object-digital-passport/swift-core) — README, after English source is approved
-- [ ] [Design Kit](https://github.com/object-digital-passport/design-kit) — README
-- [ ] [Profile Directory](https://github.com/object-digital-passport/odp-profile-directory) — README
-- [ ] [Directory v0.6](https://github.com/object-digital-passport/odp-directory-v0.6) — README (historical generation)
-- [ ] [Reference website](https://github.com/object-digital-passport/object-digital-passport.github.io) — README; interface strings tracked separately in [website issue #8](https://github.com/object-digital-passport/object-digital-passport.github.io/issues/8)
+- [ ] [Playground](https://github.com/object-digital-passport/playground/blob/main/README.md) — README
+- [ ] [Research](https://github.com/object-digital-passport/research/blob/main/README.md) — README
+- [ ] [Swift Core](https://github.com/object-digital-passport/swift-core/blob/main/README.md) — README, after English source is approved
+- [ ] [Design Kit](https://github.com/object-digital-passport/design-kit/blob/main/README.md) — README
+- [ ] [Profile Directory](https://github.com/object-digital-passport/odp-profile-directory/blob/main/README.md) — README
+- [ ] [Directory v0.6](https://github.com/object-digital-passport/odp-directory-v0.6/blob/main/README.md) — README (historical generation)
+- [ ] [Reference website](https://github.com/object-digital-passport/object-digital-passport.github.io/blob/main/README.md) — README; interface strings tracked separately in [website issue #8](https://github.com/object-digital-passport/object-digital-passport.github.io/issues/8)
 - [ ] Additional public documents (agree on exact files; split into smaller items)
 
 Specifications' file register covers this repository only. Track other repositories in the progress table and use their own review and publication processes. For translated Issues record the English source snapshot, review and publication date. Keep the live English task checkboxes as the only interactive completion controls. Separate GitHub Wiki publication is a maintainer task; repository Wiki checks do not confirm a live Wiki sync.
