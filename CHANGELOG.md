@@ -27,46 +27,37 @@ its own history; what is recorded here from now on is the protocol.
 
 ## [0.7.1] - 2026-11-22
 
-**Documentation and tooling pre-release for the deployed 0.7 generation.** The Polygon registry, contract sources, ABI `0.7-redesign-8` and `passport.json` schema 0.7 stay the same.
-
-**Snapshot refresh — 2026-12-09.** The pre-release first published on 2026-11-22 is being consolidated with subsequent documentation and tooling changes. The [original snapshot](https://github.com/object-digital-passport/specifications/tree/5d74a995baf484e9833f1f9d3d0e25def1dd4f13) remains available by commit. The v0.7 deployment and file format are unchanged; v0.8 remains a proposal preview.
+**Documentation and tooling pre-release for the deployed 0.7 generation, refreshed on 2026-12-09.** The Polygon registry, contract sources, ABI `0.7-redesign-8` and `passport.json` schema 0.7 stay the same. This consolidates the changes since v0.7; the [original pre-release snapshot](https://github.com/object-digital-passport/specifications/tree/5d74a995baf484e9833f1f9d3d0e25def1dd4f13) remains available by commit. The v0.8 preview is a separate proposal, not part of the deployed protocol. Independent audit and full client conformance remain outstanding.
 
 ### Added
 
-- Published the approved Polygon mainnet generation manifest and deployment record for the v0.7 registry and its nine satellites. All ten contracts were source-verified on Polygonscan from the pinned compiler input. See [the deployment table](SPEC.md#7-networks-and-generations), [#161](https://github.com/object-digital-passport/specifications/pull/161) and [#162](https://github.com/object-digital-passport/specifications/pull/162).
-
-- Added a complete bilingual, 22-page-per-language Wiki, including role-specific guides, FAQ, glossary, onboarding, independent verification and storage, NFC boundaries, roadmap and future research. Added a catalogue, navigation validation and AI-agent source map (#211–#219).
-- Added translation onboarding, locale progress tracking and a reusable AI prompt with compact page codes (#218, #222). Aligned contribution guidance with the five working groups and public roadmap (#204).
-- Added safe Wiki publication tooling with reviewed initial migration, drift detection and preservation of unmanaged pages (#224).
+- **Authenticated deployment record.** Published the approved Polygon mainnet generation manifest and deployment record for the v0.7 registry and its nine satellites. All ten contracts were source-verified on Polygonscan from the pinned compiler input. See [the deployment table](SPEC.md#7-networks-and-generations), [#161](https://github.com/object-digital-passport/specifications/pull/161) and [#162](https://github.com/object-digital-passport/specifications/pull/162).
+- **Bilingual documentation.** Added [22 Wiki pages per language](docs/wiki/README.md), covering first steps, issuance, independent verification, storage, physical protection, editions, profiles, statements, role-specific guidance, versions and research. A machine-readable catalogue, navigation checks and an [AI-agent source map](docs/wiki/Agent-Guide.md) distinguish explanatory material from the normative specification. The [public roadmap](https://github.com/object-digital-passport/specifications/issues/181) and [v1.0 readiness checklist](https://github.com/object-digital-passport/specifications/issues/202) are separate planning sources.
+- **Translation onboarding.** Added a [language guide](docs/add-language.md), locale tracker template, source-revision and digest tracking, and a [reusable AI prompt](docs/translation-prompt.md) for individual pages or the core translation set. Compact page codes support narrow screens. Automated checks detect structural drift; they do not establish human translation quality. See [#218](https://github.com/object-digital-passport/specifications/pull/218) and [#222](https://github.com/object-digital-passport/specifications/pull/222).
+- **Safe Wiki publication.** Added catalogue-driven rendering, navigation and asset resolution, initial migration review, detection of conflicting edits and preservation of unmanaged pages. The [publication workflow](.github/workflows/wiki.yml) checks a candidate before publishing; adding the workflow does not establish that the separate Wiki has already been synchronized. See [#224](https://github.com/object-digital-passport/specifications/pull/224).
 
 ### Changed
 
-- **Clarify Safe execution evidence (CA-5.9).** A mined reverted outer transaction remains visible through its failed receipt, although its logs and Safe nonce changes are rolled back. Distinguish that receipt from an absent execution event, simulation failure, and the status of the ODP operation itself. No contract, ABI or deployment change.
-
-- **The README is the front page again.** The rewrite for ABI `0.7-redesign-7` had replaced it with an audit-status page. The cover, badges, the note to prospective contributors, the quick start, the plain-words explanation, the diagrams, the profile types and the FAQ are back, updated to what v0.7 is: a registration fact rather than a diary, a short withdrawal window, separate check results instead of one verdict, ten contracts with nobody in charge, and the deployed registry address. `README.ru.md` is restored the same way.
-
-- Updated Hardhat to 3.22.0, its Mocha/Ethers toolbox to 4.0.0, dotenv to 18.0.10 and the Markdown renderer to marked 18.2.0. Issue templates use the repository's existing labels. The [versioning guide](docs/VERSIONING_AND_RELEASES.md) now identifies the approved deployment.
-
-- Reorganized the bilingual project and organization entry points, separated explanatory guides from normative rules, and clarified independent checks, long-term availability, print finalization and development status. Updated diagrams for registration, hash verification, all nine satellite contracts and the portable archive (#214, #215, #219, #223).
-- Updated release introductions and verification links to distinguish v0.7 from earlier generations and remove unconditional lifetime claims. Removed unused declarations from reference tests (#197). Updated the Markdown renderer to marked 18.4.0 (#196, #208).
+- **Clarified Safe execution evidence (CA-5.9).** A mined reverted outer transaction remains visible through its failed receipt, although its logs and Safe nonce changes are rolled back. Distinguish that receipt from an absent execution event, simulation failure, and the status of the ODP operation itself. No contract, ABI or deployment change.
+- **Rebuilt the public entry points.** The English and Russian project README and organization profile now explain the registry as a registration record rather than a diary, its immutable core and nine satellites, the short withdrawal window, separate verification results, costs and independent storage. The signed founder introduction is preserved. The [contribution guide](docs/CONTRIBUTING.md) explains the five working groups and routes contributors to existing tasks ([#204](https://github.com/object-digital-passport/specifications/pull/204)).
+- **Reworked the registration and verification diagrams.** The diagrams show how canonical passport data and original file bytes are hashed before registration, how the portable `.odpass` archive is completed with the receipt afterward, and how independently obtained materials are checked against registered commitments. Matching hashes establish integrity of checked data, not physical authenticity; missing materials remain unchecked. The architecture diagram identifies all nine satellites. See [#214](https://github.com/object-digital-passport/specifications/pull/214), [#215](https://github.com/object-digital-passport/specifications/pull/215), [#219](https://github.com/object-digital-passport/specifications/pull/219) and [#223](https://github.com/object-digital-passport/specifications/pull/223).
+- **Release and documentation language.** Clarified the distinction between record persistence and availability of the original chain and files; secure NFC remains in development. Release notes use the v0.7 verifier and a separate link for earlier generations, without unconditional lifetime guarantees. Updated the release template and style check together. The versioning guide identifies the approved deployment; issue templates use existing labels.
+- **Tooling.** Updated Hardhat to 3.22.0, its Mocha/Ethers toolbox to 4.0.0, dotenv to 18.0.10 and the Markdown renderer to marked 18.4.0 (via 18.2.0 and 18.2.1). Removed unused declarations from reference tests ([#197](https://github.com/object-digital-passport/specifications/pull/197)). No production contract source or schema change.
 
 ### Fixed
 
 - **Clarified canonical JSON (§10, rule 5).** Compact UTF-8 has no BOM, no spaces outside strings and no trailing newline. The canonical bytes and hashes are unchanged. Thanks to [@tylrcc in #184](https://github.com/object-digital-passport/specifications/pull/184).
 - **Proofread the English and Russian guides.** Removed the duplicated NFC section, linked it from the contents and fixed formatting of file names and identifiers. Thanks to [@kamrullab in #191](https://github.com/object-digital-passport/specifications/pull/191).
-- Fixed the offline edition CLI example to pass the required registered issuer type before the address-list file.
-- The mainnet deployment preflight allows a fee cap below twice the base fee when it still covers the current base fee and priority fee. See [#160](https://github.com/object-digital-passport/specifications/pull/160).
+- **Edition tooling example.** Fixed the offline edition CLI example to pass the required registered issuer type before the address-list file.
+- **Deployment preflight.** The mainnet deployment preflight allows a fee cap below twice the base fee when it still covers the current base fee and priority fee. See [#160](https://github.com/object-digital-passport/specifications/pull/160).
 
 ### Security
 
-- Updated the test toolchain to minimatch 11.0.9, serialize-javascript 7.1.4 and glob 14.0.6 for Mocha. See [minimatch](https://github.com/advisories/GHSA-g3hv-75wg-m249), [serialize-javascript](https://github.com/advisories/GHSA-m5mm-p8h7-m29v) and [glob](https://github.com/advisories/GHSA-3g3m-2fjr-6pw4).
-
-- Updated the locked minimatch dependency (#210).
+- **Dependency updates.** Updated the test toolchain to minimatch 11.0.10 (via 11.0.9; [#210](https://github.com/object-digital-passport/specifications/pull/210)), serialize-javascript 7.1.4 and glob 14.0.6 for Mocha. See [minimatch](https://github.com/advisories/GHSA-g3hv-75wg-m249), [serialize-javascript](https://github.com/advisories/GHSA-m5mm-p8h7-m29v) and [glob](https://github.com/advisories/GHSA-3g3m-2fjr-6pw4). Toolchain updates do not constitute an independent audit of deployed contracts.
 
 ### Removed
 
-- **Sixteen internal working notes (`ODP_*.md`) no longer sit in the repository root.** They were audit briefs, plans and hand-off tasks written while the 0.7 line was being designed, not part of the standard. The root holds the standard, the changelog and the README again. What they concluded is in `SPEC.md`, this changelog and the documents the decisions changed; the files stay in the git history. Every link to them was removed, and the `docs/TRANSLATIONS.md` rows for them are gone.
-
+- **Sixteen internal working notes (`ODP_*.md`) no longer sit in the repository root.** They were audit briefs, plans and hand-off tasks written while the 0.7 line was being designed, not part of the standard. Their conclusions are in the specification, changelog and relevant documents; the original files remain in git history. Links to them and their translation registry rows were removed.
 
 ## [0.7] - 2026-09-25
 
