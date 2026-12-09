@@ -1,0 +1,64 @@
+name: Publish approved v0.7.1 snapshot
+on:
+  push:
+    branches:
+      - release/publish-v0.7.1-20261209
+    paths:
+      - .github/workflows/publish-approved-v071.yml
+permissions:
+  contents: write
+concurrency:
+  group: publish-approved-v071-20261209
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.repository == 'object-digital-passport/specifications'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: object-digital-passport/specifications
+      TARGET: 2b0ba5cdde441069f31119f43b9b519b3408b6a0
+      OLD: 5d74a995baf484e9833f1f9d3d0e25def1dd4f13
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: 2b0ba5cdde441069f31119f43b9b519b3408b6a0
+          fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - name: Validate approved source and existing releases
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$TARGET"
+          test "$(git rev-parse HEAD^{tree})" = "c0cac3b058f6dc18ad40563d41b243372ea60d67"
+          git merge-base --is-ancestor "$OLD" "$TARGET"
+          test -z "$(git diff --name-only "$OLD" "$TARGET" -- SPEC.md docs/ru/SPEC.md chain/contracts schema chain/generations.json chain/deploy/output)"
+          node chain/tools/lint_release_notes.mjs
+          test "$(gh api "repos/$GH_REPO/git/ref/tags/v0.7.1" --jq .object.sha)" = "$OLD"
+          test "$(gh release view v0.7.1 --json isPrerelease,isDraft --jq '.isPrerelease and (.isDraft | not)')" = true
+          gh release list --limit 50 --json tagName --jq '.[].tagName' > "$RUNNER_TEMP/odp-release-tags"
+          while IFS= read -r tag; do
+            case "$tag" in v0.1|v0.2|v0.3|v0.4|v0.4.1|v0.6|v0.7|v0.7.1|v0.8) ;; *) echo "Unexpected release: $tag"; exit 1 ;; esac
+            test -f "docs/releases/$tag.md"
+            gh api "repos/$GH_REPO/git/ref/tags/$tag" --jq .object.sha
+          done < "$RUNNER_TEMP/odp-release-tags"
+          test "$(wc -l < "$RUNNER_TEMP/odp-release-tags")" = 9
+      - name: Advance only the approved pre-release tag
+        shell: bash
+        run: |
+          set -euo pipefail
+          git push --force-with-lease="refs/tags/v0.7.1:$OLD" origin "$TARGET:refs/tags/v0.7.1"
+          test "$(gh api "repos/$GH_REPO/git/ref/tags/v0.7.1" --jq .object.sha)" = "$TARGET"
+      - name: Synchronize release notes from the approved snapshot
+        shell: bash
+        run: |
+          set -euo pipefail
+          while IFS= read -r tag; do
+            gh release edit "$tag" --notes-file "docs/releases/$tag.md"
+          done < "$RUNNER_TEMP/odp-release-tags"
+          node chain/tools/check_published_releases.mjs
+          test "$(gh release view v0.7.1 --json isPrerelease,isDraft --jq '.isPrerelease and (.isDraft | not)')" = true
+          test "$(gh api "repos/$GH_REPO/git/ref/tags/v0.7.1" --jq .object.sha)" = "$TARGET"
+          printf 'Published and verified v0.7.1 at %s\n' "$TARGET"
