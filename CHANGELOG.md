@@ -29,9 +29,15 @@ its own history; what is recorded here from now on is the protocol.
 
 **Documentation and tooling pre-release for the deployed 0.7 generation.** The Polygon registry, contract sources, ABI `0.7-redesign-8` and `passport.json` schema 0.7 stay the same.
 
+**Snapshot refresh — 2026-12-09.** The pre-release first published on 2026-11-22 is being consolidated with subsequent documentation and tooling changes. The [original snapshot](https://github.com/object-digital-passport/specifications/tree/5d74a995baf484e9833f1f9d3d0e25def1dd4f13) remains available by commit. The v0.7 deployment and file format are unchanged; v0.8 remains a proposal preview.
+
 ### Added
 
 - Published the approved Polygon mainnet generation manifest and deployment record for the v0.7 registry and its nine satellites. All ten contracts were source-verified on Polygonscan from the pinned compiler input. See [the deployment table](SPEC.md#7-networks-and-generations), [#161](https://github.com/object-digital-passport/specifications/pull/161) and [#162](https://github.com/object-digital-passport/specifications/pull/162).
+
+- Added a complete bilingual, 22-page-per-language Wiki, including role-specific guides, FAQ, glossary, onboarding, independent verification and storage, NFC boundaries, roadmap and future research. Added a catalogue, navigation validation and AI-agent source map (#211–#219).
+- Added translation onboarding, locale progress tracking and a reusable AI prompt with compact page codes (#218, #222). Aligned contribution guidance with the five working groups and public roadmap (#204).
+- Added safe Wiki publication tooling with reviewed initial migration, drift detection and preservation of unmanaged pages (#224).
 
 ### Changed
 
@@ -40,6 +46,9 @@ its own history; what is recorded here from now on is the protocol.
 - **The README is the front page again.** The rewrite for ABI `0.7-redesign-7` had replaced it with an audit-status page. The cover, badges, the note to prospective contributors, the quick start, the plain-words explanation, the diagrams, the profile types and the FAQ are back, updated to what v0.7 is: a registration fact rather than a diary, a short withdrawal window, separate check results instead of one verdict, ten contracts with nobody in charge, and the deployed registry address. `README.ru.md` is restored the same way.
 
 - Updated Hardhat to 3.22.0, its Mocha/Ethers toolbox to 4.0.0, dotenv to 18.0.10 and the Markdown renderer to marked 18.2.0. Issue templates use the repository's existing labels. The [versioning guide](docs/VERSIONING_AND_RELEASES.md) now identifies the approved deployment.
+
+- Reorganized the bilingual project and organization entry points, separated explanatory guides from normative rules, and clarified independent checks, long-term availability, print finalization and development status. Updated diagrams for registration, hash verification, all nine satellite contracts and the portable archive (#214, #215, #219, #223).
+- Updated release introductions and verification links to distinguish v0.7 from earlier generations and remove unconditional lifetime claims. Removed unused declarations from reference tests (#197). Updated the Markdown renderer to marked 18.4.0 (#196, #208).
 
 ### Fixed
 
@@ -51,6 +60,8 @@ its own history; what is recorded here from now on is the protocol.
 ### Security
 
 - Updated the test toolchain to minimatch 11.0.9, serialize-javascript 7.1.4 and glob 14.0.6 for Mocha. See [minimatch](https://github.com/advisories/GHSA-g3hv-75wg-m249), [serialize-javascript](https://github.com/advisories/GHSA-m5mm-p8h7-m29v) and [glob](https://github.com/advisories/GHSA-3g3m-2fjr-6pw4).
+
+- Updated the locked minimatch dependency (#210).
 
 ### Removed
 
