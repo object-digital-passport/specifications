@@ -1,8 +1,8 @@
-# Security model — redesigned 0.7, ABI `0.7-redesign-8`
+# Security model — ODP v0.7
 
 **🇬🇧 English** · [🇷🇺 Русский](ru/SECURITY.md)
 
-Normative behavior: [SPEC](../SPEC.md). Terms: [glossary](GLOSSARY.md). Release evidence: [sealed `0.7-redesign-6` checks](../review/audit-handoff-abi6/TESTS_AND_ANALYSIS.md), which do not cover the current sources.
+Normative behavior: [SPEC](../SPEC.md). Terms: [glossary](GLOSSARY.md). Release evidence: [sealed historical audit checks](../review/audit-handoff-abi6/TESTS_AND_ANALYSIS.md), which do not cover the current sources.
 The earlier security guide is archived under `review/astra/legacy-docs/docs/SECURITY.md`.
 
 | Surface | Enforced | Not established |
@@ -38,7 +38,7 @@ core observes no printer, cannot prevent external printing, and the application-
 implemented in this repository. A compromised key can finalize a passport and thereby close the legitimate
 issuer's own correction window.
 
-`previewHash`, added in `0.7-redesign-8`, commits a lighter public copy of the primary photo. The core checks
+`previewHash`, included in the deployed v0.7 interface, commits a lighter public copy of the primary photo. The core checks
 only that a nonzero value comes with a nonzero `imageHash` and differs from it; it cannot check size, metadata
 or that the copy shows the same picture. Upload services, pinning services, gateways and sponsors are
 replaceable conveniences, and every fetched file is accepted by hash only (SPEC §22.19). A gas sponsor in 0.7

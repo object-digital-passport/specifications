@@ -1,9 +1,9 @@
-# Glossary — ODP 0.7, ABI `0.7-redesign-8`
+# Glossary — ODP v0.7
 
 **🇬🇧 English** · [🇷🇺 Русский](ru/GLOSSARY.md)
 
 Informative. [SPEC.md](../SPEC.md) is normative; where this page and SPEC disagree, SPEC wins.
-Terms from v0.6 guides and from the sealed ABI6 audit package are marked where they no longer apply.
+Terms from v0.6 guides and from the sealed historical audit package are marked where they no longer apply.
 Nothing here asserts that a generation is deployed or that any check is implemented in a client.
 
 ## Identity and generations
@@ -24,15 +24,12 @@ institutional proofs, concerns and institutional assessments. Nothing verifies t
 to chain ID, registry address, satellite addresses, deployed runtime hashes, ABI identity, deployment blocks
 and source/build identity. A generation identifier is never reassigned.
 
-**ABI generation** — the exact interface identifier of the registry code, currently `0.7-redesign-8`.
-The earlier `0.7-redesign-7` (approved release bundle), `0.7-redesign-6` (the sealed audit package) and the
-original 0.7 line are **incompatible**.
+**ABI generation** — the exact machine-readable interface identifier of the registry code. Use the [authenticated deployment manifest](../chain/generations.json); earlier development snapshots are **incompatible**. This identifier is not a public release version.
 
 **Packed version byte / `CONTRACT_VERSION`** — `major*16 + minor`, currently `7`. It does **not** identify an
 ABI, a build or a generation. Never select a contract or a decoder from it.
 
-**`approvedGenerations`** — the list in `chain/generations.json`. It is deliberately empty: no deployment
-produced by this work is approved.
+**`approvedGenerations`** — the list in `chain/generations.json`. It lists the approved v0.7 Polygon deployment; see SPEC §7.
 
 ## Core registry
 

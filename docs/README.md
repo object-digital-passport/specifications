@@ -1,10 +1,10 @@
-# Current ODP v0.7.1 documentation — protocol 0.7, ABI 0.7-redesign-8
+# ODP v0.7.1 documentation
 
 **🇬🇧 English** · [🇷🇺 Русский](ru/README-docs.md)
 
 [English SPEC](../SPEC.md) is normative. Start with [security](SECURITY.md), [glossary](GLOSSARY.md), [tools](../chain/tools/README.md) and [deployment](../chain/deploy/README.md). [Russian index](ru/README-docs.md).
 
-The [sealed audit package](../review/audit-handoff-abi6/README.md) describes the earlier ABI `0.7-redesign-6` and does not certify the current sources; its hashes and reports are unchanged. The approved `0.7-redesign-7` release bundle (`review/v07-abi7-release/`) is also a past snapshot; `0.7-redesign-8` adds the immutable `previewHash` (SPEC §8, §9, §22.19). Architecture reviews, release decisions, ADRs, old audit/task briefs, v0.6 guides and legacy edition designs below are historical inputs, not instructions for this generation. In particular, profile stop, mint-agent, unit-passport hooks, governance/freeze, a single 72-hour revocation window and mandatory Amoy no longer describe this implementation. Old diagrams and error tables apply only to their named historical line.
+The [sealed audit package](../review/audit-handoff-abi6/README.md) describes an earlier development snapshot and does not certify the current sources; its hashes and reports are unchanged. The [earlier build](../review/v07-abi7-release/README.md) is also historical; the deployed v0.7 interface includes the immutable `previewHash` (SPEC §8, §9, §22.19). Architecture reviews, release decisions, ADRs, old audit/task briefs, v0.6 guides and legacy edition designs below are historical inputs, not instructions for this generation. In particular, profile stop, mint-agent, unit-passport hooks, governance/freeze, a single 72-hour revocation window and mandatory Amoy no longer describe this implementation. Old diagrams and error tables apply only to their named historical line.
 
 The current bundle has `passport.json`, `generation.json`, `receipt.json`, `manifest.json`, and payloads at `files/<sha256hex>`, including the lighter public photo copy when one exists. Reference tools validate extracted entries, not ZIP transport or authenticated chain state. The contracts are deployed on Polygon mainnet on 2026-09-25 (registry `0x3281492981DCD492cc2F7c17398134e1D3B5CA1F`, all addresses in SPEC §7); app readiness and physical issuance are separate open gates. Amoy is not used.
 

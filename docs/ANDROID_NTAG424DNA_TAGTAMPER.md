@@ -1,4 +1,4 @@
-> **Historical / superseded for ABI `0.7-redesign-8`.** NFC hardware/transport is deferred for this release; this legacy guide does not establish implemented or physically verified support. Current rules: [SPEC](../SPEC.md), [glossary](GLOSSARY.md). No wallet or external-network actions are authorized by this page.
+> **Historical / superseded by v0.7.** NFC hardware/transport is deferred for this release; this legacy guide does not establish implemented or physically verified support. Current rules: [SPEC](../SPEC.md), [glossary](GLOSSARY.md). No wallet or external-network actions are authorized by this page.
 
 # Android guide: NTAG 424 DNA TagTamper with ODP
 

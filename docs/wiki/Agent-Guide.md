@@ -21,7 +21,7 @@ This page routes researchers, developers and AI agents to evidence. It defines n
 | --- | --- |
 | [Protocol rules](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md) | English normative text; select relevant section. |
 | [Deployment identity](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/chain/generations.json) | Chain, registry, runtime/ABI and satellite pins. |
-| [Approved build](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/review/v07-abi8-release/README.md) | ABI8 compiler input, not merely sourceCommit. |
+| [Approved build](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/review/v07-abi8-release/README.md) | Approved deployment compiler input, not merely sourceCommit. |
 | [Data format](https://github.com/object-digital-passport/specifications/tree/664455e981ccbbb62859ea5f78495fee316e32b5/schema) | Machine-readable schemas and bundle layout. |
 | [Conformance](https://github.com/object-digital-passport/specifications/tree/664455e981ccbbb62859ea5f78495fee316e32b5/schema/vectors) | Canonical bytes, hashes, edition and operation vectors. |
 | [Implementation](https://github.com/object-digital-passport/specifications/tree/664455e981ccbbb62859ea5f78495fee316e32b5/chain/contracts) | Solidity source; inspect actual implementation. |
