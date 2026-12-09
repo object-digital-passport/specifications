@@ -46,6 +46,8 @@ Track progress in this single issue. Check an item only when its reviewed transl
 - [ ] `docs/wiki/Future-Research.md`
 - [ ] Roadmap Issue #181 (collapsed translation; maintainer publication)
 - [ ] v1.0 checklist Issue #202 (collapsed translation; no duplicate interactive checkboxes)
+- [ ] Hardware research Issue #119 (collapsed translation; English tasks remain authoritative)
+- [ ] NFC research and release-gate Issue #206 (collapsed translation; English tasks remain authoritative)
 
 ## 4 — Technical guides
 
@@ -60,7 +62,18 @@ Track progress in this single issue. Check an item only when its reviewed transl
 
 ## 5 — Further material
 
-- [ ] Additional public documents and repositories (agree on exact files; split into smaller items)
+Coordinate the following public repository entry pages with maintainers; start with one README. These are optional scope items, not a requirement for every contributor. Record the source repository and commit, target path, review status and PR in this language's tracker. Do not duplicate translation trackers, and do not add private-repository details here.
+
+- [ ] [Playground](https://github.com/object-digital-passport/playground) — README
+- [ ] [Research](https://github.com/object-digital-passport/research) — README
+- [ ] [Swift Core](https://github.com/object-digital-passport/swift-core) — README, after English source is approved
+- [ ] [Design Kit](https://github.com/object-digital-passport/design-kit) — README
+- [ ] [Profile Directory](https://github.com/object-digital-passport/odp-profile-directory) — README
+- [ ] [Directory v0.6](https://github.com/object-digital-passport/odp-directory-v0.6) — README (historical generation)
+- [ ] [Reference website](https://github.com/object-digital-passport/object-digital-passport.github.io) — README; interface strings tracked separately in [website issue #8](https://github.com/object-digital-passport/object-digital-passport.github.io/issues/8)
+- [ ] Additional public documents (agree on exact files; split into smaller items)
+
+Specifications' file register covers this repository only. Track other repositories in the progress table and use their own review and publication processes. For translated Issues record the English source snapshot, review and publication date. Keep the live English task checkboxes as the only interactive completion controls. Separate GitHub Wiki publication is a maintainer task; repository Wiki checks do not confirm a live Wiki sync.
 
 ## Progress
 
