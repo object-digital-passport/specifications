@@ -1,12 +1,25 @@
-## Language / locale
+## Start here
 
-<!-- Native language name and BCP 47 code. -->
+- Language / locale:
+- Language task (Issue link, optional):
+- Source page(s) and exact revision:
+- What is ready for review?
 
-## Translation tracking issue
+One page or a full in-scope batch is welcome. No Issue is required. If you do not know the technical details below, ask a maintainer to help.
 
-<!-- Link to the existing language tracker, or explain if not yet created. -->
+## Human review — required before merge
 
-## Translation scope and source revisions
+- [ ] A fluent human compared the translation with the exact English source.
+- [ ] Meaning, terminology, warnings, omissions and unintended additions reviewed.
+- [ ] Rendering checked (including mobile and light/dark where applicable).
+- [ ] Unresolved concerns resolved or explicitly reported.
+
+<!-- AI must leave these human-review boxes unchecked. -->
+
+<details>
+<summary><strong>Technical checklist (agents and maintainers)</strong></summary>
+
+## Scope and revisions
 
 | English source path / Issue | Exact source commit / Issue revision | Translation path |
 | --- | --- | --- |
@@ -21,15 +34,8 @@
 - [ ] Automated checks actually run are reported below; unrun checks identified.
 - [ ] No changes to normative protocol rules, contracts, schemas or deployments; no unauthorized editorial additions.
 
-## Human review — required before merge
-
-- [ ] A fluent human reviewer compared the translation with the exact English source.
-- [ ] Terminology, naturalness, omissions and unintended additions reviewed.
-- [ ] Rendering checked, including mobile and light/dark where applicable.
-- [ ] Unresolved concerns resolved or explicitly reported to the maintainer.
-
-<!-- AI must leave these human-review boxes unchecked. -->
-
 ## Checks and notes
 
-<!-- Commands/results, unverified checks, translator questions and follow-up. Link the tracker after merge. -->
+<!-- Commands/results, unverified checks, translator questions and follow-up. Link the tracker after merge if one exists; otherwise maintainers can create one. -->
+
+</details>
