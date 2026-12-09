@@ -12,7 +12,7 @@ Keep AGENTS.md short; route tasks to specific sources instead of inlining the wh
 
 ## Evidence and versioning
 
-Every page states version, status and primary normative section; link additional relevant sections at the claims they support. Keep four evidence classes separate: normative rule, implemented behavior, authenticated deployed behavior, proposal. For code claims cite the actual file and revision after reading it. For live claims cite chain and observation block/time. A sourceCommit alone does not reproduce the approved ABI8 build. Unknowns stay unknown. Never use promotional prose, legacy docs or proposed H/NFC behavior as authority for v0.7.
+Every page states version, status and primary normative section; link additional relevant sections at the claims they support. Keep four evidence classes separate: normative rule, implemented behavior, authenticated deployed behavior, proposal. For code claims cite the actual file and revision after reading it. For live claims cite chain and observation block/time. A sourceCommit alone does not reproduce the approved deployment build. Unknowns stay unknown. Never use promotional prose, legacy docs or proposed H/NFC behavior as authority for v0.7.
 
 ## Review gate
 
@@ -48,7 +48,7 @@ Public pages must remain readable on a narrow phone screen. Use proportional tab
 
 ## Open participation and release communication
 
-Welcome feedback from anyone, including first-time readers with no technical skills. Offer Issues and Discussions as a way to ask how to help. Explain test vectors as reference examples with known correct outputs; use plain language in public navigation. Keep internal build/ABI identifiers in technical sources rather than release summaries. Show that intermediate releases may follow v0.8, without committing to a fixed sequence or date. Feedback can shape future features and plans, not rewrite already deployed immutable records. Put the add-language link on its own centered line. Keep editorial status in review metadata rather than public-facing navigation.
+Welcome feedback from anyone, including first-time readers with no technical skills. Offer Issues and Discussions as a way to ask how to help. Explain test vectors as reference examples with known correct outputs; use plain language in public navigation. Use only maintainer-approved public version names (v0.7 for the deployed protocol, v0.7.1 for the documentation and tooling release). Do not introduce additional public version labels or change machine-readable identifiers without explicit maintainer approval. Keep existing machine identifiers only where exact compatibility, historical audit evidence or reproducibility requires them; do not present them as release names. Do not rewrite issued archives, pinned deployment records or finalized release tags to rename a version. Show that intermediate releases may follow v0.8, without committing to a fixed sequence or date. Feedback can shape future features and plans, not rewrite already deployed immutable records. Put the add-language link on its own centered line. Keep editorial status in review metadata rather than public-facing navigation.
 
 ## Author approval and public copy
 

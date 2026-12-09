@@ -21,7 +21,7 @@
 | --- | --- |
 | [Protocol rules](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md) | Английские нормативные правила |
 | [Deployment identity](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/chain/generations.json) | Сеть, адрес, ABI, байткод и спутники |
-| [Approved build](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/review/v07-abi8-release/README.md) | Утверждённый ввод компилятора ABI8, не только sourceCommit |
+| [Approved build](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/review/v07-abi8-release/README.md) | Утверждённый ввод компилятора развёртывания, не только sourceCommit |
 | [Data format](https://github.com/object-digital-passport/specifications/tree/664455e981ccbbb62859ea5f78495fee316e32b5/schema) | Схемы данных и структура архива |
 | [Conformance](https://github.com/object-digital-passport/specifications/tree/664455e981ccbbb62859ea5f78495fee316e32b5/schema/vectors) | Канонические байты, хеши, тиражи и операции |
 | [Implementation](https://github.com/object-digital-passport/specifications/tree/664455e981ccbbb62859ea5f78495fee316e32b5/chain/contracts) | Solidity: читать реализацию |

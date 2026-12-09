@@ -1,4 +1,4 @@
-> **Historical / superseded for ABI `0.7-redesign-8`.** The old diagrams, unit-passport/owner hooks, first-activation revocation lock, passportId-based key derivation and ready-reader claims below are superseded. ABI6 uses nonce-based v2, typed commitment and no unit passports; copied signatures/activation are not clone detection or ownership proof. Current rules: [SPEC](../SPEC.md), [glossary](GLOSSARY.md). No wallet or external-network actions are authorized by this page.
+> **Historical / superseded by v0.7.** The old diagrams, unit-passport/owner hooks, first-activation revocation lock, passportId-based key derivation and ready-reader claims below are superseded. The historical implementation used nonce-based v2, typed commitment and no unit passports; copied signatures/activation are not clone detection or ownership proof. Current rules: [SPEC](../SPEC.md), [glossary](GLOSSARY.md). No wallet or external-network actions are authorized by this page.
 
 # Edition passports and unit activation keys
 
