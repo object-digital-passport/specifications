@@ -1,4 +1,4 @@
-> **Historical / superseded for ABI `0.7-redesign-8`.** The glossary, bundle layout, mutable status/owner model and web commands below belong to v0.6; they do not establish current website or app readiness. Current rules: [SPEC](../SPEC.md), [glossary](GLOSSARY.md). No wallet or external-network actions are authorized by this page.
+> **Historical / superseded by v0.7.** The glossary, bundle layout, mutable status/owner model and web commands below belong to v0.6; they do not establish current website or app readiness. Current rules: [SPEC](../SPEC.md), [glossary](GLOSSARY.md). No wallet or external-network actions are authorized by this page.
 
 # Object Digital Passport — detailed guide (English)
 
@@ -246,7 +246,7 @@ The consequence is worth stating plainly: **scanning an ODP tag or QR does nothi
 
 ## Current Release
 
-**Current line — v0.7** (generation `odp-0.7-redesign-8-polygon-20260925`), deployed on **Polygon mainnet** (`chainId` 137)
+**Current line — v0.7**, deployed on **Polygon mainnet** (`chainId` 137)
 on 2026-09-25 from the approved release bundle `sha256:7392c821…a414d7`. The authenticated manifest is
 [`chain/generations.json`](../chain/generations.json); rules and client requirements are in [SPEC.md](../SPEC.md) §7 and §22.
 The live pages of the website still point at v0.6 until they are moved to v0.7.

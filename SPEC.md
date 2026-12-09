@@ -1,7 +1,7 @@
 # Object Digital Passport — specification 0.7
 
-**Redesigned generation `0.7-redesign-8`, deployed on Polygon mainnet on 2026-09-25 (§7). Not yet independently audited.**
-The earlier `0.7-redesign-7` snapshot and its approved release bundle are history; they do not describe the current sources.
+**ODP v0.7, deployed on Polygon mainnet on 2026-09-25 (§7). Not yet independently audited.**
+Earlier development snapshots are historical and do not describe the deployed release.
 
 This document is normative for the sources in `chain/contracts/`. MUST, MUST NOT and SHOULD express
 requirements. The previous 0.7 ABI is incompatible. Its specification is preserved for audit in
@@ -270,8 +270,8 @@ from the version byte. Polygon Amoy is not used (owner decision 2026-09-24).
 Its deployment manifest MUST bind the generation identifier to chain ID, registry address, deployed runtime
 hashes, ABI identities, deployment blocks and source/build identity. A generation identifier MUST NOT later
 be reassigned to different addresses. Clients may embed the authenticated fixed manifest; an online mutable
-generation directory is not required for this model. The current sources identify as 0.7-redesign-8 and
-match the deployed runtime above. Document version 0.7 alone does not identify an ABI.
+generation directory is not required for this model. The current sources match the deployed runtime above.
+The existing machine-readable ABI identifier `0.7-redesign-8` is retained solely for compatibility with the authenticated deployment and previously issued archives. It is not a public release version. Document version 0.7 alone does not identify an ABI.
 
 Every issued .odpass MUST carry its generation and full contract addresses as specified in §15. An embedded
 manifest is an identification artifact, not its own trust root: clients MUST authenticate the deployment
@@ -636,7 +636,7 @@ indexer and is not part of conformance.
 
 ## 13. SDK and satellite requirements
 
-Use the compiled ABI for `0.7-redesign-8`, not an earlier redesign or the historical version-byte-only ABI. Build mint inputs from
+Use the compiled ABI of the authenticated v0.7 deployment in §7, not an earlier development snapshot or the historical version-byte-only ABI. Build mint inputs from
 the same canonical document that will be distributed. Independently decode receipts and verify them.
 Page reads are capped at100 and tolerate arbitrary offset/limit without overflow. Zero limit gives an empty
 page and total. Unbounded core/proof/concern list reads are absent. The affiliation full list is bounded100.
@@ -1126,7 +1126,9 @@ A client and its marketing MUST NOT claim assurances the mechanism does not give
    and sell-through over time. An issuer MUST be told this before it opens an edition. Index shuffling (§20.3)
    limits the leak to totals.
 
-## 21. Pre-release validation boundaries (ABI 0.7-redesign-8)
+<a id="21-pre-release-validation-boundaries-abi-07-redesign-8"></a>
+
+## 21. Validation boundaries for v0.7
 
 JSON input bytes MUST be decoded with fatal UTF-8 validation; replacement decoding and BOM are forbidden.
 An edition Merkle root MUST be nonzero. Issuance preflight MUST obtain the complete address-list bytes (from local storage or an independently permitted transport),
@@ -1145,13 +1147,13 @@ author wallet, kind, previousId and payloadHash. The supplied record/context mus
 Its successful report verifies content integrity only; author identity/lifecycle remain unverified and truth unsupported.
 Schema validation alone is insufficient for these semantic checks or for edition/address-list validation.
 
-The following is a focused integration table for ABI `0.7-redesign-8`, not an exhaustive list of Solidity
+The following is a focused integration table for the deployed v0.7 interface, not an exhaustive list of Solidity
 errors. Decode against the selected contract ABI in `chain/abi/`; the same EC number can have
 context-specific uses. The earlier `0.7-redesign-7` line had no `previewHash` and emitted neither `EC(142)` nor
 `EC(143)`. The `0.7-redesign-6` line before it emitted neither `PassportPrintFinalized` nor the
 non-unique-edition rejection below, and used a single 72-hour window for every profile type.
 
-| Call / condition | Result in `0.7-redesign-8` |
+| Call / condition | Result in v0.7 |
 |---|---|
 | Zero operationId: mint / journal / proof | `InvalidOperationId()` / `InvalidStatementOperation()` / `InvalidProofOperation()` |
 | Exact committed mint | `AlreadyCommitted(bytes32 operationId,string passportId)` |
