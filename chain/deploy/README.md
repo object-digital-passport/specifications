@@ -1,6 +1,6 @@
-# ODP 0.7 release and deployment (ABI 0.7-redesign-8)
+# ODP v0.7 release and deployment
 
-**Current restriction: do not connect a wallet, access public networks, deploy or publish.** The future commands below require new explicit authorization, including the read-only RPC preflight. No public generation is approved. Compile/test/packaging do not load keys. A local EVM test deploys all
+**The v0.7 deployment on Polygon mainnet was approved on 2026-09-25; see [SPEC §7](../../SPEC.md#7-networks-and-generations) and the [deployment manifest](../generations.json).** The commands below document deployment procedures, not authorization for another deployment. New deployment activity requires separate explicit authorization. Compile/test/packaging do not load keys. A local EVM test deploys all
 ten factories and checks complete runtime, including registry and EIP-712 immutable values.
 
 ## Offline release preparation
@@ -48,7 +48,7 @@ fail-closed; automatic block-history transaction discovery is not implemented.
 
 A complete run writes `MANIFEST.generation.json`, with all nine satellite roles, runtime hashes, deployment
 blocks, source/build/compiler provenance and ABI generation. It is a candidate, not automatic publication
-or client approval. `chain/generations.json` remains empty. No smoke mints, freeze, links or user operations
+or client approval. A new candidate does not modify the approved `chain/generations.json` automatically. No smoke mints, freeze, links or user operations
 are performed. Repeated successful resume compares the existing candidate and does not deploy again. A later chain reorg
 must be reconciled before the candidate is accepted by clients. Checkpoint tests cover failure at planned,
 broadcast, pending and verified stages, along with changed release/identity and tampered output.
@@ -67,23 +67,20 @@ Historical read-only endpoint preflight evidence (not refreshed during documenta
 The two selected public services are PublicNode and dRPC. A separate URL is not cryptographic proof of
 independent infrastructure; these remain explicit external RPC trust assumptions.
 
-## Final prelaunch checks
+## Release identity and prelaunch checks
 
-**No approved release bundle exists for the current sources.** The scripts above require
-`abiGeneration === '0.7-redesign-8'` (ABI8 adds `previewHash` to the mint tuple and media view). The ABI7
+The deployed v0.7 release bundle is pinned in the approved generation manifest. The scripts above require
+`abiGeneration === '0.7-redesign-8'` (this is the existing machine identifier, not a release version; the interface includes `previewHash` in the mint tuple and media view). The earlier
 candidate in `review/v07-abi7-release/` is therefore rejected, and so is `review/v07-no-stop/release.json`
 with canonical hash `sha256:95cb88357a90ce962b1b8b710e9c57eb380fd28e74a34123c1b51365dd56322c`, is
 `0.7-redesign-6` and is rejected. Its core ABI still carries `REVOCATION_WINDOW` and lacks
-`finalizePassportForPrint` and `getPassportReleaseState`. Everything in this section is therefore an
-unexecutable procedure until a bundle is rebuilt from the current sources with `release.mjs` and a new
-`approvedHash` is independently reviewed and approved.
+`finalizePassportForPrint` and `getPassportReleaseState`. Do not use earlier candidates for the deployed v0.7 interface or for any new deployment. A future deployment requires its own reviewed bundle and explicit approval.
 
-An **unapproved ABI8 candidate** was built offline on 2026-09-24: [`review/v07-abi8-release/`](../../review/v07-abi8-release/README.md),
-canonical hash `sha256:7392c8214e7f1258e3dc886ce89f5b5df30f65bca6d0ace2d1b7b3006ca414d7`. It is not an
-`approvedHash` until the owner reviews and approves it. The owner-approved ABI7 hash
+The **approved v0.7 release bundle** was built offline on 2026-09-24: [`review/v07-abi8-release/`](../../review/v07-abi8-release/README.md),
+canonical hash `sha256:7392c8214e7f1258e3dc886ce89f5b5df30f65bca6d0ace2d1b7b3006ca414d7`. It is the release hash recorded for the approved deployment in `chain/generations.json`. The earlier approved development-build hash
 (`review/v07-abi7-release/`, `sha256:91c9ee4a…76f7`) no longer describes the current sources.
 
-Sealed `0.7-redesign-6` evidence: [audit handoff](../../review/audit-handoff-abi6/README.md); earlier rehearsal: `review/v07-prelaunch/README.md` at repository root.
+Sealed historical audit evidence: [audit handoff](../../review/audit-handoff-abi6/README.md); earlier rehearsal: `review/v07-prelaunch/README.md` at repository root.
 
 Polygon now requires `ODP_DEPLOYER_ADDRESS` to match the signer and `ODP_SPEND_POLICY` to identify a JSON
 file containing exactly ten `gasLimits`, `maxFeePerGas`, `maxPriorityFeePerGas`, and `maxTotalFeeWei`.
