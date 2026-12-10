@@ -43,5 +43,5 @@ v0.8 and v1.0 are planned (see `docs/wiki/Roadmap.md`, `docs/wiki/V0.8.md`). The
 
 1. Do you have a trusted chain ID and registry address? If not, the generation is unknown.
 2. Is that pair (and runtime code hash) in `approvedGenerations`? If yes: approved v0.7 generation. Still authenticate live state.
-3. Does it match a SPEC §7 "Superseded lines" address? Then it is legacy: answer from legacy sources and say so.
+3. Is the chain ID 137 **and** does the registry address match one listed in SPEC §7 "Superseded lines"? Then it is legacy (an address alone is not enough: the same address on another chain is not that registry): answer from legacy sources and say so.
 4. Neither: unsupported or unknown. Report it as such; do not guess.

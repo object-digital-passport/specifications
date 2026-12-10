@@ -25,13 +25,18 @@ for (const line of fs.readFileSync(sectionFile, 'utf8').split('\n')) {
 }
 
 // 2. Repo paths: backticked relative paths and github blob/tree/main links.
-const base = 'https://github.com/object-digital-passport/specifications/';
 const found = new Set();
 for (const f of files) {
   const text = fs.readFileSync(f, 'utf8');
   for (const m of text.matchAll(/`([A-Za-z0-9_.\-]+(?:\/[A-Za-z0-9_.\-*<>]+)*\/?)`/g)) {
     const p = m[1];
     if (/^(chain|schema|docs|review|tools|skills)\//.test(p) || /^(SPEC|README|AGENTS|CHANGELOG)\.md$|^llms\.txt$/.test(p)) found.add(p);
+  }
+  // Relative Markdown links are resolved against the file that contains them.
+  for (const m of text.matchAll(/\]\(((?!https?:|#)[^)\s#]+)/g)) {
+    paths++;
+    const target = path.resolve(path.dirname(f), m[1]);
+    if (!fs.existsSync(target)) errors.push(`${path.relative(skill, f)}: broken relative link ${m[1]}`);
   }
   for (const m of text.matchAll(/https:\/\/github\.com\/object-digital-passport\/specifications\/(?:blob|tree)\/main\/([^)\s#>]+)/g)) found.add(m[1]);
 }
