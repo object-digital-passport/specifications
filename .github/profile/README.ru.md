@@ -286,6 +286,16 @@ ODP развивается открыто. Мы уже регистрируем 
 
 ---
 
+## Навык ODP для ИИ-агентов
+
+[ODP skill](https://github.com/object-digital-passport/odp-skill) — публичный [Agent Skill](https://agentskills.io), который помогает ИИ-агентам ориентироваться в спецификации ODP: что нормативно, где что находится, чем различаются поколения, как цитировать и проверять.
+
+Это только навигатор: текст спецификации он не копирует. Если навык расходится с утверждённой спецификацией в ветке `main` [репозитория specifications](https://github.com/object-digital-passport/specifications), права спецификация.
+
+Чтобы установить навык, скопируйте `skills/odp-skill/` из репозитория в каталог навыков вашего агента, например `.claude/skills/` или `~/.claude/skills/`, или воспользуйтесь установщиком Agent Skills, который принимает репозиторий GitHub. Лицензия MIT.
+
+---
+
 ## Репозитории
 
 <div align="center">
@@ -301,6 +311,7 @@ ODP развивается открыто. Мы уже регистрируем 
     <tr><td><a href="https://github.com/object-digital-passport/design-kit">Design Kit</a></td><td>Визуальная айдентика</td></tr>
     <tr><td><a href="https://github.com/object-digital-passport/swift-core">Swift Core</a></td><td>Библиотека Swift для работы с протоколом</td></tr>
     <tr><td><a href="https://github.com/object-digital-passport/odp-profile-directory">Profile Directory</a></td><td>Формат независимых каталогов</td></tr>
+    <tr><td><a href="https://github.com/object-digital-passport/odp-skill">ODP skill</a></td><td>Agent Skill: навигатор по спецификации для ИИ-агентов</td></tr>
   </tbody>
 </table>
 </div>

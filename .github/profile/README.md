@@ -287,6 +287,16 @@ Not sure how you can help? Open [Issues](https://github.com/object-digital-passp
 
 ---
 
+## ODP skill for AI agents
+
+[ODP skill](https://github.com/object-digital-passport/odp-skill) is a public [Agent Skill](https://agentskills.io) that helps AI agents find their way around the ODP specification: what is normative, where things live, how generations differ, and how to cite and verify.
+
+It is a navigation aid only and copies no specification text. If the skill disagrees with the approved specification on the `main` branch of the [specifications repository](https://github.com/object-digital-passport/specifications), the specification wins.
+
+To install it, copy `skills/odp-skill/` from the repository into your agent's skills directory, such as `.claude/skills/` or `~/.claude/skills/`, or use an Agent Skills installer that accepts a GitHub repository. Licensed under MIT.
+
+---
+
 ## Repositories
 
 <div align="center">
@@ -302,6 +312,7 @@ Not sure how you can help? Open [Issues](https://github.com/object-digital-passp
     <tr><td><a href="https://github.com/object-digital-passport/design-kit">Design Kit</a></td><td>Visual identity</td></tr>
     <tr><td><a href="https://github.com/object-digital-passport/swift-core">Swift Core</a></td><td>Swift library for working with the protocol</td></tr>
     <tr><td><a href="https://github.com/object-digital-passport/odp-profile-directory">Profile Directory</a></td><td>Independent directory format</td></tr>
+    <tr><td><a href="https://github.com/object-digital-passport/odp-skill">ODP skill</a></td><td>Agent Skill: navigation aid to the specification for AI agents</td></tr>
   </tbody>
 </table>
 </div>
