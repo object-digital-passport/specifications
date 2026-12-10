@@ -117,7 +117,7 @@ All nine contracts extend ODP without modifying the original records in the core
 
 ## For developers
 
-[AI agent source map](docs/wiki/Agent-Guide.md) · [llms.txt](llms.txt) · [First local test](docs/wiki/Developer-Quick-Start.md) · [Agent Skill: spec navigator](skills/odp-spec-navigator/SKILL.md)
+[AI agent source map](docs/wiki/Agent-Guide.md) · [llms.txt](llms.txt) · [First local test](docs/wiki/Developer-Quick-Start.md) · [Agent Skill: spec navigator](https://github.com/object-digital-passport/odp-spec-navigator)
 
 1. Read the English [SPEC.md](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md), which defines the normative rules.
 2. Select the generation using the [deployment manifest](https://github.com/object-digital-passport/specifications/blob/main/chain/generations.json), not a version number alone.
