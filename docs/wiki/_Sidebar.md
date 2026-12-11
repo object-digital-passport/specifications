@@ -81,3 +81,7 @@
 ---
 
 [Normative SPEC](https://raw.githubusercontent.com/object-digital-passport/specifications/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md)
+
+## Français
+
+- [Glossaire en langage clair](Glossary-fr.md)
