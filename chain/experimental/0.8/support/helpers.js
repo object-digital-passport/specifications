@@ -35,7 +35,7 @@ const ACTIONS = {
 };
 let nonce = 1000n;
 export async function domainOf(core, over = {}) {
-  return { name: 'ODP v1 core prototype (experimental)', chainId: (await ethers.provider.getNetwork()).chainId, verifyingContract: await core.getAddress(), ...over };
+  return { name: 'ODP 0.8 core prototype (experimental)', chainId: (await ethers.provider.getNetwork()).chainId, verifyingContract: await core.getAddress(), ...over };
 }
 /** o: id, key, rev, nonce, deadline, executor, domain */
 export async function sign(core, action, o, fields) {

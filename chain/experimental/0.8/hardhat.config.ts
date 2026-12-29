@@ -7,12 +7,12 @@ export default defineConfig({
   plugins: project.plugins,
   solidity: project.solidity,
   paths: {
-    sources: "experimental/v1/contracts",
-    tests: { mocha: "experimental/v1/test" },
-    artifacts: "experimental/v1/artifacts",
-    cache: "experimental/v1/cache",
+    sources: "experimental/0.8/contracts",
+    tests: { mocha: "experimental/0.8/test" },
+    artifacts: "experimental/0.8/artifacts",
+    cache: "experimental/0.8/cache",
   },
-  typechain: { outDir: "experimental/v1/artifacts/types" },
+  typechain: { outDir: "experimental/0.8/artifacts/types" },
   networks: {
     default: {
       type: "edr-simulated",

@@ -5,7 +5,7 @@ import {ODPPassportLib} from "../../../contracts/ODPPassportLib.sol";
 import {ODPSigners} from "./ODPSigners.sol";
 import {IERC165, IODPCoreReads} from "./IODPCoreReads.sol";
 
-/// @notice v1 core prototype (experimental). Not a release, not audited, not deployed.
+/// @notice 0.8 core prototype (experimental). Not a release, not audited, not deployed.
 /// @dev No administrator, proxy, delegatecall or call to an extension. Every action is authorized by an EIP-712
 ///      signature of a profile key; the sender only pays.
 contract ODPCorePrototype is IODPCoreReads, IERC165 {
@@ -43,7 +43,7 @@ contract ODPCorePrototype is IODPCoreReads, IERC165 {
 
     bytes32 private constant DOMAIN_TYPEHASH =
         keccak256("EIP712Domain(string name,uint256 chainId,address verifyingContract)");
-    bytes32 private constant NAME_HASH = keccak256("ODP v1 core prototype (experimental)");
+    bytes32 private constant NAME_HASH = keccak256("ODP 0.8 core prototype (experimental)");
     bytes32 private constant AUTHORITY_TYPEHASH = keccak256(
         "Authority(string profileId,uint32 keyRevision,uint256 nonce,uint64 deadline,address executor)");
     bytes32 private constant REGISTER_TYPEHASH = keccak256(

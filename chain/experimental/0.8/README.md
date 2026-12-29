@@ -1,4 +1,4 @@
-# v1 core prototype (experimental)
+# 0.8 core prototype (experimental)
 
 **Status: draft, experimental.** Not a release, not audited, not deployed, no compatibility promise. **Do not use it for real passports.** The deployed protocol is 0.7; nothing in this folder changes its contracts, schemas, ABI, vectors or build. Requirements come from issues #202 and #206 (text of 2026-12-22). Method names, delays, limits and storage layout are candidates.
 
@@ -10,7 +10,7 @@
 | `contracts/ODPSigners.sol` | Internal library: account, ERC-1271 and ERC-7913 checks. The only external call: `staticcall` with 7,500,000 gas, signer up to 4,096 bytes, signature up to 8,192 bytes, answer of exactly 32 bytes |
 | `contracts/IODPCoreReads.sol` | Bounded reads for clients and extensions, ERC-165 |
 | `contracts/test/` | Hostile signer, sample extension, broken extension, and a **stand-in** ERC-7913 verifier that is not cryptography |
-| `support/key-rules.mjs` | Copy of the approved key-rule model with exported transitions |
+| `support/key-rules.mjs` | Copy of the approved key-rule model. It differs from the original by the exported transitions, an added first comment line and the version label in the next comment, so it is not byte-identical. SHA-256 of the unmodified original, which is not in this repository: `0582a16b3977fa1efc7486d1d8e8a7541b4f7379f59c9d55bd1bf1b0b4cf08b4` |
 | `measurements.md`, `measurements.json` | Size and gas, written by `measure.js` |
 
 ID formatting and the UTC calendar are imported from the 0.7 `ODPPassportLib`.
@@ -20,10 +20,10 @@ ID formatting and the UTC calendar are imported from the 0.7 `ODPPassportLib`.
 From `chain/`, after `npm ci`. Compiler settings are those of the project; only a local simulated network is configured.
 
 ```bash
-npx hardhat --config experimental/v1/hardhat.config.ts compile
-npx hardhat --config experimental/v1/hardhat.config.ts test mocha --no-compile                               # all tests, about a minute
-npx hardhat --config experimental/v1/hardhat.config.ts test mocha --no-compile experimental/v1/test/keys.test.js   # one file; files are independent
-npx hardhat --config experimental/v1/hardhat.config.ts run --no-compile experimental/v1/measure.js
+npx hardhat --config experimental/0.8/hardhat.config.ts compile
+npx hardhat --config experimental/0.8/hardhat.config.ts test mocha --no-compile                               # all tests, about a minute
+npx hardhat --config experimental/0.8/hardhat.config.ts test mocha --no-compile experimental/0.8/test/keys.test.js   # one file; files are independent
+npx hardhat --config experimental/0.8/hardhat.config.ts run --no-compile experimental/0.8/measure.js
 ```
 
 ## How it works

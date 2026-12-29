@@ -1,5 +1,5 @@
-// Copy of the approved key-rule model; the only change: transitions are exported for the comparison with the contract.
-// Exhaustive check of the proposed v1 profile-key rules. Unit: one day. No cryptography, no gas, no network.
+// Copy of the approved key-rule model; changes: transitions exported for the comparison with the contract, version label in the next line.
+// Exhaustive check of the proposed 0.8 profile-key rules. Unit: one day. No cryptography, no gas, no network.
 // The thief holds the working key K. The author also holds K, and the reserve R if one was set.
 // Author's transactions land one day after they are sent; the thief acts any number of times in between.
 // Every thief move is optional, before and after the author's transaction lands, so both orders are covered.
