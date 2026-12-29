@@ -20,14 +20,11 @@ ID formatting and the UTC calendar are imported from the 0.7 `ODPPassportLib`.
 From `chain/`, after `npm ci`. Compiler settings are those of the project; only a local simulated network is configured.
 
 ```bash
-C="--config experimental/v1/hardhat.config.ts"
-npx hardhat $C compile
-npx hardhat $C test mocha --no-compile                               # all tests, about a minute
-npx hardhat $C test mocha --no-compile experimental/v1/test/keys.test.js   # one file; files are independent
-npx hardhat $C run --no-compile experimental/v1/measure.js
+npx hardhat --config experimental/v1/hardhat.config.ts compile
+npx hardhat --config experimental/v1/hardhat.config.ts test mocha --no-compile                               # all tests, about a minute
+npx hardhat --config experimental/v1/hardhat.config.ts test mocha --no-compile experimental/v1/test/keys.test.js   # one file; files are independent
+npx hardhat --config experimental/v1/hardhat.config.ts run --no-compile experimental/v1/measure.js
 ```
-
-(In zsh write the `--config` option out: an unquoted variable is not split.)
 
 ## How it works
 
@@ -54,4 +51,6 @@ npx hardhat $C run --no-compile experimental/v1/measure.js
 10. **Digest rule.** Algorithm numbers accompany the content, units and revocation-reason digests. Signer and request hashes are internal keccak256 values without a number.
 11. **Verifier gas cap.** 7,500,000 lets two checks fit under 2^24 gas (EIP-7825). Whether it is enough for a real post-quantum verifier, and the limits of Polygon, are not verified.
 12. **Signature downgrade.** A retired key never returns, but the core does not know which method is stronger: a profile may move from a post-quantum key back to ECDSA. No rule is defined.
-13. **Listing passports of a profile** is left to event indexing; it is not among the required reads.
+13. **Acceptance of issue signatures.** `getAcceptance` covers every action except issue. For an issue the passport stores the key revision of each signer and the order; the signed digests are not stored, which saves about 22,000 gas per signer.
+14. **Cost of joint issue in size.** 541 bytes: the core is 18,342 bytes with it and 17,801 without (one-off build of a reduced copy, not reproduced by `measure.js`).
+15. **Listing passports of a profile** is left to event indexing; it is not among the required reads.
