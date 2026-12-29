@@ -23,7 +23,7 @@
   },
   "dependencies": {
     "dotenv": "^18.0.10",
-    "ethers": "6.17.0"
+    "ethers": "6.18.0"
   },
   "overrides": {
     "diff": "^8.0.2",
