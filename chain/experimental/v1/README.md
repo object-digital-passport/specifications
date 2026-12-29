@@ -1,6 +1,6 @@
 # v1 core prototype (experimental)
 
-**Status: experiment.** Not a release, not audited, not deployed, no compatibility promise. The deployed protocol is 0.7; nothing in this folder changes its contracts, schemas, ABI, vectors or build. Requirements come from issues #202 and #206 (text of 2026-12-22). Method names, delays, limits and storage layout are candidates.
+**Status: draft, experimental.** Not a release, not audited, not deployed, no compatibility promise. **Do not use it for real passports.** The deployed protocol is 0.7; nothing in this folder changes its contracts, schemas, ABI, vectors or build. Requirements come from issues #202 and #206 (text of 2026-12-22). Method names, delays, limits and storage layout are candidates.
 
 ## Contents
 
@@ -10,7 +10,7 @@
 | `contracts/ODPSigners.sol` | Internal library: account, ERC-1271 and ERC-7913 checks. The only external call: `staticcall` with 7,500,000 gas, signer up to 4,096 bytes, signature up to 8,192 bytes, answer of exactly 32 bytes |
 | `contracts/IODPCoreReads.sol` | Bounded reads for clients and extensions, ERC-165 |
 | `contracts/test/` | Hostile signer, sample extension, broken extension, and a **stand-in** ERC-7913 verifier that is not cryptography |
-| `support/key-rules.mjs` | Copy of the approved key-rule model with exported transitions (SHA-256 of the original: `0582a16b3977fa1efc7486d1d8e8a7541b4f7379f59c9d55bd1bf1b0b4cf08b4`) |
+| `support/key-rules.mjs` | Copy of the approved key-rule model with exported transitions |
 | `measurements.md`, `measurements.json` | Size and gas, written by `measure.js` |
 
 ID formatting and the UTC calendar are imported from the 0.7 `ODPPassportLib`.
