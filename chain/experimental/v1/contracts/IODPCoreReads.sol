@@ -75,6 +75,7 @@ interface IODPCoreReads {
     function getPassport(string calldata passportId) external view returns (Passport memory);
     function getOperation(string calldata profileId, bytes32 operationId)
         external view returns (bytes32 requestHash, string memory passportId);
+    /// @notice Accepted messages other than issue. For an issue the passport itself stores revisions and order.
     function getAcceptance(bytes32 digest) external view returns (Acceptance memory);
     /// @notice True if `signer` is the working key in force with this revision and signed `digest`.
     /// The caller composes `digest` for its own address and consumes its own nonce.

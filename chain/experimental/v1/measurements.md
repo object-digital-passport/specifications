@@ -9,7 +9,7 @@ Text: title 32 bytes, short description 128 bytes unless stated. Signatures: ECD
 | ODPCorePrototype | 18,342 | 74.6 | 6,234 | 18,369 | 37.4 | 30,783 |
 | ODPTestSigner (test only) | 1,909 | 7.8 | 22,667 | 2,040 | 4.2 | 47,112 |
 | ODPTestVerifierStandIn (test only) | 315 | 1.3 | 24,261 | 342 | 0.7 | 48,810 |
-| ODPTestExtension (test only) | 2,844 | 11.6 | 21,732 | 2,982 | 6.1 | 46,170 |
+| ODPTestExtension (test only) | 3,326 | 13.5 | 21,250 | 3,471 | 7.1 | 45,681 |
 | ODPTestBrokenExtension (test only) | 17 | 0.1 | 24,559 | 41 | 0.1 | 49,111 |
 
 | Operation | Gas | Calldata, bytes |
@@ -23,34 +23,34 @@ Text: title 32 bytes, short description 128 bytes unless stated. Signatures: ECD
 | register C, with reserve key | 278,359 | 484 |
 | issue A | 366,899 | 1,188 |
 | issue B, no edition | 366,899 | 1,188 |
-| issue B, with edition | 412,058 | 1,188 |
+| issue B, with edition | 412,070 | 1,188 |
 | issue C | 366,899 | 1,188 |
 | issue A, longest text (128 + 256 bytes) | 525,913 | 1,412 |
 | repeat of an accepted issue | 44,430 | 1,188 |
-| joint issue, 2 profiles | 437,032 | 1,700 |
-| joint issue, 3 profiles | 485,352 | 2,212 |
+| joint issue, 2 profiles | 437,044 | 1,700 |
+| joint issue, 3 profiles | 485,328 | 2,212 |
 | finalize print | 79,334 | 516 |
-| revoke | 103,454 | 580 |
+| revoke | 103,442 | 580 |
 | change working key, no reserve key (request, 7 days) | 153,045 | 772 |
 | set first reserve key (request, 7 days) | 164,053 | 548 |
 | cancel a pending change | 76,401 | 548 |
-| change working key, reserve key set (immediate) | 155,888 | 772 |
-| replace reserve key (request, 30 days) | 149,735 | 548 |
-| recover, pending change cancelled | 201,928 | 836 |
-| recover, no pending change | 235,254 | 836 |
-| recover with theft claim | 280,972 | 836 |
+| change working key, reserve key set (immediate) | 155,900 | 772 |
+| replace reserve key (request, 30 days) | 149,759 | 548 |
+| recover, pending change cancelled | 201,952 | 836 |
+| recover, no pending change | 235,242 | 836 |
+| recover with theft claim | 280,984 | 836 |
 | close by working key | 78,338 | 516 |
 | close by reserve key | 81,644 | 516 |
 | issue A, stand-in ERC-7913: 32-byte key, 65-byte signature | 368,301 | 1,220 |
-| issue A, stand-in ERC-7913: 1952-byte key, 3309-byte signature (5261 together) | 453,474 | 6,372 |
+| issue A, stand-in ERC-7913: 1952-byte key, 3309-byte signature (5261 together) | 453,486 | 6,372 |
 | issue A, stand-in ERC-7913: 32-byte key, 5300-byte signature | 453,058 | 6,436 |
 | recover, two stand-in ERC-7913 signatures (5261 bytes each with key) | 452,090 | 11,204 |
 
 | Increment | Gas |
 | --- | ---: |
-| joint issue, second profile | 70,133 |
-| joint issue, third profile | 48,320 |
-| stand-in ERC-7913, 5261 bytes of key and signature, against ECDSA | 86,575 |
+| joint issue, second profile | 70,145 |
+| joint issue, third profile | 48,284 |
+| stand-in ERC-7913, 5261 bytes of key and signature, against ECDSA | 86,587 |
 | stand-in ERC-7913, 5300-byte signature, against ECDSA | 86,159 |
 
 The stand-in verifier is not cryptography. A real post-quantum check adds its own computation.

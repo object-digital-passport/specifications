@@ -149,12 +149,27 @@ describe('recovery, theft claim and closure', () => {
       await rpc('evm_revert', s);
     }
   });
-  it('one block, both orders: a request cannot block a signed closure or cancellation', async () => {
+  it('one block, both orders: a request with the same number cannot block a signed closure', async () => {
     const id = await register(core, { key: K }), nonce = 77, close = await build.close(core, { id, key: K, nonce }), request = await build.changeReserve(core, { id, key: K, to: R, nonce });
     const s = await rpc('evm_snapshot'); expect(await sameBlock(core, [request, close])).deep.eq([1, 1]); expect((await profile(id)).pendingId).eq(0n);
     await rpc('evm_revert', s); expect(await sameBlock(core, [close, request])).deep.eq([1, 0]);
   });
-  it('records a theft claim up to 90 days back, boundary included, across revisions', async () => {
+  it('one block, both orders: another action with the same number cannot block a signed cancellation', async () => {
+    const id = await register(core, { key: K }), passport = await issue(core, { id, key: K }), nonce = 77; await send(core, await build.changeReserve(core, { id, key: K, to: R }));
+    const cancel = await build.cancel(core, { id, key: K, nonce, requestId: (await profile(id)).pendingId }), other = await build.finalize(core, { id, key: K, nonce, passport });
+    for (const calls of [[other, cancel], [cancel, other]]) { const s = await rpc('evm_snapshot'); expect(await sameBlock(core, calls)).deep.eq([1, 1]); expect((await profile(id)).pendingId).eq(0n); await rpc('evm_revert', s); }
+  });
+  it('a theft claim covers records of every revision from its date until recovery and nothing else', async () => {
+    const id = await register(core, { key: K, reserve: R }), records = [await issue(core, { id, key: K })]; await mineAt(await now() + DAY); const theftFrom = await now() + 1; await at(theftFrom);
+    records.push(await issue(core, { id, key: K })); await send(core, await build.changeWorking(core, { id, key: K, to: K2 }));
+    const last = await build.issue(core, { id, key: K2, rev: 2 }), recover = await build.recover(core, { id, key: R, to: K3, reserve: R2, theftFrom }), after = await build.issue(core, { id, key: K3, rev: 3 });
+    expect(await sameBlock(core, [last, recover, after])).deep.eq([1, 1, 1]); // same second: the revision separates them
+    for (const c of [last, after]) records.push((await core.getOperation(id, c.op)).passportId);
+    const m = await core.getTheftMark(id, 0), covered = [];
+    for (const x of records) { const p = await core.getPassport(x); expect(p.revokedAt).eq(0n); covered.push(p.issuedAt >= m.from && p.keyRevision <= m.lastRevision); }
+    expect(covered).deep.eq([false, true, true, false]);
+  });
+  it('records a theft claim up to 90 days back, boundary included', async () => {
     const id = await register(core, { key: K, reserve: R }); await send(core, await build.changeWorking(core, { id, key: K, to: K2 }));
     const t = await now() + 200 * DAY, s = await rpc('evm_snapshot');
     for (const [theftFrom, ok] of [[t - 90 * DAY - 1, false], [t - 90 * DAY, true], [t - 90 * DAY + 1, true], [t, true], [t + 1, false]]) {

@@ -25,8 +25,13 @@ contract ODPTestExtension {
 
     constructor(IODPCoreReads core_) { core = core_; }
 
-    function claim(Claim calldata c) public {
+    function claim(Claim calldata c) external {
         core.getPassport(c.passportId); // reverts for an unknown passport
+        _spend(c);
+        claims[keccak256(abi.encodePacked(c.profileId, c.passportId))] = c.data;
+    }
+
+    function _spend(Claim calldata c) private {
         require(block.timestamp <= c.deadline, "expired");
         bytes32 domain = keccak256(abi.encode(
             keccak256("EIP712Domain(string name,uint256 chainId,address verifyingContract)"),
@@ -37,15 +42,18 @@ contract ODPTestExtension {
         require(!spent[digest], "spent");
         require(core.isAuthorized(c.profileId, c.keyRevision, c.signer, digest, c.signature), "not authorized");
         spent[digest] = true;
-        claims[keccak256(abi.encodePacked(c.profileId, c.passportId))] = c.data;
     }
 
     /// @dev Issue and an own record in one transaction; the core signature names this contract as executor.
-    function issueAndNote(bytes calldata coreCall, bytes32 data) external returns (string memory passportId) {
+    ///      The passport ID is not known when signing: the claim leaves it empty and its nonce is the operation ID.
+    function issueAndClaim(bytes calldata coreCall, Claim calldata c) external returns (string memory passportId) {
         (bool ok, bytes memory result) = address(core).call(coreCall);
         if (!ok) assembly { revert(add(result, 32), mload(result)) }
         passportId = abi.decode(result, (string));
-        claims[keccak256(bytes(passportId))] = data;
+        (, string memory issued) = core.getOperation(c.profileId, bytes32(c.nonce));
+        require(bytes(c.passportId).length == 0 && keccak256(bytes(issued)) == keccak256(bytes(passportId)), "other issue");
+        _spend(c);
+        claims[keccak256(abi.encodePacked(c.profileId, passportId))] = c.data;
     }
 }
 

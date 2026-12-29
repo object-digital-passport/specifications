@@ -65,12 +65,12 @@
     {
       "contract": "ODPTestExtension",
       "role": "test only",
-      "runtime": 2844,
-      "runtimeShare": 11.6,
-      "runtimeMargin": 21732,
-      "initcode": 2982,
-      "initcodeShare": 6.1,
-      "initcodeMargin": 46170
+      "runtime": 3326,
+      "runtimeShare": 13.5,
+      "runtimeMargin": 21250,
+      "initcode": 3471,
+      "initcodeShare": 7.1,
+      "initcodeMargin": 45681
     },
     {
       "contract": "ODPTestBrokenExtension",
@@ -127,7 +127,7 @@
     },
     {
       "operation": "issue B, with edition",
-      "gas": 412058,
+      "gas": 412070,
       "calldataBytes": 1188
     },
     {
@@ -147,12 +147,12 @@
     },
     {
       "operation": "joint issue, 2 profiles",
-      "gas": 437032,
+      "gas": 437044,
       "calldataBytes": 1700
     },
     {
       "operation": "joint issue, 3 profiles",
-      "gas": 485352,
+      "gas": 485328,
       "calldataBytes": 2212
     },
     {
@@ -162,7 +162,7 @@
     },
     {
       "operation": "revoke",
-      "gas": 103454,
+      "gas": 103442,
       "calldataBytes": 580
     },
     {
@@ -182,27 +182,27 @@
     },
     {
       "operation": "change working key, reserve key set (immediate)",
-      "gas": 155888,
+      "gas": 155900,
       "calldataBytes": 772
     },
     {
       "operation": "replace reserve key (request, 30 days)",
-      "gas": 149735,
+      "gas": 149759,
       "calldataBytes": 548
     },
     {
       "operation": "recover, pending change cancelled",
-      "gas": 201928,
+      "gas": 201952,
       "calldataBytes": 836
     },
     {
       "operation": "recover, no pending change",
-      "gas": 235254,
+      "gas": 235242,
       "calldataBytes": 836
     },
     {
       "operation": "recover with theft claim",
-      "gas": 280972,
+      "gas": 280984,
       "calldataBytes": 836
     },
     {
@@ -222,7 +222,7 @@
     },
     {
       "operation": "issue A, stand-in ERC-7913: 1952-byte key, 3309-byte signature (5261 together)",
-      "gas": 453474,
+      "gas": 453486,
       "calldataBytes": 6372
     },
     {
@@ -237,9 +237,9 @@
     }
   ],
   "increments": {
-    "joint issue, second profile": 70133,
-    "joint issue, third profile": 48320,
-    "stand-in ERC-7913, 5261 bytes of key and signature, against ECDSA": 86575,
+    "joint issue, second profile": 70145,
+    "joint issue, third profile": 48284,
+    "stand-in ERC-7913, 5261 bytes of key and signature, against ECDSA": 86587,
     "stand-in ERC-7913, 5300-byte signature, against ECDSA": 86159
   }
 }

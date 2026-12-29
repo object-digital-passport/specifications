@@ -38,7 +38,7 @@ npx hardhat $C run --no-compile experimental/v1/measure.js
 
 ## Tests
 
-`keys`, `passports` (also signers and extensions) and two `model-*` files. The model comparison visits every state that the approved model reaches (320 with a reserve key, 193 without) and requires the contract to accept exactly the moves of the model. It covers the scenario of that model only: a thief who has the working key, whole days, one owner's transaction in flight.
+`keys`, `passports` (also signers and extensions) and two `model-*` files. The model comparison visits every state that the approved model reaches (320 with a reserve key, 193 without) and requires the contract to accept exactly the moves of the model. Not shown here: a real post-quantum verifier, a public test network, WalletConnect or other wallets, an independent security audit. The comparison covers the scenario of that model only: a thief who has the working key, whole days, one owner's transaction in flight.
 
 ## Open points
 
@@ -53,4 +53,5 @@ npx hardhat $C run --no-compile experimental/v1/measure.js
 9. **Accounts with delegated code (EIP-7702).** The account's own ECDSA key is accepted first, whatever the delegated code answers.
 10. **Digest rule.** Algorithm numbers accompany the content, units and revocation-reason digests. Signer and request hashes are internal keccak256 values without a number.
 11. **Verifier gas cap.** 7,500,000 lets two checks fit under 2^24 gas (EIP-7825). Whether it is enough for a real post-quantum verifier, and the limits of Polygon, are not verified.
-12. **Listing passports of a profile** is left to event indexing; it is not among the required reads.
+12. **Signature downgrade.** A retired key never returns, but the core does not know which method is stronger: a profile may move from a post-quantum key back to ECDSA. No rule is defined.
+13. **Listing passports of a profile** is left to event indexing; it is not among the required reads.

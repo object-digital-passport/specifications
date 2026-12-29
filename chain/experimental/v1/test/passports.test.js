@@ -125,8 +125,12 @@ describe('extensions created after the core', () => {
   });
   it('issues and records in one transaction as the only allowed executor', async () => {
     const ext = await deploy('ODPTestExtension', await core.getAddress()), call = await build.issue(core, { id, key: K, executor: await ext.getAddress() });
-    await fails(call, 'WrongExecutor', stranger); await (await ext.issueAndNote(core.interface.encodeFunctionData(call.method, call.args), hash('note'))).wait();
-    const { passportId } = await core.getOperation(id, call.op); expect(await ext.claims(hash(passportId))).eq(hash('note'));
+    await fails(call, 'WrongExecutor', stranger);
+    const data = core.interface.encodeFunctionData(call.method, call.args), c = await claim(ext, K, { passportId: '', nonce: BigInt(call.op) }), foreign = await claim(ext, K, { passportId: '', nonce: 9 });
+    await expect(ext.issueAndClaim(data, { ...c, data: hash('substituted') })).to.be.revertedWith('not authorized'); await expect(ext.issueAndClaim(data, foreign)).to.be.revertedWith('other issue');
+    expect((await core.getOperation(id, call.op)).passportId).eq(''); await (await ext.connect(stranger).issueAndClaim(data, c)).wait();
+    const { passportId } = await core.getOperation(id, call.op); expect(await ext.claims(ethers.solidityPackedKeccak256(['string', 'string'], [id, passportId]))).eq(hash('data'));
+    await expect(ext.issueAndClaim(data, c)).to.be.revertedWith('spent');
   });
   it('a broken extension named in an edition cannot stop the core', async () => {
     const broken = await (await deploy('ODPTestBrokenExtension')).getAddress(), request = { editionQuantity: 2, unitsAlgorithm: 1, unitsDigest: hash('u'), activationContract: broken };
