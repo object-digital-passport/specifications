@@ -9,6 +9,7 @@
   <a href="https://github.com/object-digital-passport/specifications/releases/tag/v0.7"><img src="https://img.shields.io/badge/Protocol-v0.7-0969da?style=flat-square" alt="Protocol: v0.7"></a>
   <a href="https://github.com/object-digital-passport/specifications/releases/tag/v0.7.1"><img src="https://img.shields.io/badge/Release-v0.7.1-6746a0?style=flat-square" alt="Release: v0.7.1"></a>
   <a href="https://github.com/object-digital-passport/specifications/blob/main/chain/generations.json"><img src="https://img.shields.io/badge/Network-Polygon%20Mainnet-8247e5?style=flat-square" alt="Network: Polygon Mainnet"></a>
+  <a href="https://odp.openrepos.org/"><img src="https://img.shields.io/endpoint?url=https://openrepos.org/status/odp.openrepos.org.json&amp;style=flat-square" alt="OpenRepos"></a>
 </p>
 
 <p align="center"><strong>🇬🇧 English</strong> · <a href="README.ru.md">🇷🇺 Русский</a><br><a href="docs/add-language.md">＋ Want to add a language?</a></p>
