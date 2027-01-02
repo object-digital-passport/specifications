@@ -1,0 +1,4 @@
+root: ./docs/
+structure:
+  readme: wiki/Home.md
+  summary: SUMMARY.md
